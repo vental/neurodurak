@@ -1,0 +1,12 @@
+runs/d4-lr1e4-buf2m/step21026.pt (step 21026) vs bot1: durak 15.7%, 21.0 decisions per game
+  takes when it could beat 26.2% (deck > 12: 26.2%), passes when it could throw in 31.3%
+  leads a trump 0.4%, beats with a trump 21.4% (with a plain card possible 0.8% of beats)
+runs/d4-lr1e4-buf2m/step106888.pt (step 106888) vs bot1: durak 11.7%, 20.3 decisions per game
+  takes when it could beat 20.5% (deck > 12: 21.4%), passes when it could throw in 39.3%
+  leads a trump 0.8%, beats with a trump 24.1% (with a plain card possible 3.2% of beats)
+runs/d4-lr1e4-buf2m/step210470.pt (step 210470) vs bot1: durak 11.7%, 20.4 decisions per game
+  takes when it could beat 19.8% (deck > 12: 19.3%), passes when it could throw in 35.7%
+  leads a trump 0.3%, beats with a trump 26.6% (with a plain card possible 3.9% of beats)
+runs/d4-lr1e4-buf2m/last.pt (step 243148) vs bot1: durak 11.2%, 20.4 decisions per game
+  takes when it could beat 23.0% (deck > 12: 23.3%), passes when it could throw in 40.7%
+  leads a trump 0.3%, beats with a trump 22.8% (with a plain card possible 3.3% of beats)

@@ -1,0 +1,6 @@
+target/
+core/testdata/
+.venv/
+__pycache__/
+train/runs/
+wasm/pkg/

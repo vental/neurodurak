@@ -1,0 +1,133 @@
+web/bench.html on an M4 Pro, headless, one thread, 16 games a setting (the same games as on the phone).
+
+=== Chromium (Playwright build), as is
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36; threads: 12; memory: 32 GB
+Done.
+Module 334 KB (load 2.10 ms, compile 3.10 ms), weights 4.9 MB (load 10.2 ms), SIMD on.
+
+network without search
+16 games against bot5 in 1 s: durak 50.0%, won 50.0%, draws 0.0%. Bot setup 8.80 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+network move | 323 | 0.14 | 0.10 | 0.30 | 0.30 | 0.50
+solver move in the endgame | 6 | 3.68 | 0.10 | 21.4 | 21.4 | 21.4
+endgame solved once | 16 | 2.34 | 0.40 | 3.90 | 27.0 | 27.0
+
+search on 16 deals and last-cards search
+16 games against bot5 in 5 s: durak 25.0%, won 62.5%, draws 12.5%. Search: 159 positions per decision, changes the network's move in 24.5% of decisions. Bot setup 3.90 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+search | 277 | 12.0 | 10.5 | 27.2 | 36.7 | 38.4
+— 7 or more cards in the deck | 229 | 11.4 | 10.3 | 25.3 | 36.7 | 38.4
+— 3–6 cards in the deck | 48 | 14.7 | 12.9 | 30.9 | 36.8 | 36.8
+last-cards search with 1–2 cards, gave a move | 21 | 34.0 | 12.4 | 117 | 125 | 125
+last-cards search gave no move, then network or search | 2 | 151 | 302 | 302 | 302 | 302
+endgame solved once | 16 | 0.46 | 0.30 | 1.90 | 2.10 | 2.10
+
+=== Chromium, the baseline compiler only (--js-flags=--liftoff-only)
+Module 334 KB (load 1.70 ms, compile 0.70 ms), weights 4.9 MB (load 7.80 ms), SIMD on.
+
+network without search
+16 games against bot5 in 1 s: durak 50.0%, won 50.0%, draws 0.0%. Bot setup 7.20 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+network move | 323 | 0.34 | 0.30 | 0.60 | 0.70 | 0.70
+solver move in the endgame | 6 | 5.43 | 0.20 | 31.6 | 31.6 | 31.6
+endgame solved once | 16 | 3.29 | 0.60 | 5.70 | 35.3 | 35.3
+
+search on 16 deals and last-cards search
+16 games against bot5 in 12 s: durak 25.0%, won 62.5%, draws 12.5%. Search: 159 positions per decision, changes the network's move in 24.5% of decisions. Bot setup 5.80 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+search | 277 | 29.7 | 26.4 | 65.3 | 92.0 | 95.5
+— 7 or more cards in the deck | 229 | 28.5 | 26.0 | 63.4 | 93.8 | 95.5
+— 3–6 cards in the deck | 48 | 35.3 | 31.8 | 77.9 | 92.0 | 92.0
+last-cards search with 1–2 cards, gave a move | 21 | 55.9 | 22.4 | 196 | 202 | 202
+last-cards search gave no move, then network or search | 2 | 235 | 470 | 470 | 470 | 470
+endgame solved once | 16 | 0.77 | 0.30 | 3.40 | 3.70 | 3.70
+
+=== WebKit (Playwright build), as is
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15; threads: 8
+Done.
+Module 334 KB (load 1.00 ms, compile 6.00 ms), weights 4.9 MB (load 8.00 ms), SIMD on.
+
+network without search
+16 games against bot5 in 1 s: durak 50.0%, won 50.0%, draws 0.0%. Bot setup 13.0 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+network move | 323 | 0.15 | 0.00 | 1.00 | 1.00 | 1.00
+solver move in the endgame | 6 | 2.50 | 0.00 | 14.0 | 14.0 | 14.0
+endgame solved once | 16 | 1.63 | 0.00 | 3.00 | 18.0 | 18.0
+
+search on 16 deals and last-cards search
+16 games against bot5 in 5 s: durak 25.0%, won 62.5%, draws 12.5%. Search: 159 positions per decision, changes the network's move in 24.5% of decisions. Bot setup 4.00 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+search | 277 | 11.8 | 10.0 | 26.0 | 37.0 | 39.0
+— 7 or more cards in the deck | 229 | 11.3 | 10.0 | 25.0 | 37.0 | 39.0
+— 3–6 cards in the deck | 48 | 14.3 | 13.0 | 31.0 | 37.0 | 37.0
+last-cards search with 1–2 cards, gave a move | 21 | 25.8 | 10.0 | 91.0 | 98.0 | 98.0
+last-cards search gave no move, then network or search | 2 | 124 | 248 | 248 | 248 | 248
+endgame solved once | 16 | 0.50 | 0.00 | 1.00 | 2.00 | 2.00
+
+=== WebKit, no JIT: WebAssembly runs in the interpreter (JSC_useJIT=false)
+Module 334 KB (load 1.00 ms, compile 4.00 ms), weights 4.9 MB (load 6.00 ms), SIMD on.
+
+network without search
+16 games against bot5 in 13 s: durak 50.0%, won 50.0%, draws 0.0%. Bot setup 51.0 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+network move | 323 | 5.81 | 6.00 | 9.00 | 11.0 | 13.0
+solver move in the endgame | 6 | 51.3 | 2.00 | 299 | 299 | 299
+endgame solved once | 16 | 31.1 | 5.00 | 54.0 | 340 | 340
+
+search on 16 deals and last-cards search
+16 games against bot5 in 158 s: durak 25.0%, won 62.5%, draws 12.5%. Search: 159 positions per decision, changes the network's move in 24.5% of decisions. Bot setup 52.0 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+search | 277 | 479 | 428 | 1059 | 1512 | 1600
+— 7 or more cards in the deck | 229 | 464 | 425 | 1023 | 1552 | 1600
+— 3–6 cards in the deck | 48 | 550 | 499 | 1279 | 1512 | 1512
+last-cards search with 1–2 cards, gave a move | 21 | 403 | 166 | 1400 | 1425 | 1425
+last-cards search gave no move, then network or search | 2 | 1950 | 3900 | 3900 | 3900 | 3900
+endgame solved once | 16 | 5.38 | 2.00 | 21.0 | 28.0 | 28.0
+
+=== WebKit, plain http to this machine's LAN address (an insecure origin): the same as with no JIT
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15; threads: 8; page over http, insecure origin
+Done.
+Module 334 KB (load 2.00 ms, compile 4.00 ms), weights 4.9 MB (load 6.00 ms), SIMD on.
+
+network without search
+16 games against bot5 in 12 s: durak 50.0%, won 50.0%, draws 0.0%. Bot setup 51.0 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+network move | 323 | 5.70 | 6.00 | 9.00 | 11.0 | 13.0
+solver move in the endgame | 6 | 50.7 | 2.00 | 296 | 296 | 296
+endgame solved once | 16 | 30.6 | 5.00 | 54.0 | 335 | 335
+
+=== WebKit, plain http to localhost
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15; threads: 8; page over http
+Done.
+Module 334 KB (load 2.00 ms, compile 3.00 ms), weights 4.9 MB (load 5.00 ms), SIMD on.
+
+network without search
+16 games against bot5 in 1 s: durak 50.0%, won 50.0%, draws 0.0%. Bot setup 6.00 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+network move | 323 | 0.13 | 0.00 | 1.00 | 1.00 | 1.00
+solver move in the endgame | 6 | 2.33 | 0.00 | 13.0 | 13.0 | 13.0
+endgame solved once | 16 | 1.50 | 0.00 | 2.00 | 18.0 | 18.0
+
+=== WebKit, https to localhost, a self-signed certificate (nn/wasm/serve.py)
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15; threads: 8; page over https
+Done.
+Module 334 KB (load 5.00 ms, compile 1.00 ms), weights 4.9 MB (load 9.00 ms), SIMD on.
+
+network without search
+16 games against bot5 in 1 s: durak 50.0%, won 50.0%, draws 0.0%. Bot setup 7.00 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+network move | 323 | 0.14 | 0.00 | 1.00 | 1.00 | 1.00
+solver move in the endgame | 6 | 2.33 | 0.00 | 14.0 | 14.0 | 14.0
+endgame solved once | 16 | 1.63 | 0.00 | 2.00 | 18.0 | 18.0
+
+=== Chromium, plain http to the LAN address
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36; threads: 12; page over http, insecure origin
+Done.
+Module 334 KB (load 1.80 ms, compile 1.70 ms), weights 4.9 MB (load 6.90 ms), SIMD on.
+
+network without search
+16 games against bot5 in 1 s: durak 50.0%, won 50.0%, draws 0.0%. Bot setup 7.70 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+network move | 323 | 0.14 | 0.10 | 0.30 | 0.30 | 0.60
+solver move in the endgame | 6 | 3.40 | 0.10 | 19.7 | 19.7 | 19.7
+endgame solved once | 16 | 2.11 | 0.40 | 3.20 | 23.5 | 23.5

@@ -1,0 +1,50 @@
+# Namespace, work volume and the dev pod (no GPU) for training durak.
+# See README.md here. Apply: kubectl apply -f nn/k8s/dev.yaml
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: durak
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: durak-work
+  namespace: durak
+spec:
+  accessModes: [ReadWriteOnce]
+  storageClassName: zfs-nvme
+  resources:
+    requests:
+      storage: 25Gi
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: durak-dev
+  namespace: durak
+  labels:
+    app: durak
+spec:
+  terminationGracePeriodSeconds: 5
+  containers:
+    - name: dev
+      image: docker.io/library/python:3.12-bookworm@sha256:d1f53c761efb83cc3c238a8ee02e85384c7482f2b282fcbc817e5a38e3d55cd7
+      command: [sleep, infinity]
+      workingDir: /work
+      env:
+        - { name: HOME, value: /work/home }
+        - { name: CARGO_HOME, value: /work/cargo }
+        - { name: RUSTUP_HOME, value: /work/rustup }
+        - { name: UV_CACHE_DIR, value: /work/cache/uv }
+        - { name: UV_PYTHON_INSTALL_DIR, value: /work/python }
+        - { name: VIRTUAL_ENV, value: /work/venv }
+        - { name: PATH, value: /work/venv/bin:/work/cargo/bin:/work/home/.local/bin:/usr/local/bin:/usr/bin:/bin }
+      resources:
+        requests: { cpu: "1", memory: 2Gi }
+        limits: { cpu: "12", memory: 32Gi }
+      volumeMounts:
+        - { name: work, mountPath: /work }
+  volumes:
+    - name: work
+      persistentVolumeClaim:
+        claimName: durak-work

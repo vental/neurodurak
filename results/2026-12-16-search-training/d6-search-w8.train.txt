@@ -1,0 +1,716 @@
+resuming from /work/runs/d4-lr1e4-buf2m/last.guess.pt: step 243148, 248,984,424 samples
+1,283,173 parameters on cuda; run /work/runs/d6-search-w8, session 1
+ 120.5 min  step 243633  samples 249,481,240  17,107 decisions/s  loss value 0.7081 guess 0.4861  [bot5 durak 43% of 1211, bot1 durak 12% of 1267, net durak 47% of 9096]
+         pool 6.4 threads: solve 37%, endgame moves 2%, bots 60%, rest 2% (solves out of budget 7.5%); loop: wait 12%, choose 15%, train 19%, search 52%
+         search: 159 decisions/s, 150 positions each, another move than the network's in 27.2%, values 0.100 apart from the network's, 16,438 rows kept
+ 121.0 min  step 244183  samples 250,044,700  18,785 decisions/s  loss value 0.7151 guess 0.4877 search 0.0247  [net durak 47% of 10681, bot5 durak 44% of 1344, bot1 durak 14% of 1329]
+         pool 6.9 threads: solve 39%, endgame moves 2%, bots 58%, rest 2% (solves out of budget 7.3%); loop: wait 11%, choose 15%, train 23%, search 48%
+         search: 119 decisions/s, 150 positions each, another move than the network's in 26.0%, values 0.102 apart from the network's, 28,429 rows kept
+ 121.5 min  step 244659  samples 250,531,992  16,149 decisions/s  loss value 0.7212 search 0.0199 guess 0.4872  [net durak 47% of 9323, bot1 durak 11% of 1155, bot5 durak 43% of 1216]
+         pool 6.6 threads: solve 35%, endgame moves 1%, bots 63%, rest 1% (solves out of budget 7.2%); loop: wait 11%, choose 14%, train 21%, search 52%
+         search: 136 decisions/s, 153 positions each, another move than the network's in 26.1%, values 0.102 apart from the network's, 42,115 rows kept
+ 122.0 min  step 245162  samples 251,047,532  17,187 decisions/s  loss value 0.7283 search 0.0190 guess 0.4871  [net durak 47% of 9881, bot5 durak 45% of 1238, bot1 durak 12% of 1228]
+         pool 6.8 threads: solve 36%, endgame moves 2%, bots 61%, rest 1% (solves out of budget 6.9%); loop: wait 12%, choose 14%, train 22%, search 50%
+         search: 119 decisions/s, 152 positions each, another move than the network's in 26.2%, values 0.101 apart from the network's, 54,098 rows kept
+ 122.5 min  step 245648  samples 251,545,200  16,059 decisions/s  loss value 0.7349 search 0.0191 guess 0.4873  [net durak 48% of 9471, bot1 durak 14% of 1224, bot5 durak 44% of 1225]
+         pool 6.6 threads: solve 38%, endgame moves 2%, bots 60%, rest 1% (solves out of budget 7.9%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 123 decisions/s, 153 positions each, another move than the network's in 26.1%, values 0.098 apart from the network's, 66,889 rows kept
+ 123.0 min  step 246167  samples 252,076,641  17,625 decisions/s  loss value 0.7375 search 0.0186 guess 0.4867  [net durak 47% of 10145, bot1 durak 10% of 1270, bot5 durak 44% of 1299]
+         pool 7.0 threads: solve 38%, endgame moves 2%, bots 59%, rest 1% (solves out of budget 7.5%); loop: wait 12%, choose 15%, train 23%, search 49%
+         search: 111 decisions/s, 152 positions each, another move than the network's in 25.4%, values 0.100 apart from the network's, 78,042 rows kept
+ 123.5 min  step 246658  samples 252,579,614  16,382 decisions/s  loss value 0.7376 search 0.0187 guess 0.4860  [net durak 47% of 9700, bot1 durak 13% of 1204, bot5 durak 44% of 1214]
+         pool 6.7 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.5%); loop: wait 13%, choose 14%, train 21%, search 50%
+         search: 117 decisions/s, 153 positions each, another move than the network's in 26.3%, values 0.097 apart from the network's, 90,016 rows kept
+ 124.0 min  step 247162  samples 253,095,238  17,143 decisions/s  loss value 0.7401 search 0.0183 guess 0.4855  [bot5 durak 43% of 1245, bot1 durak 11% of 1237, net durak 47% of 9823]
+         pool 6.8 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.1%); loop: wait 12%, choose 15%, train 22%, search 50%
+         search: 111 decisions/s, 154 positions each, another move than the network's in 25.1%, values 0.097 apart from the network's, 101,209 rows kept
+ 124.5 min  step 247674  samples 253,619,411  17,294 decisions/s  loss value 0.7386 search 0.0185 guess 0.4844  [net durak 48% of 9992, bot5 durak 40% of 1286, bot1 durak 12% of 1252]
+         pool 6.9 threads: solve 39%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.0%); loop: wait 12%, choose 14%, train 23%, search 50%
+         search: 101 decisions/s, 152 positions each, another move than the network's in 24.3%, values 0.096 apart from the network's, 111,379 rows kept
+ 125.1 min  step 248177  samples 254,135,067  16,817 decisions/s  loss value 0.7405 search 0.0179 guess 0.4834  [net durak 48% of 9821, bot1 durak 12% of 1226, bot5 durak 44% of 1251]
+         pool 6.8 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.3%); loop: wait 13%, choose 14%, train 22%, search 50%
+         search: 92 decisions/s, 154 positions each, another move than the network's in 25.5%, values 0.091 apart from the network's, 120,862 rows kept
+ 125.6 min  step 248664  samples 254,633,388  16,115 decisions/s  loss value 0.7410 search 0.0184 guess 0.4831  [net durak 48% of 9462, bot1 durak 11% of 1233, bot5 durak 43% of 1238]
+         pool 6.8 threads: solve 39%, endgame moves 2%, bots 58%, rest 1% (solves out of budget 8.2%); loop: wait 13%, choose 14%, train 21%, search 50%
+         search: 108 decisions/s, 153 positions each, another move than the network's in 24.9%, values 0.092 apart from the network's, 131,999 rows kept
+ 126.1 min  step 249171  samples 255,152,864  17,385 decisions/s  loss value 0.7406 search 0.0185 guess 0.4830  [bot1 durak 12% of 1165, net durak 47% of 9887, bot5 durak 44% of 1221]
+         pool 6.8 threads: solve 40%, endgame moves 1%, bots 57%, rest 1% (solves out of budget 8.1%); loop: wait 13%, choose 15%, train 22%, search 49%
+         search: 102 decisions/s, 153 positions each, another move than the network's in 24.3%, values 0.090 apart from the network's, 142,326 rows kept
+ 126.6 min  step 249661  samples 255,653,942  16,711 decisions/s  loss value 0.7414 search 0.0181 guess 0.4828  [bot1 durak 11% of 1175, net durak 47% of 9510, bot5 durak 45% of 1219]
+         pool 6.7 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 8.4%); loop: wait 12%, choose 14%, train 22%, search 50%
+         search: 111 decisions/s, 153 positions each, another move than the network's in 26.3%, values 0.091 apart from the network's, 153,507 rows kept
+ 127.1 min  step 250153  samples 256,157,792  16,759 decisions/s  loss value 0.7452 search 0.0183 guess 0.4826  [net durak 47% of 9385, bot1 durak 11% of 1219, bot5 durak 44% of 1204]
+         pool 6.9 threads: solve 40%, endgame moves 1%, bots 57%, rest 1% (solves out of budget 8.5%); loop: wait 12%, choose 15%, train 22%, search 50%
+         search: 119 decisions/s, 152 positions each, another move than the network's in 24.3%, values 0.093 apart from the network's, 165,493 rows kept
+ 127.6 min  step 250630  samples 256,646,512  15,920 decisions/s  loss value 0.7419 search 0.0186 guess 0.4821  [net durak 48% of 9053, bot5 durak 44% of 1134, bot1 durak 11% of 1192]
+         pool 6.7 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.7%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 117 decisions/s, 152 positions each, another move than the network's in 24.1%, values 0.094 apart from the network's, 177,518 rows kept
+ 128.1 min  step 251115  samples 257,142,980  16,491 decisions/s  loss value 0.7441 search 0.0190 guess 0.4820  [bot5 durak 41% of 1175, net durak 47% of 9369, bot1 durak 12% of 1200]
+         pool 7.1 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.8%); loop: wait 15%, choose 14%, train 22%, search 48%
+         search: 102 decisions/s, 152 positions each, another move than the network's in 25.5%, values 0.088 apart from the network's, 187,823 rows kept
+ 128.6 min  step 251588  samples 257,627,106  16,152 decisions/s  loss value 0.7452 search 0.0189 guess 0.4822  [net durak 48% of 9203, bot5 durak 41% of 1101, bot1 durak 12% of 1134]
+         pool 6.6 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.1%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 102 decisions/s, 154 positions each, another move than the network's in 24.4%, values 0.092 apart from the network's, 198,200 rows kept
+ 129.1 min  step 252087  samples 258,138,624  16,130 decisions/s  loss value 0.7474 search 0.0185 guess 0.4821  [net durak 47% of 9809, bot1 durak 11% of 1223, bot5 durak 41% of 1249]
+         pool 6.7 threads: solve 38%, endgame moves 2%, bots 58%, rest 1% (solves out of budget 8.1%); loop: wait 12%, choose 14%, train 21%, search 51%
+         search: 113 decisions/s, 152 positions each, another move than the network's in 23.5%, values 0.090 apart from the network's, 210,163 rows kept
+ 129.6 min  step 252577  samples 258,640,031  16,541 decisions/s  loss value 0.7502 search 0.0186 guess 0.4824  [net durak 47% of 9441, bot5 durak 41% of 1199, bot1 durak 13% of 1195]
+         pool 6.8 threads: solve 42%, endgame moves 1%, bots 55%, rest 1% (solves out of budget 9.2%); loop: wait 14%, choose 14%, train 22%, search 49%
+         search: 110 decisions/s, 150 positions each, another move than the network's in 24.4%, values 0.093 apart from the network's, 221,289 rows kept
+  [step 252955] vs bot1 (endgame: solver): durak 11.4% ± 1.2, won 83.2%, draws 5.4% (1280 mirrored pairs, 1 s)
+  [step 252955] vs bot5 (endgame: solver): durak 42.1% ± 1.9, won 53.4%, draws 4.6% (1280 mirrored pairs, 21 s)
+ 130.4 min  step 252957  samples 259,028,916  8,552 decisions/s  loss value 0.7516 search 0.0189 guess 0.4824  [net durak 47% of 7460, bot1 durak 11% of 977, bot5 durak 42% of 864]
+         pool 3.4 threads: solve 43%, endgame moves 3%, bots 53%, rest 1% (solves out of budget 9.3%); loop: wait 6%, choose 7%, train 11%, search 26%
+         search: 45 decisions/s, 154 positions each, another move than the network's in 23.9%, values 0.092 apart from the network's, 228,155 rows kept
+ 130.9 min  step 253441  samples 259,525,218  16,536 decisions/s  loss value 0.7489 search 0.0187 guess 0.4821  [net durak 48% of 9504, bot5 durak 45% of 1186, bot1 durak 12% of 1164]
+         pool 7.0 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.7%); loop: wait 14%, choose 15%, train 22%, search 48%
+         search: 94 decisions/s, 152 positions each, another move than the network's in 24.0%, values 0.090 apart from the network's, 237,660 rows kept
+ 131.4 min  step 253916  samples 260,011,829  15,627 decisions/s  loss value 0.7438 search 0.0192 guess 0.4821  [net durak 47% of 9150, bot5 durak 40% of 1174, bot1 durak 11% of 1172]
+         pool 6.6 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 9.0%); loop: wait 13%, choose 14%, train 21%, search 52%
+         search: 91 decisions/s, 152 positions each, another move than the network's in 24.4%, values 0.094 apart from the network's, 247,092 rows kept
+ 131.9 min  step 254407  samples 260,514,431  15,996 decisions/s  loss value 0.7423 search 0.0190 guess 0.4814  [bot5 durak 41% of 1240, net durak 46% of 9512, bot1 durak 13% of 1202]
+         pool 6.7 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.5%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 98 decisions/s, 151 positions each, another move than the network's in 24.7%, values 0.093 apart from the network's, 257,367 rows kept
+ 132.4 min  step 254947  samples 261,067,248  18,011 decisions/s  loss value 0.7405 search 0.0190 guess 0.4812  [net durak 47% of 10621, bot5 durak 44% of 1306, bot1 durak 13% of 1316]
+         pool 6.9 threads: solve 43%, endgame moves 2%, bots 54%, rest 2% (solves out of budget 8.5%); loop: wait 12%, choose 15%, train 23%, search 48%
+         search: 100 decisions/s, 151 positions each, another move than the network's in 23.2%, values 0.091 apart from the network's, 267,690 rows kept
+ 132.9 min  step 255453  samples 261,585,097  17,015 decisions/s  loss value 0.7403 search 0.0186 guess 0.4805  [net durak 47% of 9750, bot5 durak 43% of 1234, bot1 durak 12% of 1224]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 8.7%); loop: wait 13%, choose 15%, train 22%, search 49%
+         search: 93 decisions/s, 152 positions each, another move than the network's in 26.1%, values 0.089 apart from the network's, 277,219 rows kept
+ 133.4 min  step 255934  samples 262,078,103  16,448 decisions/s  loss value 0.7414 search 0.0189 guess 0.4804  [net durak 48% of 9240, bot5 durak 43% of 1189, bot1 durak 12% of 1152]
+         pool 6.8 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.2%); loop: wait 13%, choose 14%, train 21%, search 50%
+         search: 111 decisions/s, 152 positions each, another move than the network's in 24.2%, values 0.087 apart from the network's, 288,405 rows kept
+ 133.9 min  step 256437  samples 262,593,055  17,070 decisions/s  loss value 0.7401 search 0.0189 guess 0.4806  [net durak 48% of 9611, bot1 durak 12% of 1255, bot5 durak 42% of 1152]
+         pool 6.8 threads: solve 39%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.2%); loop: wait 13%, choose 14%, train 22%, search 50%
+         search: 127 decisions/s, 152 positions each, another move than the network's in 24.8%, values 0.090 apart from the network's, 301,311 rows kept
+ 134.5 min  step 256933  samples 263,100,637  16,411 decisions/s  loss value 0.7421 search 0.0186 guess 0.4802  [net durak 48% of 9465, bot5 durak 42% of 1168, bot1 durak 11% of 1205]
+         pool 6.6 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 8.9%); loop: wait 12%, choose 14%, train 21%, search 51%
+         search: 99 decisions/s, 150 positions each, another move than the network's in 25.0%, values 0.090 apart from the network's, 311,552 rows kept
+ 135.0 min  step 257446  samples 263,626,345  17,448 decisions/s  loss value 0.7411 search 0.0192 guess 0.4801  [net durak 47% of 9757, bot1 durak 11% of 1226, bot5 durak 44% of 1221]
+         pool 7.1 threads: solve 40%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 8.6%); loop: wait 13%, choose 15%, train 23%, search 47%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 23.4%, values 0.090 apart from the network's, 321,882 rows kept
+ 135.5 min  step 257921  samples 264,112,977  16,260 decisions/s  loss value 0.7449 search 0.0193 guess 0.4794  [net durak 48% of 9083, bot5 durak 42% of 1100, bot1 durak 12% of 1105]
+         pool 6.7 threads: solve 39%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.6%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 119 decisions/s, 151 positions each, another move than the network's in 24.9%, values 0.091 apart from the network's, 333,943 rows kept
+ 136.0 min  step 258366  samples 264,568,079  15,089 decisions/s  loss value 0.7482 search 0.0201 guess 0.4790  [net durak 48% of 8455, bot1 durak 11% of 1091, bot5 durak 45% of 1064]
+         pool 6.8 threads: solve 40%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.7%); loop: wait 14%, choose 13%, train 20%, search 51%
+         search: 128 decisions/s, 150 positions each, another move than the network's in 24.8%, values 0.088 apart from the network's, 346,824 rows kept
+ 136.5 min  step 258841  samples 265,054,394  16,195 decisions/s  loss value 0.7512 search 0.0192 guess 0.4788  [net durak 48% of 9385, bot1 durak 11% of 1131, bot5 durak 44% of 1224]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.1%); loop: wait 14%, choose 14%, train 21%, search 50%
+         search: 119 decisions/s, 150 positions each, another move than the network's in 24.1%, values 0.089 apart from the network's, 358,827 rows kept
+ 137.0 min  step 259322  samples 265,547,005  16,251 decisions/s  loss value 0.7499 search 0.0190 guess 0.4787  [net durak 47% of 9356, bot1 durak 11% of 1160, bot5 durak 42% of 1126]
+         pool 6.8 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.1%); loop: wait 13%, choose 14%, train 21%, search 50%
+         search: 101 decisions/s, 150 positions each, another move than the network's in 25.1%, values 0.090 apart from the network's, 369,166 rows kept
+ 137.5 min  step 259798  samples 266,034,261  16,203 decisions/s  loss value 0.7528 search 0.0199 guess 0.4789  [net durak 47% of 9119, bot5 durak 44% of 1118, bot1 durak 13% of 1167]
+         pool 6.5 threads: solve 41%, endgame moves 1%, bots 56%, rest 1% (solves out of budget 9.1%); loop: wait 13%, choose 13%, train 21%, search 52%
+         search: 102 decisions/s, 149 positions each, another move than the network's in 24.2%, values 0.090 apart from the network's, 379,436 rows kept
+ 138.0 min  step 260312  samples 266,560,646  17,592 decisions/s  loss value 0.7530 search 0.0193 guess 0.4792  [net durak 47% of 10001, bot5 durak 41% of 1212, bot1 durak 10% of 1196]
+         pool 7.1 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 8.7%); loop: wait 14%, choose 15%, train 22%, search 47%
+         search: 94 decisions/s, 151 positions each, another move than the network's in 24.2%, values 0.091 apart from the network's, 388,859 rows kept
+ 138.5 min  step 260777  samples 267,036,645  15,844 decisions/s  loss value 0.7532 search 0.0194 guess 0.4795  [net durak 47% of 8893, bot5 durak 39% of 1148, bot1 durak 12% of 1123]
+         pool 6.8 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.5%); loop: wait 13%, choose 14%, train 21%, search 50%
+         search: 119 decisions/s, 150 positions each, another move than the network's in 25.2%, values 0.093 apart from the network's, 400,847 rows kept
+ 139.0 min  step 261268  samples 267,539,570  16,069 decisions/s  loss value 0.7512 search 0.0200 guess 0.4795  [bot1 durak 11% of 1206, net durak 48% of 9452, bot5 durak 42% of 1152]
+         pool 6.6 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.6%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 90 decisions/s, 151 positions each, another move than the network's in 24.0%, values 0.092 apart from the network's, 410,278 rows kept
+ 139.5 min  step 261783  samples 268,067,650  17,632 decisions/s  loss value 0.7481 search 0.0194 guess 0.4793  [net durak 46% of 9913, bot5 durak 43% of 1279, bot1 durak 12% of 1265]
+         pool 6.9 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 8.8%); loop: wait 13%, choose 15%, train 23%, search 49%
+         search: 119 decisions/s, 151 positions each, another move than the network's in 25.2%, values 0.090 apart from the network's, 422,265 rows kept
+ 140.0 min  step 262280  samples 268,576,488  16,696 decisions/s  loss value 0.7466 search 0.0194 guess 0.4788  [bot5 durak 43% of 1181, net durak 48% of 9533, bot1 durak 11% of 1217]
+         pool 6.7 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 8.7%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 101 decisions/s, 153 positions each, another move than the network's in 25.3%, values 0.092 apart from the network's, 432,600 rows kept
+  [step 262660] vs bot1 (endgame: solver): durak 10.4% ± 1.2, won 83.9%, draws 5.7% (1280 mirrored pairs, 1 s)
+  [step 262660] vs bot5 (endgame: solver): durak 40.6% ± 1.8, won 55.2%, draws 4.2% (1280 mirrored pairs, 22 s)
+ 140.8 min  step 262661  samples 268,966,153  8,396 decisions/s  loss value 0.7448 search 0.0202 guess 0.4785  [net durak 47% of 7268, bot1 durak 10% of 927, bot5 durak 44% of 944]
+         pool 3.4 threads: solve 39%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.5%); loop: wait 6%, choose 7%, train 11%, search 24%
+         search: 61 decisions/s, 151 positions each, another move than the network's in 25.7%, values 0.086 apart from the network's, 442,120 rows kept
+ 141.3 min  step 263134  samples 269,450,744  16,107 decisions/s  loss value 0.7426 search 0.0203 guess 0.4781  [net durak 48% of 9093, bot5 durak 41% of 1141, bot1 durak 11% of 1111]
+         pool 6.9 threads: solve 42%, endgame moves 1%, bots 56%, rest 1% (solves out of budget 9.6%); loop: wait 14%, choose 15%, train 21%, search 50%
+         search: 94 decisions/s, 154 positions each, another move than the network's in 23.8%, values 0.088 apart from the network's, 451,584 rows kept
+ 141.8 min  step 263599  samples 269,926,548  15,500 decisions/s  loss value 0.7445 search 0.0206 guess 0.4778  [net durak 47% of 8960, bot5 durak 40% of 1132, bot1 durak 13% of 1013]
+         pool 6.6 threads: solve 41%, endgame moves 1%, bots 56%, rest 1% (solves out of budget 9.6%); loop: wait 13%, choose 14%, train 20%, search 52%
+         search: 108 decisions/s, 153 positions each, another move than the network's in 25.9%, values 0.090 apart from the network's, 462,777 rows kept
+ 142.3 min  step 264099  samples 270,438,857  16,727 decisions/s  loss value 0.7437 search 0.0195 guess 0.4776  [bot5 durak 43% of 1241, net durak 46% of 9601, bot1 durak 12% of 1223]
+         pool 6.6 threads: solve 39%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.0%); loop: wait 12%, choose 14%, train 22%, search 51%
+         search: 92 decisions/s, 149 positions each, another move than the network's in 24.9%, values 0.093 apart from the network's, 472,211 rows kept
+ 142.8 min  step 264630  samples 270,982,414  18,180 decisions/s  loss value 0.7431 search 0.0198 guess 0.4768  [net durak 47% of 10037, bot1 durak 11% of 1312, bot5 durak 41% of 1209]
+         pool 7.1 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 8.9%); loop: wait 14%, choose 15%, train 23%, search 47%
+         search: 85 decisions/s, 151 positions each, another move than the network's in 22.9%, values 0.087 apart from the network's, 480,785 rows kept
+ 143.3 min  step 265113  samples 271,477,068  16,447 decisions/s  loss value 0.7440 search 0.0193 guess 0.4767  [bot5 durak 42% of 1149, net durak 48% of 8973, bot1 durak 13% of 1103]
+         pool 6.8 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.8%); loop: wait 13%, choose 14%, train 22%, search 50%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 24.9%, values 0.087 apart from the network's, 491,102 rows kept
+ 143.8 min  step 265616  samples 271,991,684  17,141 decisions/s  loss value 0.7456 search 0.0198 guess 0.4767  [net durak 47% of 9561, bot5 durak 44% of 1154, bot1 durak 13% of 1149]
+         pool 6.7 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.1%); loop: wait 12%, choose 14%, train 22%, search 50%
+         search: 102 decisions/s, 152 positions each, another move than the network's in 25.0%, values 0.087 apart from the network's, 501,408 rows kept
+ 144.3 min  step 266113  samples 272,501,278  17,003 decisions/s  loss value 0.7446 search 0.0194 guess 0.4766  [net durak 47% of 9745, bot5 durak 43% of 1152, bot1 durak 11% of 1259]
+         pool 6.5 threads: solve 43%, endgame moves 2%, bots 53%, rest 2% (solves out of budget 8.1%); loop: wait 11%, choose 14%, train 22%, search 52%
+         search: 111 decisions/s, 152 positions each, another move than the network's in 24.1%, values 0.088 apart from the network's, 512,597 rows kept
+ 144.8 min  step 266612  samples 273,012,212  16,779 decisions/s  loss value 0.7446 search 0.0199 guess 0.4770  [net durak 47% of 9534, bot5 durak 42% of 1214, bot1 durak 11% of 1165]
+         pool 6.9 threads: solve 40%, endgame moves 1%, bots 57%, rest 1% (solves out of budget 9.1%); loop: wait 13%, choose 14%, train 22%, search 49%
+         search: 110 decisions/s, 151 positions each, another move than the network's in 24.6%, values 0.093 apart from the network's, 523,831 rows kept
+ 145.3 min  step 267087  samples 273,498,552  16,218 decisions/s  loss value 0.7480 search 0.0201 guess 0.4778  [net durak 47% of 9152, bot5 durak 39% of 1175, bot1 durak 11% of 1137]
+         pool 7.0 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.5%); loop: wait 15%, choose 14%, train 21%, search 49%
+         search: 102 decisions/s, 153 positions each, another move than the network's in 24.2%, values 0.089 apart from the network's, 534,207 rows kept
+ 145.8 min  step 267577  samples 274,000,184  16,751 decisions/s  loss value 0.7497 search 0.0202 guess 0.4778  [net durak 48% of 9418, bot1 durak 11% of 1164, bot5 durak 42% of 1171]
+         pool 6.7 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.0%); loop: wait 13%, choose 15%, train 21%, search 50%
+         search: 111 decisions/s, 151 positions each, another move than the network's in 24.5%, values 0.088 apart from the network's, 545,372 rows kept
+ 146.3 min  step 268062  samples 274,496,472  16,529 decisions/s  loss value 0.7501 search 0.0195 guess 0.4781  [net durak 47% of 9114, bot5 durak 45% of 1171, bot1 durak 11% of 1059]
+         pool 6.8 threads: solve 42%, endgame moves 1%, bots 55%, rest 1% (solves out of budget 9.5%); loop: wait 14%, choose 14%, train 21%, search 50%
+         search: 102 decisions/s, 151 positions each, another move than the network's in 24.5%, values 0.089 apart from the network's, 555,732 rows kept
+ 146.8 min  step 268538  samples 274,984,714  15,957 decisions/s  loss value 0.7500 search 0.0199 guess 0.4779  [net durak 47% of 9063, bot1 durak 13% of 1122, bot5 durak 43% of 1125]
+         pool 6.4 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.6%); loop: wait 12%, choose 14%, train 21%, search 53%
+         search: 100 decisions/s, 152 positions each, another move than the network's in 22.9%, values 0.093 apart from the network's, 566,036 rows kept
+ 147.3 min  step 269044  samples 275,502,073  17,264 decisions/s  loss value 0.7479 search 0.0200 guess 0.4773  [net durak 47% of 9592, bot1 durak 11% of 1196, bot5 durak 43% of 1148]
+         pool 6.8 threads: solve 43%, endgame moves 1%, bots 54%, rest 1% (solves out of budget 9.3%); loop: wait 12%, choose 15%, train 23%, search 49%
+         search: 94 decisions/s, 153 positions each, another move than the network's in 24.9%, values 0.089 apart from the network's, 575,529 rows kept
+ 147.8 min  step 269553  samples 276,023,446  17,307 decisions/s  loss value 0.7497 search 0.0200 guess 0.4778  [bot5 durak 39% of 1248, net durak 48% of 9703, bot1 durak 10% of 1160]
+         pool 7.0 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.6%); loop: wait 13%, choose 15%, train 22%, search 48%
+         search: 102 decisions/s, 156 positions each, another move than the network's in 23.8%, values 0.093 apart from the network's, 585,866 rows kept
+ 148.3 min  step 270034  samples 276,515,853  16,050 decisions/s  loss value 0.7500 search 0.0199 guess 0.4775  [net durak 47% of 9104, bot5 durak 41% of 1130, bot1 durak 10% of 1192]
+         pool 6.5 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.1%); loop: wait 12%, choose 14%, train 21%, search 52%
+         search: 109 decisions/s, 150 positions each, another move than the network's in 25.6%, values 0.089 apart from the network's, 597,014 rows kept
+ 148.8 min  step 270567  samples 277,062,028  18,249 decisions/s  loss value 0.7501 search 0.0203 guess 0.4775  [net durak 47% of 10139, bot1 durak 11% of 1255, bot5 durak 40% of 1233]
+         pool 7.0 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 8.8%); loop: wait 13%, choose 15%, train 23%, search 48%
+         search: 102 decisions/s, 152 positions each, another move than the network's in 24.5%, values 0.086 apart from the network's, 607,375 rows kept
+ 149.3 min  step 271031  samples 277,536,717  15,831 decisions/s  loss value 0.7519 search 0.0203 guess 0.4775  [net durak 47% of 8866, bot5 durak 40% of 1144, bot1 durak 12% of 1170]
+         pool 6.5 threads: solve 40%, endgame moves 1%, bots 58%, rest 1% (solves out of budget 8.6%); loop: wait 13%, choose 14%, train 21%, search 52%
+         search: 85 decisions/s, 152 positions each, another move than the network's in 25.2%, values 0.088 apart from the network's, 615,979 rows kept
+ 149.8 min  step 271511  samples 278,028,668  16,316 decisions/s  loss value 0.7510 search 0.0201 guess 0.4774  [net durak 48% of 9169, bot1 durak 12% of 1164, bot5 durak 40% of 1174]
+         pool 7.0 threads: solve 42%, endgame moves 1%, bots 55%, rest 1% (solves out of budget 9.8%); loop: wait 14%, choose 15%, train 21%, search 48%
+         search: 94 decisions/s, 151 positions each, another move than the network's in 24.2%, values 0.085 apart from the network's, 625,463 rows kept
+ 150.4 min  step 271995  samples 278,524,721  15,659 decisions/s  loss value 0.7489 search 0.0197 guess 0.4766  [net durak 47% of 9395, bot1 durak 11% of 1184, bot5 durak 42% of 1182]
+         pool 6.6 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.3%); loop: wait 14%, choose 13%, train 20%, search 52%
+         search: 97 decisions/s, 149 positions each, another move than the network's in 23.5%, values 0.090 apart from the network's, 635,765 rows kept
+  [step 272409] vs bot1 (endgame: solver): durak 11.6% ± 1.2, won 82.7%, draws 5.7% (1280 mirrored pairs, 1 s)
+  [step 272409] vs bot5 (endgame: solver): durak 42.5% ± 1.9, won 52.5%, draws 5.0% (1280 mirrored pairs, 23 s)
+ 151.2 min  step 272409  samples 278,948,630  8,503 decisions/s  loss value 0.7491 search 0.0202 guess 0.4764  [net durak 47% of 7661, bot1 durak 11% of 957, bot5 durak 41% of 1041]
+         pool 3.7 threads: solve 40%, endgame moves 1%, bots 57%, rest 1% (solves out of budget 10.0%); loop: wait 7%, choose 8%, train 11%, search 25%
+         search: 62 decisions/s, 149 positions each, another move than the network's in 24.8%, values 0.089 apart from the network's, 646,006 rows kept
+ 151.7 min  step 272887  samples 279,438,052  16,323 decisions/s  loss value 0.7464 search 0.0200 guess 0.4762  [net durak 47% of 9239, bot1 durak 11% of 1139, bot5 durak 41% of 1141]
+         pool 6.6 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.0%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 94 decisions/s, 148 positions each, another move than the network's in 22.7%, values 0.088 apart from the network's, 655,363 rows kept
+ 152.2 min  step 273397  samples 279,959,471  17,328 decisions/s  loss value 0.7473 search 0.0200 guess 0.4758  [bot1 durak 12% of 1224, net durak 48% of 9501, bot5 durak 42% of 1147]
+         pool 7.0 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.4%); loop: wait 13%, choose 15%, train 23%, search 48%
+         search: 85 decisions/s, 151 positions each, another move than the network's in 25.4%, values 0.091 apart from the network's, 663,993 rows kept
+ 152.7 min  step 273894  samples 280,468,497  16,365 decisions/s  loss value 0.7463 search 0.0201 guess 0.4761  [net durak 48% of 9368, bot1 durak 10% of 1238, bot5 durak 41% of 1148]
+         pool 6.5 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.0%); loop: wait 12%, choose 14%, train 21%, search 52%
+         search: 107 decisions/s, 149 positions each, another move than the network's in 25.2%, values 0.087 apart from the network's, 675,098 rows kept
+ 153.2 min  step 274387  samples 280,973,561  16,865 decisions/s  loss value 0.7471 search 0.0202 guess 0.4767  [net durak 46% of 9394, bot5 durak 40% of 1164, bot1 durak 11% of 1152]
+         pool 6.6 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 8.8%); loop: wait 11%, choose 14%, train 22%, search 51%
+         search: 94 decisions/s, 152 positions each, another move than the network's in 25.3%, values 0.085 apart from the network's, 684,631 rows kept
+ 153.7 min  step 274934  samples 281,534,060  17,596 decisions/s  loss value 0.7451 search 0.0203 guess 0.4767  [net durak 46% of 10389, bot5 durak 40% of 1301, bot1 durak 12% of 1244]
+         pool 6.9 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 8.7%); loop: wait 12%, choose 15%, train 23%, search 49%
+         search: 113 decisions/s, 150 positions each, another move than the network's in 25.2%, values 0.088 apart from the network's, 696,638 rows kept
+ 154.2 min  step 275392  samples 282,002,617  15,627 decisions/s  loss value 0.7408 search 0.0200 guess 0.4767  [net durak 47% of 8724, bot5 durak 39% of 1077, bot1 durak 11% of 1087]
+         pool 6.6 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 9.2%); loop: wait 13%, choose 14%, train 20%, search 51%
+         search: 94 decisions/s, 151 positions each, another move than the network's in 24.6%, values 0.089 apart from the network's, 706,075 rows kept
+ 154.7 min  step 275923  samples 282,546,144  18,118 decisions/s  loss value 0.7410 search 0.0199 guess 0.4757  [net durak 47% of 10230, bot5 durak 40% of 1187, bot1 durak 12% of 1267]
+         pool 7.3 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.0%); loop: wait 13%, choose 16%, train 24%, search 46%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 24.4%, values 0.091 apart from the network's, 716,380 rows kept
+ 155.2 min  step 276401  samples 283,035,723  15,869 decisions/s  loss value 0.7412 search 0.0194 guess 0.4758  [net durak 48% of 9190, bot1 durak 10% of 1155, bot5 durak 41% of 1064]
+         pool 6.6 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.8%); loop: wait 13%, choose 14%, train 20%, search 52%
+         search: 108 decisions/s, 149 positions each, another move than the network's in 23.4%, values 0.089 apart from the network's, 727,490 rows kept
+ 155.7 min  step 276928  samples 283,575,331  18,010 decisions/s  loss value 0.7427 search 0.0200 guess 0.4750  [net durak 46% of 10026, bot5 durak 41% of 1240, bot1 durak 12% of 1219]
+         pool 6.8 threads: solve 41%, endgame moves 2%, bots 56%, rest 2% (solves out of budget 8.1%); loop: wait 11%, choose 15%, train 23%, search 49%
+         search: 102 decisions/s, 148 positions each, another move than the network's in 24.9%, values 0.088 apart from the network's, 737,740 rows kept
+ 156.2 min  step 277419  samples 284,078,523  16,782 decisions/s  loss value 0.7414 search 0.0201 guess 0.4754  [net durak 47% of 9370, bot5 durak 41% of 1133, bot1 durak 11% of 1146]
+         pool 6.8 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.4%); loop: wait 13%, choose 14%, train 22%, search 50%
+         search: 111 decisions/s, 150 positions each, another move than the network's in 22.6%, values 0.086 apart from the network's, 748,801 rows kept
+ 156.8 min  step 277904  samples 284,575,334  15,995 decisions/s  loss value 0.7392 search 0.0200 guess 0.4751  [bot1 durak 11% of 1129, bot5 durak 41% of 1212, net durak 47% of 9358]
+         pool 6.6 threads: solve 39%, endgame moves 2%, bots 58%, rest 1% (solves out of budget 8.4%); loop: wait 13%, choose 14%, train 20%, search 52%
+         search: 91 decisions/s, 152 positions each, another move than the network's in 25.4%, values 0.089 apart from the network's, 758,238 rows kept
+ 157.3 min  step 278399  samples 285,082,069  16,220 decisions/s  loss value 0.7375 search 0.0197 guess 0.4752  [net durak 49% of 9337, bot5 durak 42% of 1155, bot1 durak 11% of 1194]
+         pool 6.8 threads: solve 41%, endgame moves 1%, bots 56%, rest 1% (solves out of budget 9.8%); loop: wait 13%, choose 15%, train 21%, search 50%
+         search: 98 decisions/s, 148 positions each, another move than the network's in 23.6%, values 0.090 apart from the network's, 768,517 rows kept
+ 157.8 min  step 278853  samples 285,546,387  15,450 decisions/s  loss value 0.7407 search 0.0203 guess 0.4755  [net durak 48% of 8574, bot1 durak 9% of 1053, bot5 durak 40% of 1108]
+         pool 6.8 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.4%); loop: wait 15%, choose 14%, train 20%, search 50%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 25.4%, values 0.085 apart from the network's, 778,844 rows kept
+ 158.3 min  step 279345  samples 286,050,224  16,492 decisions/s  loss value 0.7397 search 0.0200 guess 0.4752  [net durak 47% of 9346, bot5 durak 39% of 1224, bot1 durak 11% of 1229]
+         pool 7.0 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.7%); loop: wait 15%, choose 15%, train 21%, search 49%
+         search: 101 decisions/s, 150 positions each, another move than the network's in 23.6%, values 0.088 apart from the network's, 789,172 rows kept
+ 158.8 min  step 279820  samples 286,537,270  16,265 decisions/s  loss value 0.7375 search 0.0198 guess 0.4753  [net durak 48% of 9176, bot1 durak 12% of 1083, bot5 durak 40% of 1171]
+         pool 7.0 threads: solve 41%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 9.3%); loop: wait 15%, choose 14%, train 21%, search 49%
+         search: 102 decisions/s, 148 positions each, another move than the network's in 24.4%, values 0.090 apart from the network's, 799,416 rows kept
+ 159.3 min  step 280261  samples 286,988,756  14,994 decisions/s  loss value 0.7391 search 0.0197 guess 0.4755  [net durak 47% of 8270, bot5 durak 40% of 1049, bot1 durak 12% of 1006]
+         pool 6.5 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.5%); loop: wait 13%, choose 13%, train 20%, search 53%
+         search: 102 decisions/s, 152 positions each, another move than the network's in 25.1%, values 0.087 apart from the network's, 809,700 rows kept
+ 159.8 min  step 280775  samples 287,515,079  17,483 decisions/s  loss value 0.7396 search 0.0200 guess 0.4755  [net durak 48% of 9856, bot5 durak 39% of 1227, bot1 durak 12% of 1251]
+         pool 7.0 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.2%); loop: wait 13%, choose 15%, train 23%, search 48%
+         search: 85 decisions/s, 152 positions each, another move than the network's in 24.7%, values 0.089 apart from the network's, 818,352 rows kept
+ 160.3 min  step 281234  samples 287,985,104  15,674 decisions/s  loss value 0.7401 search 0.0206 guess 0.4757  [bot5 durak 40% of 1192, net durak 47% of 8806, bot1 durak 12% of 1122]
+         pool 6.7 threads: solve 39%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.9%); loop: wait 14%, choose 14%, train 20%, search 51%
+         search: 119 decisions/s, 151 positions each, another move than the network's in 24.1%, values 0.086 apart from the network's, 830,410 rows kept
+ 160.8 min  step 281748  samples 288,511,618  17,562 decisions/s  loss value 0.7435 search 0.0203 guess 0.4761  [bot5 durak 39% of 1237, net durak 47% of 9772, bot1 durak 12% of 1222]
+         pool 7.1 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 8.6%); loop: wait 13%, choose 15%, train 22%, search 49%
+         search: 102 decisions/s, 152 positions each, another move than the network's in 25.0%, values 0.085 apart from the network's, 840,779 rows kept
+  [step 282126] vs bot1 (endgame: solver): durak 10.8% ± 1.2, won 83.4%, draws 5.8% (1280 mirrored pairs, 1 s)
+  [step 282126] vs bot5 (endgame: solver): durak 38.8% ± 1.8, won 55.5%, draws 5.7% (1280 mirrored pairs, 23 s)
+ 161.6 min  step 282126  samples 288,898,671  7,892 decisions/s  loss value 0.7406 search 0.0200 guess 0.4760  [net durak 47% of 7355, bot5 durak 46% of 906, bot1 durak 12% of 880]
+         pool 3.2 threads: solve 39%, endgame moves 2%, bots 58%, rest 1% (solves out of budget 8.4%); loop: wait 6%, choose 7%, train 10%, search 27%
+         search: 63 decisions/s, 150 positions each, another move than the network's in 22.6%, values 0.084 apart from the network's, 851,020 rows kept
+ 162.1 min  step 282633  samples 289,417,328  17,145 decisions/s  loss value 0.7438 search 0.0203 guess 0.4759  [net durak 47% of 9725, bot5 durak 43% of 1249, bot1 durak 11% of 1216]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 8.6%); loop: wait 12%, choose 15%, train 23%, search 48%
+         search: 118 decisions/s, 150 positions each, another move than the network's in 23.9%, values 0.082 apart from the network's, 863,039 rows kept
+ 162.6 min  step 283110  samples 289,905,824  15,459 decisions/s  loss value 0.7445 search 0.0204 guess 0.4759  [net durak 48% of 9183, bot1 durak 11% of 1147, bot5 durak 42% of 1151]
+         pool 6.6 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.4%); loop: wait 13%, choose 13%, train 20%, search 52%
+         search: 89 decisions/s, 151 positions each, another move than the network's in 24.6%, values 0.087 apart from the network's, 872,564 rows kept
+ 163.1 min  step 283617  samples 290,425,141  17,282 decisions/s  loss value 0.7457 search 0.0203 guess 0.4754  [net durak 47% of 9651, bot5 durak 42% of 1204, bot1 durak 10% of 1158]
+         pool 7.0 threads: solve 41%, endgame moves 1%, bots 56%, rest 1% (solves out of budget 9.0%); loop: wait 13%, choose 15%, train 22%, search 49%
+         search: 94 decisions/s, 151 positions each, another move than the network's in 24.5%, values 0.091 apart from the network's, 882,047 rows kept
+ 163.6 min  step 284125  samples 290,945,553  17,291 decisions/s  loss value 0.7444 search 0.0205 guess 0.4751  [bot1 durak 11% of 1202, net durak 47% of 9706, bot5 durak 39% of 1215]
+         pool 6.9 threads: solve 45%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 9.9%); loop: wait 13%, choose 15%, train 22%, search 49%
+         search: 94 decisions/s, 152 positions each, another move than the network's in 25.9%, values 0.089 apart from the network's, 891,474 rows kept
+ 164.1 min  step 284595  samples 291,426,256  16,099 decisions/s  loss value 0.7448 search 0.0206 guess 0.4750  [bot1 durak 11% of 1052, bot5 durak 41% of 1131, net durak 47% of 8887]
+         pool 6.4 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 8.6%); loop: wait 12%, choose 14%, train 21%, search 52%
+         search: 94 decisions/s, 150 positions each, another move than the network's in 24.7%, values 0.086 apart from the network's, 901,001 rows kept
+ 164.6 min  step 285115  samples 291,959,263  17,772 decisions/s  loss value 0.7434 search 0.0199 guess 0.4747  [net durak 47% of 9901, bot1 durak 12% of 1229, bot5 durak 42% of 1209]
+         pool 6.9 threads: solve 40%, endgame moves 2%, bots 57%, rest 2% (solves out of budget 8.1%); loop: wait 12%, choose 15%, train 23%, search 49%
+         search: 102 decisions/s, 149 positions each, another move than the network's in 23.8%, values 0.088 apart from the network's, 911,299 rows kept
+ 165.1 min  step 285602  samples 292,457,839  16,471 decisions/s  loss value 0.7448 search 0.0205 guess 0.4747  [net durak 47% of 9189, bot5 durak 39% of 1160, bot1 durak 13% of 1138]
+         pool 6.6 threads: solve 37%, endgame moves 2%, bots 59%, rest 1% (solves out of budget 8.1%); loop: wait 12%, choose 14%, train 21%, search 51%
+         search: 110 decisions/s, 153 positions each, another move than the network's in 24.2%, values 0.086 apart from the network's, 922,509 rows kept
+ 165.6 min  step 286141  samples 293,009,530  18,369 decisions/s  loss value 0.7469 search 0.0203 guess 0.4751  [net durak 48% of 10095, bot1 durak 11% of 1300, bot5 durak 41% of 1246]
+         pool 7.1 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 8.5%); loop: wait 12%, choose 15%, train 24%, search 47%
+         search: 102 decisions/s, 151 positions each, another move than the network's in 25.2%, values 0.087 apart from the network's, 932,914 rows kept
+ 166.1 min  step 286595  samples 293,475,104  15,539 decisions/s  loss value 0.7461 search 0.0206 guess 0.4751  [net durak 47% of 8674, bot1 durak 10% of 1053, bot5 durak 41% of 1128]
+         pool 6.5 threads: solve 38%, endgame moves 2%, bots 59%, rest 1% (solves out of budget 8.0%); loop: wait 13%, choose 13%, train 20%, search 53%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 24.8%, values 0.090 apart from the network's, 943,230 rows kept
+ 166.6 min  step 287096  samples 293,987,844  17,108 decisions/s  loss value 0.7456 search 0.0205 guess 0.4748  [net durak 47% of 9467, bot1 durak 9% of 1166, bot5 durak 40% of 1165]
+         pool 7.1 threads: solve 44%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 10.2%); loop: wait 14%, choose 15%, train 22%, search 48%
+         search: 111 decisions/s, 152 positions each, another move than the network's in 24.3%, values 0.085 apart from the network's, 954,443 rows kept
+ 167.2 min  step 287565  samples 294,467,800  15,794 decisions/s  loss value 0.7433 search 0.0209 guess 0.4744  [net durak 48% of 8801, bot1 durak 12% of 1111, bot5 durak 37% of 1067]
+         pool 6.6 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.5%); loop: wait 13%, choose 13%, train 20%, search 52%
+         search: 126 decisions/s, 148 positions each, another move than the network's in 24.5%, values 0.087 apart from the network's, 967,325 rows kept
+ 167.7 min  step 288066  samples 294,980,651  16,839 decisions/s  loss value 0.7426 search 0.0204 guess 0.4743  [net durak 48% of 9463, bot5 durak 40% of 1166, bot1 durak 10% of 1209]
+         pool 7.0 threads: solve 43%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.0%); loop: wait 13%, choose 15%, train 22%, search 49%
+         search: 118 decisions/s, 153 positions each, another move than the network's in 25.5%, values 0.089 apart from the network's, 979,420 rows kept
+ 168.2 min  step 288525  samples 295,451,122  15,412 decisions/s  loss value 0.7443 search 0.0208 guess 0.4743  [net durak 48% of 8560, bot5 durak 41% of 1043, bot1 durak 10% of 1082]
+         pool 6.7 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.3%); loop: wait 13%, choose 14%, train 20%, search 51%
+         search: 109 decisions/s, 153 positions each, another move than the network's in 24.9%, values 0.089 apart from the network's, 990,608 rows kept
+ 168.7 min  step 289005  samples 295,942,189  16,289 decisions/s  loss value 0.7429 search 0.0213 guess 0.4746  [net durak 47% of 9103, bot1 durak 13% of 1124, bot5 durak 41% of 1132]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.3%); loop: wait 14%, choose 15%, train 21%, search 49%
+         search: 111 decisions/s, 152 positions each, another move than the network's in 24.1%, values 0.088 apart from the network's, 1,000,000 rows kept
+ 169.2 min  step 289466  samples 296,414,475  15,764 decisions/s  loss value 0.7404 search 0.0209 guess 0.4745  [bot5 durak 42% of 1061, net durak 47% of 8305, bot1 durak 8% of 1060]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 10.7%); loop: wait 15%, choose 14%, train 20%, search 50%
+         search: 94 decisions/s, 151 positions each, another move than the network's in 25.8%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 169.7 min  step 289935  samples 296,894,387  15,809 decisions/s  loss value 0.7417 search 0.0206 guess 0.4749  [net durak 47% of 8728, bot5 durak 40% of 1107, bot1 durak 12% of 1049]
+         pool 6.8 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.2%); loop: wait 14%, choose 14%, train 20%, search 51%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 24.1%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 170.2 min  step 290400  samples 297,371,247  15,801 decisions/s  loss value 0.7421 search 0.0215 guess 0.4745  [bot5 durak 40% of 1154, net durak 47% of 8780, bot1 durak 11% of 1135]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 10.0%); loop: wait 13%, choose 15%, train 21%, search 50%
+         search: 101 decisions/s, 152 positions each, another move than the network's in 24.4%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 170.7 min  step 290908  samples 297,890,813  17,268 decisions/s  loss value 0.7452 search 0.0205 guess 0.4743  [net durak 47% of 9551, bot1 durak 12% of 1226, bot5 durak 39% of 1188]
+         pool 7.0 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.5%); loop: wait 13%, choose 15%, train 22%, search 49%
+         search: 111 decisions/s, 152 positions each, another move than the network's in 25.1%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 171.2 min  step 291388  samples 298,382,949  16,396 decisions/s  loss value 0.7427 search 0.0209 guess 0.4743  [net durak 48% of 8935, bot5 durak 39% of 1135, bot1 durak 10% of 1100]
+         pool 7.0 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.2%); loop: wait 14%, choose 14%, train 21%, search 49%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 24.5%, values 0.090 apart from the network's, 1,000,000 rows kept
+  [step 291773] vs bot1 (endgame: solver): durak 10.4% ± 1.2, won 83.5%, draws 6.1% (1280 mirrored pairs, 1 s)
+  [step 291773] vs bot5 (endgame: solver): durak 40.0% ± 1.8, won 55.0%, draws 5.0% (1280 mirrored pairs, 22 s)
+ 172.0 min  step 291774  samples 298,777,579  8,026 decisions/s  loss value 0.7441 search 0.0205 guess 0.4736  [net durak 48% of 7277, bot1 durak 11% of 895, bot5 durak 40% of 946]
+         pool 3.4 threads: solve 42%, endgame moves 1%, bots 55%, rest 1% (solves out of budget 10.0%); loop: wait 6%, choose 7%, train 11%, search 27%
+         search: 47 decisions/s, 150 positions each, another move than the network's in 25.0%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 172.5 min  step 292224  samples 299,238,631  15,315 decisions/s  loss value 0.7414 search 0.0209 guess 0.4733  [net durak 48% of 8528, bot5 durak 43% of 1114, bot1 durak 11% of 1111]
+         pool 7.1 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 10.1%); loop: wait 16%, choose 14%, train 20%, search 48%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 23.1%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 173.0 min  step 292674  samples 299,699,676  15,433 decisions/s  loss value 0.7439 search 0.0202 guess 0.4729  [bot1 durak 12% of 1086, net durak 48% of 8519, bot5 durak 40% of 1099]
+         pool 6.8 threads: solve 39%, endgame moves 1%, bots 58%, rest 1% (solves out of budget 9.3%); loop: wait 14%, choose 14%, train 20%, search 51%
+         search: 102 decisions/s, 148 positions each, another move than the network's in 22.6%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 173.5 min  step 293132  samples 300,168,101  15,621 decisions/s  loss value 0.7441 search 0.0203 guess 0.4729  [net durak 47% of 8619, bot1 durak 10% of 1124, bot5 durak 41% of 1082]
+         pool 7.0 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 11.0%); loop: wait 15%, choose 14%, train 20%, search 49%
+         search: 102 decisions/s, 148 positions each, another move than the network's in 24.2%, values 0.089 apart from the network's, 1,000,000 rows kept
+ 174.0 min  step 293607  samples 300,655,236  16,157 decisions/s  loss value 0.7447 search 0.0206 guess 0.4727  [net durak 47% of 9032, bot1 durak 12% of 1079, bot5 durak 40% of 1077]
+         pool 6.6 threads: solve 46%, endgame moves 2%, bots 51%, rest 1% (solves out of budget 10.3%); loop: wait 12%, choose 14%, train 20%, search 52%
+         search: 102 decisions/s, 151 positions each, another move than the network's in 24.6%, values 0.091 apart from the network's, 1,000,000 rows kept
+ 174.5 min  step 294109  samples 301,168,952  16,644 decisions/s  loss value 0.7426 search 0.0207 guess 0.4732  [net durak 47% of 9503, bot1 durak 11% of 1176, bot5 durak 42% of 1136]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.1%); loop: wait 14%, choose 14%, train 21%, search 49%
+         search: 91 decisions/s, 150 positions each, another move than the network's in 26.9%, values 0.089 apart from the network's, 1,000,000 rows kept
+ 175.0 min  step 294598  samples 301,669,755  16,660 decisions/s  loss value 0.7400 search 0.0211 guess 0.4733  [net durak 48% of 9083, bot5 durak 40% of 1169, bot1 durak 14% of 1170]
+         pool 6.9 threads: solve 41%, endgame moves 1%, bots 56%, rest 1% (solves out of budget 9.3%); loop: wait 13%, choose 14%, train 22%, search 49%
+         search: 111 decisions/s, 150 positions each, another move than the network's in 23.8%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 175.5 min  step 295097  samples 302,180,933  16,997 decisions/s  loss value 0.7365 search 0.0211 guess 0.4731  [net durak 47% of 9254, bot5 durak 41% of 1134, bot1 durak 12% of 1164]
+         pool 6.9 threads: solve 42%, endgame moves 1%, bots 55%, rest 1% (solves out of budget 9.9%); loop: wait 13%, choose 14%, train 22%, search 50%
+         search: 119 decisions/s, 150 positions each, another move than the network's in 24.9%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 176.0 min  step 295568  samples 302,662,679  16,124 decisions/s  loss value 0.7395 search 0.0215 guess 0.4733  [net durak 47% of 8738, bot1 durak 11% of 1062, bot5 durak 40% of 1112]
+         pool 6.9 threads: solve 41%, endgame moves 1%, bots 56%, rest 1% (solves out of budget 9.8%); loop: wait 13%, choose 14%, train 22%, search 50%
+         search: 102 decisions/s, 152 positions each, another move than the network's in 24.3%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 176.5 min  step 296022  samples 303,127,998  15,538 decisions/s  loss value 0.7396 search 0.0214 guess 0.4730  [net durak 47% of 8408, bot5 durak 39% of 1096, bot1 durak 12% of 1084]
+         pool 6.5 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.3%); loop: wait 13%, choose 13%, train 19%, search 53%
+         search: 119 decisions/s, 150 positions each, another move than the network's in 23.9%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 177.0 min  step 296514  samples 303,631,891  16,688 decisions/s  loss value 0.7410 search 0.0215 guess 0.4731  [net durak 48% of 9290, bot5 durak 39% of 1196, bot1 durak 13% of 1190]
+         pool 7.2 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 9.5%); loop: wait 14%, choose 15%, train 22%, search 47%
+         search: 94 decisions/s, 150 positions each, another move than the network's in 24.5%, values 0.089 apart from the network's, 1,000,000 rows kept
+ 177.5 min  step 296973  samples 304,101,824  14,892 decisions/s  loss value 0.7421 search 0.0216 guess 0.4730  [net durak 48% of 8725, bot5 durak 41% of 1120, bot1 durak 12% of 1057]
+         pool 6.7 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.1%); loop: wait 14%, choose 13%, train 19%, search 52%
+         search: 81 decisions/s, 152 positions each, another move than the network's in 25.3%, values 0.088 apart from the network's, 1,000,000 rows kept
+ 178.1 min  step 297455  samples 304,595,634  15,994 decisions/s  loss value 0.7413 search 0.0213 guess 0.4733  [net durak 48% of 9017, bot5 durak 42% of 1116, bot1 durak 12% of 1155]
+         pool 6.9 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.9%); loop: wait 14%, choose 14%, train 21%, search 50%
+         search: 91 decisions/s, 149 positions each, another move than the network's in 24.0%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 178.6 min  step 297964  samples 305,116,198  17,279 decisions/s  loss value 0.7403 search 0.0220 guess 0.4730  [net durak 48% of 9597, bot1 durak 13% of 1176, bot5 durak 41% of 1130]
+         pool 7.0 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 9.7%); loop: wait 13%, choose 15%, train 23%, search 48%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 24.5%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 179.1 min  step 298437  samples 305,600,370  16,211 decisions/s  loss value 0.7360 search 0.0215 guess 0.4734  [net durak 46% of 8860, bot1 durak 12% of 1147, bot5 durak 41% of 1123]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.5%); loop: wait 14%, choose 14%, train 21%, search 50%
+         search: 102 decisions/s, 151 positions each, another move than the network's in 22.9%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 179.6 min  step 298922  samples 306,097,607  16,635 decisions/s  loss value 0.7361 search 0.0219 guess 0.4737  [net durak 48% of 9110, bot1 durak 11% of 1139, bot5 durak 41% of 1117]
+         pool 6.6 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.3%); loop: wait 12%, choose 14%, train 21%, search 51%
+         search: 111 decisions/s, 151 positions each, another move than the network's in 25.5%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 180.1 min  step 299388  samples 306,574,666  14,966 decisions/s  loss value 0.7363 search 0.0209 guess 0.4740  [bot5 durak 40% of 1046, net durak 47% of 8707, bot1 durak 12% of 1096]
+         pool 6.5 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.3%); loop: wait 13%, choose 14%, train 19%, search 53%
+         search: 89 decisions/s, 150 positions each, another move than the network's in 23.8%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 180.6 min  step 299895  samples 307,094,352  16,801 decisions/s  loss value 0.7378 search 0.0212 guess 0.4741  [bot1 durak 10% of 1122, net durak 47% of 9473, bot5 durak 40% of 1184]
+         pool 7.0 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.3%); loop: wait 14%, choose 15%, train 22%, search 48%
+         search: 99 decisions/s, 152 positions each, another move than the network's in 24.4%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 181.1 min  step 300393  samples 307,603,852  16,963 decisions/s  loss value 0.7401 search 0.0211 guess 0.4737  [net durak 47% of 9456, bot5 durak 40% of 1162, bot1 durak 11% of 1172]
+         pool 6.8 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 8.9%); loop: wait 13%, choose 14%, train 22%, search 50%
+         search: 111 decisions/s, 150 positions each, another move than the network's in 22.6%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 181.6 min  step 300847  samples 308,069,184  15,223 decisions/s  loss value 0.7384 search 0.0208 guess 0.4730  [net durak 48% of 8686, bot1 durak 11% of 1088, bot5 durak 42% of 1062]
+         pool 6.9 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.3%); loop: wait 15%, choose 14%, train 20%, search 50%
+         search: 92 decisions/s, 152 positions each, another move than the network's in 24.6%, values 0.084 apart from the network's, 1,000,000 rows kept
+  [step 301211] vs bot1 (endgame: solver): durak 11.2% ± 1.2, won 83.0%, draws 5.8% (1280 mirrored pairs, 1 s)
+  [step 301211] vs bot5 (endgame: solver): durak 39.9% ± 1.8, won 55.4%, draws 4.7% (1280 mirrored pairs, 22 s)
+ 182.4 min  step 301211  samples 308,441,545  7,922 decisions/s  loss value 0.7382 search 0.0212 guess 0.4734  [net durak 47% of 6719, bot5 durak 45% of 880, bot1 durak 11% of 881]
+         pool 3.5 threads: solve 42%, endgame moves 3%, bots 54%, rest 1% (solves out of budget 10.6%); loop: wait 7%, choose 7%, train 10%, search 25%
+         search: 49 decisions/s, 147 positions each, another move than the network's in 24.2%, values 0.089 apart from the network's, 1,000,000 rows kept
+ 182.9 min  step 301695  samples 308,936,862  16,540 decisions/s  loss value 0.7380 search 0.0209 guess 0.4739  [net durak 47% of 9004, bot1 durak 12% of 1156, bot5 durak 39% of 1161]
+         pool 7.0 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.9%); loop: wait 14%, choose 15%, train 22%, search 48%
+         search: 94 decisions/s, 149 positions each, another move than the network's in 24.5%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 183.4 min  step 302187  samples 309,440,653  16,292 decisions/s  loss value 0.7390 search 0.0218 guess 0.4740  [net durak 47% of 8937, bot1 durak 10% of 1113, bot5 durak 39% of 1140]
+         pool 6.6 threads: solve 45%, endgame moves 2%, bots 51%, rest 1% (solves out of budget 10.8%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 100 decisions/s, 151 positions each, another move than the network's in 25.6%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 183.9 min  step 302661  samples 309,925,909  16,184 decisions/s  loss value 0.7384 search 0.0206 guess 0.4743  [net durak 47% of 8880, bot5 durak 39% of 1101, bot1 durak 10% of 1118]
+         pool 6.7 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.2%); loop: wait 14%, choose 14%, train 21%, search 51%
+         search: 94 decisions/s, 150 positions each, another move than the network's in 24.6%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 184.4 min  step 303165  samples 310,442,554  16,806 decisions/s  loss value 0.7391 search 0.0215 guess 0.4736  [net durak 47% of 9413, bot1 durak 12% of 1195, bot5 durak 41% of 1157]
+         pool 6.8 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.9%); loop: wait 13%, choose 15%, train 22%, search 50%
+         search: 91 decisions/s, 152 positions each, another move than the network's in 25.0%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 184.9 min  step 303627  samples 310,915,750  15,339 decisions/s  loss value 0.7382 search 0.0216 guess 0.4735  [net durak 46% of 8610, bot1 durak 13% of 1109, bot5 durak 39% of 1125]
+         pool 6.9 threads: solve 37%, endgame moves 1%, bots 60%, rest 1% (solves out of budget 9.2%); loop: wait 15%, choose 14%, train 20%, search 50%
+         search: 108 decisions/s, 151 positions each, another move than the network's in 24.4%, values 0.081 apart from the network's, 1,000,000 rows kept
+ 185.5 min  step 304109  samples 311,409,493  16,353 decisions/s  loss value 0.7399 search 0.0211 guess 0.4732  [net durak 47% of 8998, bot5 durak 42% of 1122, bot1 durak 11% of 1082]
+         pool 6.6 threads: solve 45%, endgame moves 2%, bots 51%, rest 1% (solves out of budget 10.4%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 101 decisions/s, 149 positions each, another move than the network's in 25.0%, values 0.089 apart from the network's, 1,000,000 rows kept
+ 186.0 min  step 304604  samples 311,915,534  16,770 decisions/s  loss value 0.7414 search 0.0209 guess 0.4732  [net durak 47% of 8973, bot5 durak 39% of 1106, bot1 durak 10% of 1096]
+         pool 7.0 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.6%); loop: wait 13%, choose 15%, train 23%, search 48%
+         search: 102 decisions/s, 149 positions each, another move than the network's in 24.9%, values 0.081 apart from the network's, 1,000,000 rows kept
+ 186.5 min  step 305098  samples 312,421,374  16,898 decisions/s  loss value 0.7405 search 0.0209 guess 0.4734  [bot5 durak 42% of 1172, net durak 47% of 9171, bot1 durak 11% of 1163]
+         pool 6.9 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 9.2%); loop: wait 12%, choose 15%, train 22%, search 50%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 25.5%, values 0.089 apart from the network's, 1,000,000 rows kept
+ 187.0 min  step 305551  samples 312,885,537  15,444 decisions/s  loss value 0.7413 search 0.0215 guess 0.4731  [net durak 47% of 8396, bot1 durak 13% of 1090, bot5 durak 39% of 1037]
+         pool 6.5 threads: solve 44%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 10.7%); loop: wait 13%, choose 14%, train 20%, search 52%
+         search: 94 decisions/s, 150 positions each, another move than the network's in 25.2%, values 0.091 apart from the network's, 1,000,000 rows kept
+ 187.5 min  step 306036  samples 313,381,957  15,531 decisions/s  loss value 0.7432 search 0.0209 guess 0.4729  [net durak 48% of 9013, bot1 durak 10% of 1151, bot5 durak 41% of 1129]
+         pool 6.7 threads: solve 39%, endgame moves 2%, bots 58%, rest 1% (solves out of budget 9.5%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 88 decisions/s, 151 positions each, another move than the network's in 26.1%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 188.0 min  step 306526  samples 313,884,058  16,651 decisions/s  loss value 0.7427 search 0.0209 guess 0.4725  [net durak 47% of 8908, bot5 durak 41% of 1138, bot1 durak 11% of 1128]
+         pool 7.0 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.8%); loop: wait 13%, choose 15%, train 22%, search 49%
+         search: 94 decisions/s, 146 positions each, another move than the network's in 23.4%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 188.5 min  step 307023  samples 314,392,481  16,954 decisions/s  loss value 0.7402 search 0.0209 guess 0.4720  [net durak 47% of 9409, bot5 durak 40% of 1159, bot1 durak 13% of 1091]
+         pool 7.2 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.2%); loop: wait 14%, choose 15%, train 22%, search 48%
+         search: 119 decisions/s, 152 positions each, another move than the network's in 23.9%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 189.0 min  step 307483  samples 314,864,372  15,547 decisions/s  loss value 0.7434 search 0.0213 guess 0.4715  [net durak 48% of 8659, bot5 durak 40% of 1073, bot1 durak 10% of 1068]
+         pool 6.8 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.6%); loop: wait 13%, choose 14%, train 20%, search 51%
+         search: 118 decisions/s, 147 positions each, another move than the network's in 23.9%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 189.5 min  step 307919  samples 315,310,900  14,411 decisions/s  loss value 0.7408 search 0.0222 guess 0.4715  [net durak 47% of 8317, bot5 durak 41% of 1090, bot1 durak 11% of 1046]
+         pool 6.7 threads: solve 39%, endgame moves 1%, bots 59%, rest 1% (solves out of budget 9.6%); loop: wait 15%, choose 13%, train 19%, search 52%
+         search: 107 decisions/s, 148 positions each, another move than the network's in 24.6%, values 0.088 apart from the network's, 1,000,000 rows kept
+ 190.0 min  step 308410  samples 315,813,625  16,768 decisions/s  loss value 0.7377 search 0.0214 guess 0.4715  [net durak 47% of 9252, bot5 durak 40% of 1078, bot1 durak 12% of 1131]
+         pool 7.0 threads: solve 47%, endgame moves 2%, bots 50%, rest 1% (solves out of budget 11.0%); loop: wait 15%, choose 15%, train 21%, search 48%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 24.0%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 190.5 min  step 308905  samples 316,320,060  16,318 decisions/s  loss value 0.7394 search 0.0217 guess 0.4716  [net durak 48% of 9118, bot1 durak 11% of 1076, bot5 durak 39% of 1128]
+         pool 6.7 threads: solve 43%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.3%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 107 decisions/s, 152 positions each, another move than the network's in 24.8%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 191.0 min  step 309375  samples 316,801,132  15,996 decisions/s  loss value 0.7376 search 0.0216 guess 0.4717  [bot1 durak 12% of 1062, net durak 47% of 8553, bot5 durak 41% of 1062]
+         pool 6.9 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.9%); loop: wait 13%, choose 15%, train 21%, search 50%
+         search: 94 decisions/s, 152 positions each, another move than the network's in 24.6%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 191.5 min  step 309832  samples 317,269,159  15,588 decisions/s  loss value 0.7357 search 0.0214 guess 0.4714  [net durak 48% of 8557, bot1 durak 12% of 1094, bot5 durak 43% of 1059]
+         pool 6.9 threads: solve 42%, endgame moves 3%, bots 53%, rest 1% (solves out of budget 10.5%); loop: wait 15%, choose 14%, train 20%, search 49%
+         search: 102 decisions/s, 152 positions each, another move than the network's in 24.5%, values 0.080 apart from the network's, 1,000,000 rows kept
+ 192.0 min  step 310300  samples 317,748,483  15,948 decisions/s  loss value 0.7372 search 0.0210 guess 0.4721  [net durak 46% of 8577, bot5 durak 41% of 1103, bot1 durak 13% of 1081]
+         pool 6.9 threads: solve 40%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 10.0%); loop: wait 14%, choose 14%, train 20%, search 50%
+         search: 94 decisions/s, 154 positions each, another move than the network's in 25.9%, values 0.092 apart from the network's, 1,000,000 rows kept
+  [step 310646] vs bot1 (endgame: solver): durak 11.2% ± 1.2, won 83.3%, draws 5.5% (1280 mirrored pairs, 1 s)
+  [step 310646] vs bot5 (endgame: solver): durak 39.5% ± 1.8, won 55.4%, draws 5.2% (1280 mirrored pairs, 24 s)
+ 192.8 min  step 310647  samples 318,103,986  7,241 decisions/s  loss value 0.7339 search 0.0212 guess 0.4718  [net durak 47% of 6342, bot5 durak 38% of 819, bot1 durak 9% of 841]
+         pool 3.2 threads: solve 38%, endgame moves 2%, bots 58%, rest 1% (solves out of budget 9.6%); loop: wait 6%, choose 7%, train 10%, search 25%
+         search: 47 decisions/s, 155 positions each, another move than the network's in 24.9%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 193.4 min  step 311126  samples 318,594,493  15,920 decisions/s  loss value 0.7337 search 0.0217 guess 0.4727  [bot5 durak 39% of 1123, net durak 48% of 9002, bot1 durak 12% of 1117]
+         pool 6.8 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.8%); loop: wait 13%, choose 14%, train 21%, search 50%
+         search: 117 decisions/s, 151 positions each, another move than the network's in 23.6%, values 0.088 apart from the network's, 1,000,000 rows kept
+ 193.9 min  step 311605  samples 319,085,183  15,868 decisions/s  loss value 0.7355 search 0.0213 guess 0.4728  [net durak 47% of 8937, bot1 durak 12% of 1163, bot5 durak 37% of 1179]
+         pool 6.8 threads: solve 42%, endgame moves 3%, bots 53%, rest 1% (solves out of budget 10.3%); loop: wait 14%, choose 14%, train 21%, search 50%
+         search: 91 decisions/s, 150 positions each, another move than the network's in 24.3%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 194.4 min  step 312090  samples 319,581,173  16,533 decisions/s  loss value 0.7360 search 0.0212 guess 0.4726  [net durak 47% of 9198, bot1 durak 10% of 1131, bot5 durak 40% of 1115]
+         pool 7.0 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.6%); loop: wait 13%, choose 14%, train 22%, search 49%
+         search: 111 decisions/s, 149 positions each, another move than the network's in 22.3%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 194.9 min  step 312550  samples 320,052,290  14,930 decisions/s  loss value 0.7377 search 0.0210 guess 0.4718  [net durak 48% of 8670, bot5 durak 38% of 1078, bot1 durak 11% of 1050]
+         pool 6.7 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.8%); loop: wait 15%, choose 14%, train 19%, search 51%
+         search: 97 decisions/s, 150 positions each, another move than the network's in 23.1%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 195.4 min  step 313039  samples 320,553,607  16,683 decisions/s  loss value 0.7396 search 0.0212 guess 0.4714  [net durak 47% of 9145, bot5 durak 40% of 1172, bot1 durak 10% of 1126]
+         pool 7.1 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.9%); loop: wait 14%, choose 15%, train 22%, search 48%
+         search: 85 decisions/s, 151 positions each, another move than the network's in 23.6%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 195.9 min  step 313500  samples 321,025,144  15,666 decisions/s  loss value 0.7377 search 0.0217 guess 0.4711  [bot5 durak 42% of 1081, net durak 47% of 8702, bot1 durak 13% of 1068]
+         pool 6.8 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.4%); loop: wait 14%, choose 14%, train 21%, search 50%
+         search: 111 decisions/s, 149 positions each, another move than the network's in 23.0%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 196.4 min  step 313996  samples 321,533,149  16,972 decisions/s  loss value 0.7357 search 0.0210 guess 0.4710  [net durak 47% of 9324, bot5 durak 41% of 1100, bot1 durak 11% of 1186]
+         pool 6.9 threads: solve 45%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 10.4%); loop: wait 13%, choose 14%, train 22%, search 49%
+         search: 85 decisions/s, 150 positions each, another move than the network's in 23.6%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 196.9 min  step 314470  samples 322,018,208  15,891 decisions/s  loss value 0.7349 search 0.0212 guess 0.4710  [net durak 48% of 8806, bot1 durak 10% of 1063, bot5 durak 39% of 1117]
+         pool 6.4 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.3%); loop: wait 12%, choose 14%, train 21%, search 53%
+         search: 101 decisions/s, 149 positions each, another move than the network's in 23.3%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 197.4 min  step 314959  samples 322,519,481  16,664 decisions/s  loss value 0.7354 search 0.0207 guess 0.4709  [bot1 durak 11% of 1116, net durak 47% of 9224, bot5 durak 39% of 1163]
+         pool 7.1 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.5%); loop: wait 15%, choose 15%, train 22%, search 47%
+         search: 94 decisions/s, 152 positions each, another move than the network's in 25.0%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 197.9 min  step 315415  samples 322,986,297  15,554 decisions/s  loss value 0.7395 search 0.0210 guess 0.4714  [bot1 durak 11% of 1129, net durak 47% of 8476, bot5 durak 38% of 1073]
+         pool 6.7 threads: solve 45%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 11.2%); loop: wait 13%, choose 15%, train 21%, search 50%
+         search: 85 decisions/s, 150 positions each, another move than the network's in 24.3%, values 0.089 apart from the network's, 1,000,000 rows kept
+ 198.4 min  step 315874  samples 323,456,746  15,415 decisions/s  loss value 0.7403 search 0.0213 guess 0.4716  [net durak 48% of 8547, bot1 durak 10% of 1055, bot5 durak 42% of 1069]
+         pool 6.6 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.5%); loop: wait 14%, choose 13%, train 20%, search 52%
+         search: 101 decisions/s, 149 positions each, another move than the network's in 24.7%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 198.9 min  step 316358  samples 323,951,540  16,529 decisions/s  loss value 0.7370 search 0.0207 guess 0.4708  [net durak 46% of 8991, bot5 durak 40% of 1168, bot1 durak 12% of 1184]
+         pool 7.1 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.5%); loop: wait 15%, choose 15%, train 22%, search 48%
+         search: 94 decisions/s, 147 positions each, another move than the network's in 24.6%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 199.4 min  step 316762  samples 324,365,483  13,030 decisions/s  loss value 0.7431 search 0.0209 guess 0.4705  [net durak 47% of 7411, bot5 durak 41% of 957, bot1 durak 11% of 979]
+         pool 6.5 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 13.0%); loop: wait 15%, choose 13%, train 18%, search 53%
+         search: 89 decisions/s, 151 positions each, another move than the network's in 23.9%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 199.9 min  step 317250  samples 324,865,472  16,622 decisions/s  loss value 0.7394 search 0.0211 guess 0.4708  [net durak 47% of 9220, bot1 durak 11% of 1113, bot5 durak 42% of 1146]
+         pool 7.3 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 10.2%); loop: wait 15%, choose 15%, train 22%, search 47%
+         search: 119 decisions/s, 149 positions each, another move than the network's in 23.0%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 200.5 min  step 317689  samples 325,315,311  15,046 decisions/s  loss value 0.7389 search 0.0210 guess 0.4705  [net durak 46% of 8340, bot1 durak 11% of 971, bot5 durak 42% of 1082]
+         pool 6.8 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.8%); loop: wait 15%, choose 14%, train 20%, search 50%
+         search: 94 decisions/s, 149 positions each, another move than the network's in 23.0%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 201.0 min  step 318168  samples 325,805,905  16,291 decisions/s  loss value 0.7401 search 0.0210 guess 0.4707  [net durak 47% of 8889, bot1 durak 11% of 1109, bot5 durak 42% of 1067]
+         pool 6.6 threads: solve 46%, endgame moves 2%, bots 50%, rest 1% (solves out of budget 11.0%); loop: wait 12%, choose 14%, train 21%, search 52%
+         search: 102 decisions/s, 151 positions each, another move than the network's in 24.7%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 201.5 min  step 318673  samples 326,322,130  16,550 decisions/s  loss value 0.7347 search 0.0216 guess 0.4716  [bot1 durak 11% of 1163, bot5 durak 40% of 1123, net durak 47% of 9460]
+         pool 6.9 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.1%); loop: wait 14%, choose 15%, train 21%, search 49%
+         search: 107 decisions/s, 149 positions each, another move than the network's in 25.2%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 202.0 min  step 319174  samples 326,835,712  17,232 decisions/s  loss value 0.7322 search 0.0210 guess 0.4720  [bot5 durak 42% of 1176, net durak 47% of 9215, bot1 durak 11% of 1174]
+         pool 6.8 threads: solve 40%, endgame moves 3%, bots 56%, rest 1% (solves out of budget 8.9%); loop: wait 12%, choose 15%, train 22%, search 50%
+         search: 119 decisions/s, 147 positions each, another move than the network's in 25.1%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 202.5 min  step 319653  samples 327,326,008  16,123 decisions/s  loss value 0.7289 search 0.0209 guess 0.4718  [bot1 durak 11% of 1146, net durak 47% of 8805, bot5 durak 38% of 1101]
+         pool 6.7 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.0%); loop: wait 13%, choose 14%, train 22%, search 50%
+         search: 84 decisions/s, 148 positions each, another move than the network's in 24.1%, values 0.085 apart from the network's, 1,000,000 rows kept
+  [step 320021] vs bot1 (endgame: solver): durak 10.6% ± 1.2, won 84.5%, draws 4.9% (1280 mirrored pairs, 1 s)
+  [step 320021] vs bot5 (endgame: solver): durak 39.5% ± 1.8, won 55.1%, draws 5.5% (1280 mirrored pairs, 24 s)
+ 203.3 min  step 320022  samples 327,703,853  7,948 decisions/s  loss value 0.7313 search 0.0209 guess 0.4716  [bot5 durak 40% of 861, net durak 46% of 6832, bot1 durak 12% of 873]
+         pool 3.3 threads: solve 43%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.2%); loop: wait 6%, choose 7%, train 10%, search 23%
+         search: 59 decisions/s, 150 positions each, another move than the network's in 24.8%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 203.8 min  step 320484  samples 328,176,601  15,754 decisions/s  loss value 0.7297 search 0.0212 guess 0.4712  [net durak 48% of 8823, bot1 durak 12% of 1059, bot5 durak 38% of 1130]
+         pool 7.0 threads: solve 42%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 10.0%); loop: wait 14%, choose 14%, train 21%, search 49%
+         search: 102 decisions/s, 147 positions each, another move than the network's in 23.1%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 204.3 min  step 320927  samples 328,630,148  14,879 decisions/s  loss value 0.7292 search 0.0210 guess 0.4705  [net durak 47% of 8388, bot1 durak 10% of 1084, bot5 durak 38% of 1073]
+         pool 6.5 threads: solve 41%, endgame moves 3%, bots 55%, rest 1% (solves out of budget 9.8%); loop: wait 14%, choose 13%, train 19%, search 53%
+         search: 109 decisions/s, 150 positions each, another move than the network's in 23.8%, values 0.080 apart from the network's, 1,000,000 rows kept
+ 204.8 min  step 321408  samples 329,123,214  16,218 decisions/s  loss value 0.7294 search 0.0205 guess 0.4698  [net durak 48% of 9149, bot1 durak 10% of 1130, bot5 durak 43% of 1151]
+         pool 7.1 threads: solve 40%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.8%); loop: wait 15%, choose 15%, train 21%, search 48%
+         search: 100 decisions/s, 151 positions each, another move than the network's in 23.8%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 205.3 min  step 321882  samples 329,608,883  15,536 decisions/s  loss value 0.7313 search 0.0208 guess 0.4702  [net durak 48% of 8801, bot5 durak 43% of 1058, bot1 durak 12% of 1043]
+         pool 6.7 threads: solve 45%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 11.0%); loop: wait 13%, choose 14%, train 20%, search 51%
+         search: 98 decisions/s, 152 positions each, another move than the network's in 25.6%, values 0.088 apart from the network's, 1,000,000 rows kept
+ 205.8 min  step 322359  samples 330,097,184  16,292 decisions/s  loss value 0.7352 search 0.0209 guess 0.4703  [net durak 47% of 8858, bot1 durak 12% of 1183, bot5 durak 41% of 1118]
+         pool 7.0 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.9%); loop: wait 15%, choose 14%, train 21%, search 49%
+         search: 94 decisions/s, 149 positions each, another move than the network's in 23.7%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 206.3 min  step 322825  samples 330,573,681  15,811 decisions/s  loss value 0.7344 search 0.0205 guess 0.4699  [net durak 48% of 8602, bot5 durak 39% of 1056, bot1 durak 10% of 1096]
+         pool 6.8 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.3%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 111 decisions/s, 149 positions each, another move than the network's in 23.6%, values 0.080 apart from the network's, 1,000,000 rows kept
+ 206.8 min  step 323260  samples 331,019,700  14,850 decisions/s  loss value 0.7341 search 0.0214 guess 0.4696  [net durak 48% of 8170, bot1 durak 9% of 1008, bot5 durak 40% of 1028]
+         pool 6.9 threads: solve 40%, endgame moves 2%, bots 58%, rest 1% (solves out of budget 10.2%); loop: wait 15%, choose 14%, train 19%, search 50%
+         search: 94 decisions/s, 151 positions each, another move than the network's in 23.7%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 207.3 min  step 323720  samples 331,490,759  15,726 decisions/s  loss value 0.7355 search 0.0208 guess 0.4696  [bot5 durak 41% of 1119, net durak 47% of 8782, bot1 durak 12% of 1139]
+         pool 7.0 threads: solve 39%, endgame moves 2%, bots 58%, rest 1% (solves out of budget 9.6%); loop: wait 15%, choose 14%, train 21%, search 49%
+         search: 111 decisions/s, 152 positions each, another move than the network's in 24.4%, values 0.081 apart from the network's, 1,000,000 rows kept
+ 207.8 min  step 324184  samples 331,966,228  15,453 decisions/s  loss value 0.7359 search 0.0212 guess 0.4692  [bot5 durak 39% of 1045, net durak 47% of 8850, bot1 durak 11% of 1010]
+         pool 6.7 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.4%); loop: wait 14%, choose 14%, train 20%, search 51%
+         search: 100 decisions/s, 150 positions each, another move than the network's in 25.6%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 208.3 min  step 324653  samples 332,446,146  15,725 decisions/s  loss value 0.7356 search 0.0206 guess 0.4689  [net durak 46% of 8716, bot5 durak 38% of 1109, bot1 durak 14% of 1066]
+         pool 6.9 threads: solve 47%, endgame moves 2%, bots 50%, rest 1% (solves out of budget 11.7%); loop: wait 13%, choose 14%, train 21%, search 50%
+         search: 101 decisions/s, 153 positions each, another move than the network's in 24.1%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 208.8 min  step 325131  samples 332,935,447  16,323 decisions/s  loss value 0.7341 search 0.0205 guess 0.4690  [net durak 48% of 9020, bot1 durak 12% of 1180, bot5 durak 42% of 1107]
+         pool 7.0 threads: solve 43%, endgame moves 3%, bots 53%, rest 1% (solves out of budget 10.2%); loop: wait 14%, choose 14%, train 21%, search 49%
+         search: 111 decisions/s, 149 positions each, another move than the network's in 25.1%, values 0.080 apart from the network's, 1,000,000 rows kept
+ 209.3 min  step 325561  samples 333,375,739  14,745 decisions/s  loss value 0.7288 search 0.0209 guess 0.4681  [bot1 durak 12% of 989, net durak 47% of 7940, bot5 durak 41% of 980]
+         pool 6.7 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 11.9%); loop: wait 14%, choose 14%, train 19%, search 51%
+         search: 94 decisions/s, 149 positions each, another move than the network's in 23.9%, values 0.089 apart from the network's, 1,000,000 rows kept
+ 209.9 min  step 326036  samples 333,861,768  15,132 decisions/s  loss value 0.7274 search 0.0206 guess 0.4686  [bot5 durak 40% of 1113, net durak 47% of 8878, bot1 durak 12% of 1129]
+         pool 6.8 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 10.3%); loop: wait 14%, choose 14%, train 20%, search 51%
+         search: 104 decisions/s, 149 positions each, another move than the network's in 22.2%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 210.4 min  step 326522  samples 334,359,468  16,741 decisions/s  loss value 0.7254 search 0.0207 guess 0.4689  [net durak 47% of 8812, bot5 durak 40% of 1103, bot1 durak 10% of 1084]
+         pool 7.0 threads: solve 43%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.8%); loop: wait 13%, choose 15%, train 22%, search 48%
+         search: 111 decisions/s, 153 positions each, another move than the network's in 24.4%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 210.9 min  step 326988  samples 334,837,580  15,449 decisions/s  loss value 0.7249 search 0.0205 guess 0.4693  [bot5 durak 38% of 1153, net durak 48% of 8482, bot1 durak 11% of 1110]
+         pool 6.9 threads: solve 38%, endgame moves 3%, bots 58%, rest 1% (solves out of budget 9.6%); loop: wait 15%, choose 14%, train 20%, search 50%
+         search: 99 decisions/s, 150 positions each, another move than the network's in 25.5%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 211.4 min  step 327442  samples 335,302,090  15,459 decisions/s  loss value 0.7263 search 0.0209 guess 0.4695  [net durak 46% of 8283, bot5 durak 40% of 995, bot1 durak 10% of 1021]
+         pool 6.6 threads: solve 47%, endgame moves 3%, bots 49%, rest 1% (solves out of budget 12.2%); loop: wait 14%, choose 14%, train 20%, search 51%
+         search: 102 decisions/s, 149 positions each, another move than the network's in 25.8%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 211.9 min  step 327915  samples 335,786,466  15,715 decisions/s  loss value 0.7292 search 0.0210 guess 0.4701  [net durak 46% of 8926, bot1 durak 12% of 1080, bot5 durak 39% of 1158]
+         pool 7.2 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.7%); loop: wait 15%, choose 14%, train 21%, search 48%
+         search: 109 decisions/s, 151 positions each, another move than the network's in 23.6%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 212.4 min  step 328382  samples 336,264,266  15,768 decisions/s  loss value 0.7278 search 0.0216 guess 0.4700  [bot1 durak 13% of 1107, net durak 47% of 8777, bot5 durak 40% of 1025]
+         pool 6.5 threads: solve 45%, endgame moves 3%, bots 51%, rest 1% (solves out of budget 10.7%); loop: wait 13%, choose 13%, train 20%, search 52%
+         search: 93 decisions/s, 150 positions each, another move than the network's in 24.3%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 212.9 min  step 328854  samples 336,748,099  15,945 decisions/s  loss value 0.7294 search 0.0209 guess 0.4703  [net durak 47% of 8828, bot5 durak 38% of 1093, bot1 durak 11% of 1100]
+         pool 7.0 threads: solve 45%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 11.3%); loop: wait 14%, choose 14%, train 22%, search 49%
+         search: 85 decisions/s, 148 positions each, another move than the network's in 23.8%, values 0.089 apart from the network's, 1,000,000 rows kept
+  [step 329216] vs bot1 (endgame: solver): durak 10.2% ± 1.2, won 84.6%, draws 5.2% (1280 mirrored pairs, 2 s)
+  [step 329216] vs bot5 (endgame: solver): durak 38.3% ± 1.8, won 55.9%, draws 5.8% (1280 mirrored pairs, 24 s)
+ 213.7 min  step 329217  samples 337,119,895  7,880 decisions/s  loss value 0.7267 search 0.0214 guess 0.4707  [bot1 durak 11% of 856, net durak 47% of 6867, bot5 durak 38% of 839]
+         pool 3.4 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.9%); loop: wait 6%, choose 7%, train 10%, search 23%
+         search: 48 decisions/s, 150 positions each, another move than the network's in 24.6%, values 0.088 apart from the network's, 1,000,000 rows kept
+ 214.2 min  step 329691  samples 337,605,424  16,054 decisions/s  loss value 0.7297 search 0.0205 guess 0.4703  [net durak 46% of 8881, bot1 durak 12% of 1134, bot5 durak 36% of 1068]
+         pool 6.8 threads: solve 44%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 10.6%); loop: wait 14%, choose 14%, train 21%, search 50%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 25.7%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 214.7 min  step 330165  samples 338,089,925  15,626 decisions/s  loss value 0.7307 search 0.0208 guess 0.4702  [bot1 durak 10% of 1176, net durak 47% of 8801, bot5 durak 39% of 1120]
+         pool 6.6 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.4%); loop: wait 13%, choose 13%, train 20%, search 52%
+         search: 98 decisions/s, 153 positions each, another move than the network's in 24.4%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 215.2 min  step 330638  samples 338,574,929  15,996 decisions/s  loss value 0.7331 search 0.0213 guess 0.4697  [net durak 47% of 8863, bot1 durak 11% of 1138, bot5 durak 39% of 1117]
+         pool 7.0 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.8%); loop: wait 14%, choose 14%, train 22%, search 48%
+         search: 94 decisions/s, 149 positions each, another move than the network's in 23.3%, values 0.090 apart from the network's, 1,000,000 rows kept
+ 215.7 min  step 331098  samples 339,045,525  15,784 decisions/s  loss value 0.7362 search 0.0206 guess 0.4692  [net durak 48% of 8752, bot5 durak 43% of 1059, bot1 durak 12% of 1075]
+         pool 6.8 threads: solve 43%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.3%); loop: wait 15%, choose 14%, train 20%, search 50%
+         search: 94 decisions/s, 151 positions each, another move than the network's in 25.7%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 216.2 min  step 331587  samples 339,546,724  16,499 decisions/s  loss value 0.7379 search 0.0203 guess 0.4693  [net durak 48% of 9165, bot1 durak 11% of 1150, bot5 durak 40% of 1089]
+         pool 6.8 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 9.8%); loop: wait 13%, choose 14%, train 22%, search 50%
+         search: 101 decisions/s, 150 positions each, another move than the network's in 24.3%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 216.7 min  step 332078  samples 340,049,035  16,735 decisions/s  loss value 0.7384 search 0.0202 guess 0.4694  [net durak 47% of 9287, bot5 durak 38% of 1137, bot1 durak 13% of 1180]
+         pool 6.7 threads: solve 40%, endgame moves 3%, bots 56%, rest 1% (solves out of budget 8.6%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 111 decisions/s, 149 positions each, another move than the network's in 23.7%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 217.2 min  step 332554  samples 340,536,620  15,725 decisions/s  loss value 0.7390 search 0.0211 guess 0.4696  [net durak 47% of 8863, bot1 durak 10% of 1134, bot5 durak 41% of 1156]
+         pool 6.8 threads: solve 40%, endgame moves 3%, bots 56%, rest 1% (solves out of budget 9.4%); loop: wait 14%, choose 14%, train 21%, search 51%
+         search: 91 decisions/s, 147 positions each, another move than the network's in 23.3%, values 0.088 apart from the network's, 1,000,000 rows kept
+ 217.7 min  step 333026  samples 341,019,577  16,089 decisions/s  loss value 0.7397 search 0.0204 guess 0.4695  [bot5 durak 41% of 1113, net durak 47% of 8854, bot1 durak 11% of 1055]
+         pool 7.1 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 11.1%); loop: wait 15%, choose 15%, train 21%, search 48%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 23.2%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 218.2 min  step 333504  samples 341,509,650  16,017 decisions/s  loss value 0.7381 search 0.0204 guess 0.4695  [bot5 durak 40% of 1065, net durak 48% of 8851, bot1 durak 12% of 1067]
+         pool 6.7 threads: solve 43%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.3%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 109 decisions/s, 150 positions each, another move than the network's in 24.0%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 218.7 min  step 333994  samples 342,010,992  16,795 decisions/s  loss value 0.7387 search 0.0205 guess 0.4694  [net durak 47% of 9366, bot5 durak 40% of 1171, bot1 durak 11% of 1217]
+         pool 6.8 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.0%); loop: wait 14%, choose 14%, train 21%, search 50%
+         search: 94 decisions/s, 152 positions each, another move than the network's in 24.0%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 219.2 min  step 334455  samples 342,483,080  15,553 decisions/s  loss value 0.7394 search 0.0207 guess 0.4694  [net durak 47% of 8682, bot5 durak 35% of 1069, bot1 durak 12% of 1122]
+         pool 6.8 threads: solve 46%, endgame moves 2%, bots 51%, rest 1% (solves out of budget 11.5%); loop: wait 14%, choose 14%, train 20%, search 51%
+         search: 101 decisions/s, 151 positions each, another move than the network's in 23.0%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 219.7 min  step 334952  samples 342,992,485  17,004 decisions/s  loss value 0.7391 search 0.0210 guess 0.4683  [net durak 47% of 9519, bot1 durak 12% of 1155, bot5 durak 42% of 1227]
+         pool 7.0 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.0%); loop: wait 13%, choose 15%, train 23%, search 48%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 25.1%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 220.2 min  step 335429  samples 343,480,341  16,208 decisions/s  loss value 0.7364 search 0.0200 guess 0.4683  [net durak 47% of 9034, bot5 durak 36% of 1115, bot1 durak 11% of 1112]
+         pool 6.8 threads: solve 44%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 10.2%); loop: wait 13%, choose 14%, train 21%, search 50%
+         search: 94 decisions/s, 148 positions each, another move than the network's in 24.0%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 220.8 min  step 335893  samples 343,955,577  15,568 decisions/s  loss value 0.7380 search 0.0203 guess 0.4683  [net durak 47% of 8901, bot5 durak 40% of 1120, bot1 durak 11% of 1163]
+         pool 6.7 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 9.4%); loop: wait 14%, choose 13%, train 20%, search 51%
+         search: 109 decisions/s, 150 positions each, another move than the network's in 24.5%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 221.3 min  step 336387  samples 344,461,468  16,872 decisions/s  loss value 0.7371 search 0.0206 guess 0.4681  [net durak 48% of 9210, bot5 durak 37% of 1145, bot1 durak 11% of 1123]
+         pool 6.9 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.0%); loop: wait 13%, choose 15%, train 22%, search 49%
+         search: 111 decisions/s, 149 positions each, another move than the network's in 23.6%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 221.8 min  step 336824  samples 344,908,758  14,149 decisions/s  loss value 0.7370 search 0.0199 guess 0.4684  [net durak 47% of 8174, bot5 durak 40% of 981, bot1 durak 12% of 1012]
+         pool 6.5 threads: solve 43%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 11.0%); loop: wait 14%, choose 13%, train 19%, search 53%
+         search: 106 decisions/s, 149 positions each, another move than the network's in 23.8%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 222.3 min  step 337308  samples 345,404,649  16,586 decisions/s  loss value 0.7375 search 0.0207 guess 0.4682  [net durak 47% of 9114, bot5 durak 42% of 1136, bot1 durak 12% of 1130]
+         pool 7.3 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.5%); loop: wait 15%, choose 15%, train 22%, search 46%
+         search: 85 decisions/s, 147 positions each, another move than the network's in 23.8%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 222.8 min  step 337769  samples 345,876,844  15,648 decisions/s  loss value 0.7358 search 0.0203 guess 0.4676  [bot1 durak 11% of 1070, bot5 durak 37% of 1067, net durak 47% of 8492]
+         pool 6.8 threads: solve 46%, endgame moves 2%, bots 51%, rest 1% (solves out of budget 11.4%); loop: wait 15%, choose 14%, train 20%, search 51%
+         search: 94 decisions/s, 147 positions each, another move than the network's in 25.1%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 223.3 min  step 338208  samples 346,325,990  14,837 decisions/s  loss value 0.7352 search 0.0203 guess 0.4673  [net durak 47% of 8222, bot5 durak 40% of 1033, bot1 durak 12% of 1032]
+         pool 6.6 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.8%); loop: wait 14%, choose 14%, train 19%, search 52%
+         search: 93 decisions/s, 154 positions each, another move than the network's in 23.7%, values 0.081 apart from the network's, 1,000,000 rows kept
+  [step 338591] vs bot1 (endgame: solver): durak 10.6% ± 1.2, won 84.2%, draws 5.2% (1280 mirrored pairs, 2 s)
+  [step 338591] vs bot5 (endgame: solver): durak 38.5% ± 1.9, won 56.4%, draws 5.2% (1280 mirrored pairs, 26 s)
+ 224.1 min  step 338592  samples 346,719,292  7,648 decisions/s  loss value 0.7298 search 0.0205 guess 0.4674  [net durak 47% of 7190, bot1 durak 12% of 914, bot5 durak 40% of 873]
+         pool 3.4 threads: solve 45%, endgame moves 3%, bots 51%, rest 1% (solves out of budget 11.6%); loop: wait 7%, choose 7%, train 10%, search 22%
+         search: 35 decisions/s, 155 positions each, another move than the network's in 25.2%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 224.7 min  step 339052  samples 347,190,782  14,809 decisions/s  loss value 0.7304 search 0.0199 guess 0.4679  [net durak 48% of 8619, bot1 durak 12% of 1070, bot5 durak 40% of 1090]
+         pool 6.6 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.5%); loop: wait 14%, choose 14%, train 20%, search 52%
+         search: 97 decisions/s, 149 positions each, another move than the network's in 23.7%, values 0.088 apart from the network's, 1,000,000 rows kept
+ 225.2 min  step 339536  samples 347,685,926  15,846 decisions/s  loss value 0.7292 search 0.0206 guess 0.4682  [net durak 48% of 9165, bot5 durak 41% of 1151, bot1 durak 11% of 1174]
+         pool 7.1 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.4%); loop: wait 15%, choose 14%, train 21%, search 49%
+         search: 115 decisions/s, 148 positions each, another move than the network's in 23.4%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 225.7 min  step 339989  samples 348,149,624  15,542 decisions/s  loss value 0.7288 search 0.0204 guess 0.4683  [bot1 durak 11% of 1077, net durak 47% of 8597, bot5 durak 40% of 1108]
+         pool 6.7 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.9%); loop: wait 14%, choose 14%, train 20%, search 51%
+         search: 94 decisions/s, 148 positions each, another move than the network's in 23.3%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 226.2 min  step 340455  samples 348,627,616  15,893 decisions/s  loss value 0.7292 search 0.0205 guess 0.4676  [net durak 46% of 8902, bot5 durak 40% of 1143, bot1 durak 11% of 1059]
+         pool 7.1 threads: solve 39%, endgame moves 2%, bots 59%, rest 1% (solves out of budget 9.2%); loop: wait 14%, choose 15%, train 21%, search 48%
+         search: 85 decisions/s, 150 positions each, another move than the network's in 22.3%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 226.7 min  step 340939  samples 349,122,532  16,449 decisions/s  loss value 0.7302 search 0.0207 guess 0.4678  [bot5 durak 39% of 1122, net durak 46% of 9269, bot1 durak 11% of 1167]
+         pool 6.7 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 8.9%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 119 decisions/s, 151 positions each, another move than the network's in 22.9%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 227.2 min  step 341385  samples 349,579,633  15,327 decisions/s  loss value 0.7305 search 0.0202 guess 0.4671  [net durak 48% of 8415, bot5 durak 39% of 1092, bot1 durak 12% of 1003]
+         pool 6.8 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.5%); loop: wait 14%, choose 14%, train 21%, search 50%
+         search: 102 decisions/s, 149 positions each, another move than the network's in 24.5%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 227.7 min  step 341895  samples 350,101,617  16,220 decisions/s  loss value 0.7286 search 0.0203 guess 0.4668  [net durak 48% of 9502, bot5 durak 38% of 1210, bot1 durak 10% of 1174]
+         pool 6.6 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.3%); loop: wait 12%, choose 14%, train 21%, search 52%
+         search: 96 decisions/s, 148 positions each, another move than the network's in 22.7%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 228.2 min  step 342369  samples 350,587,219  15,836 decisions/s  loss value 0.7276 search 0.0209 guess 0.4668  [net durak 47% of 8822, bot5 durak 40% of 1124, bot1 durak 11% of 1046]
+         pool 7.0 threads: solve 42%, endgame moves 3%, bots 53%, rest 1% (solves out of budget 10.8%); loop: wait 15%, choose 14%, train 21%, search 48%
+         search: 84 decisions/s, 151 positions each, another move than the network's in 22.7%, values 0.088 apart from the network's, 1,000,000 rows kept
+ 228.7 min  step 342860  samples 351,090,282  16,625 decisions/s  loss value 0.7296 search 0.0203 guess 0.4670  [net durak 46% of 9167, bot1 durak 11% of 1114, bot5 durak 42% of 1115]
+         pool 6.9 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.2%); loop: wait 13%, choose 14%, train 22%, search 49%
+         search: 102 decisions/s, 150 positions each, another move than the network's in 23.7%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 229.2 min  step 343331  samples 351,572,628  16,159 decisions/s  loss value 0.7304 search 0.0207 guess 0.4669  [net durak 48% of 8951, bot5 durak 37% of 1136, bot1 durak 11% of 1138]
+         pool 6.8 threads: solve 42%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 9.9%); loop: wait 13%, choose 14%, train 21%, search 50%
+         search: 119 decisions/s, 150 positions each, another move than the network's in 23.6%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 229.7 min  step 343791  samples 352,042,963  15,637 decisions/s  loss value 0.7333 search 0.0205 guess 0.4667  [net durak 47% of 8537, bot5 durak 41% of 1071, bot1 durak 10% of 1073]
+         pool 7.1 threads: solve 45%, endgame moves 2%, bots 51%, rest 1% (solves out of budget 11.9%); loop: wait 15%, choose 15%, train 21%, search 48%
+         search: 94 decisions/s, 151 positions each, another move than the network's in 25.3%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 230.2 min  step 344214  samples 352,476,050  14,415 decisions/s  loss value 0.7373 search 0.0200 guess 0.4666  [net durak 47% of 7956, bot5 durak 42% of 986, bot1 durak 11% of 994]
+         pool 6.6 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.9%); loop: wait 14%, choose 13%, train 19%, search 52%
+         search: 94 decisions/s, 149 positions each, another move than the network's in 23.5%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 230.7 min  step 344698  samples 352,972,640  16,517 decisions/s  loss value 0.7360 search 0.0202 guess 0.4663  [net durak 47% of 9188, bot1 durak 10% of 1207, bot5 durak 41% of 1095]
+         pool 7.1 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.4%); loop: wait 14%, choose 15%, train 22%, search 48%
+         search: 85 decisions/s, 150 positions each, another move than the network's in 24.0%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 231.3 min  step 345145  samples 353,429,850  14,929 decisions/s  loss value 0.7376 search 0.0203 guess 0.4661  [net durak 46% of 8491, bot5 durak 38% of 1044, bot1 durak 10% of 1034]
+         pool 6.5 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.0%); loop: wait 14%, choose 13%, train 19%, search 53%
+         search: 109 decisions/s, 151 positions each, another move than the network's in 23.7%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 231.8 min  step 345636  samples 353,932,901  16,046 decisions/s  loss value 0.7354 search 0.0201 guess 0.4658  [net durak 47% of 9210, bot5 durak 41% of 1198, bot1 durak 10% of 1109]
+         pool 6.9 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.4%); loop: wait 14%, choose 14%, train 21%, search 49%
+         search: 115 decisions/s, 148 positions each, another move than the network's in 22.9%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 232.3 min  step 346102  samples 354,410,076  15,733 decisions/s  loss value 0.7346 search 0.0205 guess 0.4658  [net durak 46% of 8869, bot5 durak 40% of 1117, bot1 durak 13% of 1115]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.6%); loop: wait 14%, choose 14%, train 21%, search 50%
+         search: 84 decisions/s, 149 positions each, another move than the network's in 23.5%, values 0.088 apart from the network's, 1,000,000 rows kept
+ 232.8 min  step 346586  samples 354,905,899  15,746 decisions/s  loss value 0.7334 search 0.0200 guess 0.4656  [bot1 durak 10% of 1126, net durak 47% of 9221, bot5 durak 39% of 1174]
+         pool 6.7 threads: solve 40%, endgame moves 2%, bots 57%, rest 1% (solves out of budget 9.3%); loop: wait 14%, choose 14%, train 20%, search 51%
+         search: 89 decisions/s, 151 positions each, another move than the network's in 23.4%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 233.3 min  step 347056  samples 355,386,563  16,018 decisions/s  loss value 0.7339 search 0.0203 guess 0.4656  [net durak 46% of 8979, bot1 durak 12% of 1169, bot5 durak 40% of 1113]
+         pool 7.1 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.5%); loop: wait 15%, choose 14%, train 21%, search 49%
+         search: 94 decisions/s, 149 positions each, another move than the network's in 23.4%, values 0.083 apart from the network's, 1,000,000 rows kept
+ 233.8 min  step 347540  samples 355,882,417  16,233 decisions/s  loss value 0.7334 search 0.0198 guess 0.4657  [net durak 48% of 9046, bot1 durak 11% of 1199, bot5 durak 41% of 1120]
+         pool 6.6 threads: solve 44%, endgame moves 2%, bots 53%, rest 1% (solves out of budget 10.0%); loop: wait 13%, choose 14%, train 20%, search 51%
+         search: 84 decisions/s, 149 positions each, another move than the network's in 23.5%, values 0.083 apart from the network's, 1,000,000 rows kept
+  [step 347875] vs bot1 (endgame: solver): durak 11.1% ± 1.2, won 83.1%, draws 5.9% (1280 mirrored pairs, 1 s)
+  [step 347875] vs bot5 (endgame: solver): durak 38.4% ± 1.8, won 56.3%, draws 5.3% (1280 mirrored pairs, 22 s)
+ 234.6 min  step 347876  samples 356,226,233  7,760 decisions/s  loss value 0.7327 search 0.0199 guess 0.4664  [net durak 47% of 6240, bot1 durak 12% of 751, bot5 durak 37% of 743]
+         pool 3.3 threads: solve 43%, endgame moves 1%, bots 54%, rest 1% (solves out of budget 10.3%); loop: wait 7%, choose 7%, train 10%, search 24%
+         search: 41 decisions/s, 151 positions each, another move than the network's in 25.4%, values 0.090 apart from the network's, 1,000,000 rows kept
+ 235.1 min  step 348371  samples 356,733,706  16,439 decisions/s  loss value 0.7338 search 0.0202 guess 0.4668  [bot1 durak 11% of 1143, net durak 47% of 9445, bot5 durak 40% of 1119]
+         pool 7.0 threads: solve 42%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 10.1%); loop: wait 15%, choose 14%, train 21%, search 49%
+         search: 116 decisions/s, 150 positions each, another move than the network's in 24.3%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 235.6 min  step 348868  samples 357,241,760  16,197 decisions/s  loss value 0.7369 search 0.0200 guess 0.4667  [net durak 47% of 9254, bot5 durak 38% of 1108, bot1 durak 11% of 1103]
+         pool 6.7 threads: solve 45%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 10.6%); loop: wait 13%, choose 14%, train 21%, search 51%
+         search: 114 decisions/s, 148 positions each, another move than the network's in 22.3%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 236.1 min  step 349345  samples 357,730,217  16,302 decisions/s  loss value 0.7357 search 0.0201 guess 0.4669  [net durak 47% of 8790, bot5 durak 40% of 1050, bot1 durak 13% of 1032]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 56%, rest 1% (solves out of budget 9.8%); loop: wait 15%, choose 14%, train 21%, search 49%
+         search: 94 decisions/s, 150 positions each, another move than the network's in 24.8%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 236.6 min  step 349798  samples 358,194,524  15,455 decisions/s  loss value 0.7403 search 0.0206 guess 0.4670  [net durak 48% of 8347, bot1 durak 12% of 1071, bot5 durak 39% of 1095]
+         pool 7.1 threads: solve 43%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 11.4%); loop: wait 15%, choose 15%, train 20%, search 49%
+         search: 94 decisions/s, 149 positions each, another move than the network's in 22.9%, values 0.081 apart from the network's, 1,000,000 rows kept
+ 237.1 min  step 350209  samples 358,614,920  14,064 decisions/s  loss value 0.7368 search 0.0208 guess 0.4667  [net durak 48% of 7755, bot5 durak 37% of 982, bot1 durak 12% of 958]
+         pool 6.5 threads: solve 44%, endgame moves 2%, bots 54%, rest 1% (solves out of budget 11.5%); loop: wait 15%, choose 13%, train 18%, search 53%
+         search: 111 decisions/s, 151 positions each, another move than the network's in 23.9%, values 0.082 apart from the network's, 1,000,000 rows kept
+ 237.6 min  step 350702  samples 359,119,961  16,337 decisions/s  loss value 0.7371 search 0.0204 guess 0.4671  [net durak 47% of 9272, bot1 durak 10% of 1126, bot5 durak 37% of 1181]
+         pool 7.0 threads: solve 42%, endgame moves 3%, bots 54%, rest 1% (solves out of budget 10.1%); loop: wait 13%, choose 15%, train 22%, search 48%
+         search: 100 decisions/s, 150 positions each, another move than the network's in 24.0%, values 0.086 apart from the network's, 1,000,000 rows kept
+ 238.1 min  step 351148  samples 359,576,617  14,608 decisions/s  loss value 0.7369 search 0.0201 guess 0.4675  [net durak 47% of 8493, bot5 durak 40% of 1071, bot1 durak 12% of 1084]
+         pool 6.9 threads: solve 45%, endgame moves 3%, bots 51%, rest 1% (solves out of budget 11.9%); loop: wait 15%, choose 14%, train 20%, search 51%
+         search: 90 decisions/s, 149 positions each, another move than the network's in 22.9%, values 0.085 apart from the network's, 1,000,000 rows kept
+ 238.6 min  step 351608  samples 360,048,244  15,607 decisions/s  loss value 0.7361 search 0.0204 guess 0.4674  [net durak 47% of 8713, bot5 durak 38% of 1064, bot1 durak 10% of 1111]
+         pool 6.9 threads: solve 45%, endgame moves 2%, bots 52%, rest 1% (solves out of budget 11.4%); loop: wait 14%, choose 14%, train 20%, search 50%
+         search: 76 decisions/s, 151 positions each, another move than the network's in 22.9%, values 0.087 apart from the network's, 1,000,000 rows kept
+ 239.1 min  step 352068  samples 360,518,928  15,626 decisions/s  loss value 0.7386 search 0.0203 guess 0.4664  [net durak 48% of 8695, bot1 durak 11% of 1129, bot5 durak 39% of 1084]
+         pool 7.0 threads: solve 43%, endgame moves 3%, bots 53%, rest 1% (solves out of budget 10.8%); loop: wait 15%, choose 14%, train 21%, search 49%
+         search: 111 decisions/s, 152 positions each, another move than the network's in 23.7%, values 0.084 apart from the network's, 1,000,000 rows kept
+ 239.6 min  step 352535  samples 360,997,147  15,530 decisions/s  loss value 0.7387 search 0.0201 guess 0.4654  [net durak 48% of 8904, bot1 durak 13% of 1079, bot5 durak 39% of 1104]
+         pool 6.9 threads: solve 41%, endgame moves 2%, bots 55%, rest 1% (solves out of budget 10.2%); loop: wait 15%, choose 14%, train 20%, search 50%
+         search: 92 decisions/s, 151 positions each, another move than the network's in 23.7%, values 0.089 apart from the network's, 1,000,000 rows kept
+  [final] vs bot1 (endgame: solver): durak 11.2% ± 1.2, won 83.2%, draws 5.6% (1280 mirrored pairs, 1 s)
+  [final] vs bot5 (endgame: solver): durak 39.5% ± 1.8, won 54.3%, draws 6.2% (1280 mirrored pairs, 24 s)

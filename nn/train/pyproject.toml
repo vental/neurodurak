@@ -1,0 +1,11 @@
+[project]
+name = "durak-train"
+version = "0.1.0"
+description = "Training the durak network (Deep Monte Carlo)"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = ["numpy", "torch", "durak_rs"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

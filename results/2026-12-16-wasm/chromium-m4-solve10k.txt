@@ -1,0 +1,32 @@
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36; threads: 12; memory: 32 GB
+Done.
+Module 334 KB (load 2.20 ms, compile 2.00 ms), weights 4.9 MB (load 12.6 ms), SIMD on.
+
+network without search
+256 games against bot5 in 11 s: durak 37.9%, won 55.9%, draws 6.3%. Bot setup 7.10 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+network move | 5361 | 0.14 | 0.10 | 0.30 | 0.30 | 0.50
+solver move in the endgame | 116 | 4.38 | 0.20 | 18.8 | 20.8 | 21.2
+endgame solved once | 254 | 1.29 | 0.10 | 6.10 | 19.9 | 22.6
+
+search on 16 deals and last-cards search
+256 games against bot5 in 94 s: durak 28.5%, won 66.8%, draws 4.7%. Search: 154 positions per decision, changes the network's move in 22.2% of decisions. Bot setup 3.60 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+search | 4836 | 11.7 | 10.7 | 24.3 | 34.8 | 65.7
+— 7 or more cards in the deck | 3903 | 11.0 | 10.3 | 22.5 | 31.5 | 53.3
+— 3–6 cards in the deck | 933 | 14.7 | 13.3 | 30.7 | 44.4 | 65.7
+last-cards search with 1–2 cards, gave a move | 411 | 39.2 | 9.80 | 207 | 305 | 544
+last-cards search gave no move, then network or search | 50 | 154 | 104 | 503 | 708 | 708
+solver move in the endgame | 62 | 4.00 | 0.10 | 28.6 | 28.9 | 29.3
+endgame solved once | 256 | 1.50 | 0.10 | 5.00 | 28.9 | 31.2
+
+search by hand guess on 64 deals and last-cards search
+256 games against bot5 in 240 s: durak 30.1%, won 66.0%, draws 3.9%. Search: 617 positions per decision, changes the network's move in 25.3% of decisions. Bot setup 4.50 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+search | 4958 | 38.1 | 34.9 | 75.7 | 109 | 196
+— 7 or more cards in the deck | 4014 | 36.5 | 34.0 | 71.7 | 99.9 | 189
+— 3–6 cards in the deck | 944 | 44.7 | 40.6 | 92.5 | 144 | 196
+last-cards search with 1–2 cards, gave a move | 451 | 30.8 | 8.50 | 136 | 279 | 507
+last-cards search gave no move, then network or search | 74 | 310 | 375 | 676 | 746 | 756
+solver move in the endgame | 39 | 3.92 | 0.10 | 27.6 | 28.2 | 28.2
+endgame solved once | 255 | 1.09 | 0.10 | 4.70 | 18.0 | 29.7

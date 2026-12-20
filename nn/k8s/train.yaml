@@ -1,0 +1,47 @@
+# A training run on the GPU (README.md here). Placeholders are filled by render-train.sh:
+#   RUN_NAME, RUN_MINUTES, RUN_DEADLINE (seconds), RUN_ARGS.
+# Before applying: the GPU is free and the dev pod is deleted (one pod per volume).
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: durak-train-RUN_NAME
+  namespace: durak
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: RUN_DEADLINE # safety: the run's minutes plus 30 minutes
+  ttlSecondsAfterFinished: 604800
+  template:
+    metadata:
+      labels: { app: durak, run: RUN_NAME }
+    spec:
+      restartPolicy: Never
+      runtimeClassName: nvidia
+      terminationGracePeriodSeconds: 60 # time to save last.pt after SIGTERM
+      containers:
+        - name: train
+          image: docker.io/library/python:3.12-bookworm@sha256:d1f53c761efb83cc3c238a8ee02e85384c7482f2b282fcbc817e5a38e3d55cd7
+          workingDir: /work/durak/nn/train
+          env:
+            - { name: HOME, value: /work/home }
+            - { name: PATH, value: /work/venv/bin:/usr/local/bin:/usr/bin:/bin }
+            - { name: NVIDIA_DRIVER_CAPABILITIES, value: "compute,utility" }
+          command:
+            - bash
+            - -c
+            - |
+              set -e
+              nvidia-smi --query-gpu=timestamp,utilization.gpu,memory.used --format=csv -l 60 >> /work/runs/RUN_NAME.gpu.csv &
+              # exec: python becomes PID 1 and gets SIGTERM itself (bash as PID 1 would not pass it on).
+              exec python -m durak_train.dmc --run RUN_NAME --runs /work/runs --resume auto \
+                --device cuda --threads 2 --minutes RUN_MINUTES RUN_ARGS
+          resources:
+            requests: { cpu: "4", memory: 16Gi }
+            limits: { cpu: "14", memory: 48Gi, nvidia.com/gpu: "1" }
+          volumeMounts:
+            - { name: work, mountPath: /work }
+            - { name: shm, mountPath: /dev/shm }
+      volumes:
+        - name: work
+          persistentVolumeClaim: { claimName: durak-work }
+        - name: shm
+          emptyDir: { medium: Memory, sizeLimit: 4Gi }

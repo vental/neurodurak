@@ -1,0 +1,194 @@
+runs/d6-search-w1-8h/avg2.pt: the mean of 2 checkpoints, the optimizer's state left out
+  runs/d6-search-w1-8h/step814278.pt: step 814278, minute 719; the mean is 1.41% of its length away
+  runs/d6-search-w1-8h/last.pt: step 815251, minute 720; the mean is 1.41% of its length away
+runs/d6-search-w1-8h/avg2.net: 5,133,432 bytes, 1,283,173 values; runs/d6-search-w1-8h/avg2.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg2.cases: 3,017,990 bytes, 2000 decisions with 8327 moves, PyTorch's values and guesses
+runs/d6-search-w1-8h/avg2.net: runs/d6-search-w1-8h/avg2.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg2.cases: 2000 decisions, 8327 moves: values within 2.61e-6 of PyTorch's, the same best move in 2000, guesses within 7.63e-5 (136 µs a decision)
+runs/d6-search-w1-8h/avg3.pt: the mean of 3 checkpoints, the optimizer's state left out
+  runs/d6-search-w1-8h/step804508.pt: step 804508, minute 708; the mean is 6.84% of its length away
+  runs/d6-search-w1-8h/step814278.pt: step 814278, minute 719; the mean is 3.46% of its length away
+  runs/d6-search-w1-8h/last.pt: step 815251, minute 720; the mean is 3.89% of its length away
+runs/d6-search-w1-8h/avg3.net: 5,133,432 bytes, 1,283,173 values; runs/d6-search-w1-8h/avg3.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg3.cases: 3,018,836 bytes, 2000 decisions with 8468 moves, PyTorch's values and guesses
+runs/d6-search-w1-8h/avg3.net: runs/d6-search-w1-8h/avg3.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg3.cases: 2000 decisions, 8468 moves: values within 2.19e-6 of PyTorch's, the same best move in 2000, guesses within 8.39e-5 (138 µs a decision)
+runs/d6-search-w1-8h/avg5.pt: the mean of 5 checkpoints, the optimizer's state left out
+  runs/d6-search-w1-8h/step784202.pt: step 784202, minute 687; the mean is 10.78% of its length away
+  runs/d6-search-w1-8h/step794437.pt: step 794437, minute 698; the mean is 7.67% of its length away
+  runs/d6-search-w1-8h/step804508.pt: step 804508, minute 708; the mean is 6.28% of its length away
+  runs/d6-search-w1-8h/step814278.pt: step 814278, minute 719; the mean is 7.34% of its length away
+  runs/d6-search-w1-8h/last.pt: step 815251, minute 720; the mean is 7.70% of its length away
+runs/d6-search-w1-8h/avg5.net: 5,133,432 bytes, 1,283,173 values; runs/d6-search-w1-8h/avg5.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg5.cases: 3,018,728 bytes, 2000 decisions with 8450 moves, PyTorch's values and guesses
+runs/d6-search-w1-8h/avg5.net: runs/d6-search-w1-8h/avg5.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg5.cases: 2000 decisions, 8450 moves: values within 2.26e-6 of PyTorch's, the same best move in 2000, guesses within 8.77e-5 (137 µs a decision)
+runs/d6-search-w1-8h/avg8.pt: the mean of 8 checkpoints, the optimizer's state left out
+  runs/d6-search-w1-8h/step754422.pt: step 754422, minute 656; the mean is 14.54% of its length away
+  runs/d6-search-w1-8h/step764220.pt: step 764220, minute 667; the mean is 11.91% of its length away
+  runs/d6-search-w1-8h/step774085.pt: step 774085, minute 677; the mean is 9.80% of its length away
+  runs/d6-search-w1-8h/step784202.pt: step 784202, minute 687; the mean is 8.45% of its length away
+  runs/d6-search-w1-8h/step794437.pt: step 794437, minute 698; the mean is 8.39% of its length away
+  runs/d6-search-w1-8h/step804508.pt: step 804508, minute 708; the mean is 9.56% of its length away
+  runs/d6-search-w1-8h/step814278.pt: step 814278, minute 719; the mean is 11.46% of its length away
+  runs/d6-search-w1-8h/last.pt: step 815251, minute 720; the mean is 11.74% of its length away
+runs/d6-search-w1-8h/avg8.net: 5,133,432 bytes, 1,283,173 values; runs/d6-search-w1-8h/avg8.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg8.cases: 3,018,428 bytes, 2000 decisions with 8400 moves, PyTorch's values and guesses
+runs/d6-search-w1-8h/avg8.net: runs/d6-search-w1-8h/avg8.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg8.cases: 2000 decisions, 8400 moves: values within 4.35e-6 of PyTorch's, the same best move in 2000, guesses within 7.63e-5 (138 µs a decision)
+runs/d6-search-w1-8h/avg12.pt: the mean of 12 checkpoints, the optimizer's state left out
+  runs/d6-search-w1-8h/step714806.pt: step 714806, minute 614; the mean is 18.68% of its length away
+  runs/d6-search-w1-8h/step724718.pt: step 724718, minute 625; the mean is 16.33% of its length away
+  runs/d6-search-w1-8h/step734684.pt: step 734684, minute 635; the mean is 14.16% of its length away
+  runs/d6-search-w1-8h/step744582.pt: step 744582, minute 646; the mean is 12.31% of its length away
+  runs/d6-search-w1-8h/step754422.pt: step 754422, minute 656; the mean is 10.98% of its length away
+  runs/d6-search-w1-8h/step764220.pt: step 764220, minute 667; the mean is 10.26% of its length away
+  runs/d6-search-w1-8h/step774085.pt: step 774085, minute 677; the mean is 10.23% of its length away
+  runs/d6-search-w1-8h/step784202.pt: step 784202, minute 687; the mean is 10.82% of its length away
+  runs/d6-search-w1-8h/step794437.pt: step 794437, minute 698; the mean is 12.03% of its length away
+  runs/d6-search-w1-8h/step804508.pt: step 804508, minute 708; the mean is 13.67% of its length away
+  runs/d6-search-w1-8h/step814278.pt: step 814278, minute 719; the mean is 15.48% of its length away
+  runs/d6-search-w1-8h/last.pt: step 815251, minute 720; the mean is 15.71% of its length away
+runs/d6-search-w1-8h/avg12.net: 5,133,433 bytes, 1,283,173 values; runs/d6-search-w1-8h/avg12.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg12.cases: 3,018,110 bytes, 2000 decisions with 8347 moves, PyTorch's values and guesses
+runs/d6-search-w1-8h/avg12.net: runs/d6-search-w1-8h/avg12.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg12.cases: 2000 decisions, 8347 moves: values within 2.13e-6 of PyTorch's, the same best move in 2000, guesses within 8.39e-5 (231 µs a decision)
+runs/d6-search-w1-8h/avg16.pt: the mean of 16 checkpoints, the optimizer's state left out
+  runs/d6-search-w1-8h/step675330.pt: step 675330, minute 573; the mean is 22.24% of its length away
+  runs/d6-search-w1-8h/step685234.pt: step 685234, minute 583; the mean is 20.05% of its length away
+  runs/d6-search-w1-8h/step695081.pt: step 695081, minute 594; the mean is 18.03% of its length away
+  runs/d6-search-w1-8h/step704996.pt: step 704996, minute 604; the mean is 16.19% of its length away
+  runs/d6-search-w1-8h/step714806.pt: step 714806, minute 614; the mean is 14.61% of its length away
+  runs/d6-search-w1-8h/step724718.pt: step 724718, minute 625; the mean is 13.28% of its length away
+  runs/d6-search-w1-8h/step734684.pt: step 734684, minute 635; the mean is 12.28% of its length away
+  runs/d6-search-w1-8h/step744582.pt: step 744582, minute 646; the mean is 11.73% of its length away
+  runs/d6-search-w1-8h/step754422.pt: step 754422, minute 656; the mean is 11.71% of its length away
+  runs/d6-search-w1-8h/step764220.pt: step 764220, minute 667; the mean is 12.15% of its length away
+  runs/d6-search-w1-8h/step774085.pt: step 774085, minute 677; the mean is 12.97% of its length away
+  runs/d6-search-w1-8h/step784202.pt: step 784202, minute 687; the mean is 14.08% of its length away
+  runs/d6-search-w1-8h/step794437.pt: step 794437, minute 698; the mean is 15.49% of its length away
+  runs/d6-search-w1-8h/step804508.pt: step 804508, minute 708; the mean is 17.09% of its length away
+  runs/d6-search-w1-8h/step814278.pt: step 814278, minute 719; the mean is 18.74% of its length away
+  runs/d6-search-w1-8h/last.pt: step 815251, minute 720; the mean is 18.94% of its length away
+runs/d6-search-w1-8h/avg16.net: 5,133,433 bytes, 1,283,173 values; runs/d6-search-w1-8h/avg16.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg16.cases: 3,020,060 bytes, 2000 decisions with 8672 moves, PyTorch's values and guesses
+runs/d6-search-w1-8h/avg16.net: runs/d6-search-w1-8h/avg16.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg16.cases: 2000 decisions, 8672 moves: values within 2.09e-6 of PyTorch's, the same best move in 2000, guesses within 7.63e-5 (447 µs a decision)
+runs/d6-search-w1-8h/avg24.pt: the mean of 24 checkpoints, the optimizer's state left out
+  runs/d6-search-w1-8h/step596469.pt: step 596469, minute 489; the mean is 29.19% of its length away
+  runs/d6-search-w1-8h/step606396.pt: step 606396, minute 500; the mean is 27.16% of its length away
+  runs/d6-search-w1-8h/step616058.pt: step 616058, minute 510; the mean is 25.27% of its length away
+  runs/d6-search-w1-8h/step626131.pt: step 626131, minute 521; the mean is 23.38% of its length away
+  runs/d6-search-w1-8h/step636148.pt: step 636148, minute 531; the mean is 21.58% of its length away
+  runs/d6-search-w1-8h/step646070.pt: step 646070, minute 542; the mean is 19.96% of its length away
+  runs/d6-search-w1-8h/step655960.pt: step 655960, minute 552; the mean is 18.49% of its length away
+  runs/d6-search-w1-8h/step665520.pt: step 665520, minute 562; the mean is 17.21% of its length away
+  runs/d6-search-w1-8h/step675330.pt: step 675330, minute 573; the mean is 16.13% of its length away
+  runs/d6-search-w1-8h/step685234.pt: step 685234, minute 583; the mean is 15.26% of its length away
+  runs/d6-search-w1-8h/step695081.pt: step 695081, minute 594; the mean is 14.65% of its length away
+  runs/d6-search-w1-8h/step704996.pt: step 704996, minute 604; the mean is 14.32% of its length away
+  runs/d6-search-w1-8h/step714806.pt: step 714806, minute 614; the mean is 14.28% of its length away
+  runs/d6-search-w1-8h/step724718.pt: step 724718, minute 625; the mean is 14.51% of its length away
+  runs/d6-search-w1-8h/step734684.pt: step 734684, minute 635; the mean is 14.97% of its length away
+  runs/d6-search-w1-8h/step744582.pt: step 744582, minute 646; the mean is 15.67% of its length away
+  runs/d6-search-w1-8h/step754422.pt: step 754422, minute 656; the mean is 16.58% of its length away
+  runs/d6-search-w1-8h/step764220.pt: step 764220, minute 667; the mean is 17.63% of its length away
+  runs/d6-search-w1-8h/step774085.pt: step 774085, minute 677; the mean is 18.80% of its length away
+  runs/d6-search-w1-8h/step784202.pt: step 784202, minute 687; the mean is 20.02% of its length away
+  runs/d6-search-w1-8h/step794437.pt: step 794437, minute 698; the mean is 21.36% of its length away
+  runs/d6-search-w1-8h/step804508.pt: step 804508, minute 708; the mean is 22.77% of its length away
+  runs/d6-search-w1-8h/step814278.pt: step 814278, minute 719; the mean is 24.17% of its length away
+  runs/d6-search-w1-8h/last.pt: step 815251, minute 720; the mean is 24.33% of its length away
+runs/d6-search-w1-8h/avg24.net: 5,133,433 bytes, 1,283,173 values; runs/d6-search-w1-8h/avg24.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg24.cases: 3,018,704 bytes, 2000 decisions with 8446 moves, PyTorch's values and guesses
+runs/d6-search-w1-8h/avg24.net: runs/d6-search-w1-8h/avg24.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg24.cases: 2000 decisions, 8446 moves: values within 2.95e-6 of PyTorch's, the same best move in 2000, guesses within 8.01e-5 (298 µs a decision)
+runs/d6-search-w1-8h/avg32.pt: the mean of 32 checkpoints, the optimizer's state left out
+  runs/d6-search-w1-8h/step517519.pt: step 517519, minute 406; the mean is 36.85% of its length away
+  runs/d6-search-w1-8h/step527375.pt: step 527375, minute 416; the mean is 34.66% of its length away
+  runs/d6-search-w1-8h/step537298.pt: step 537298, minute 427; the mean is 32.65% of its length away
+  runs/d6-search-w1-8h/step546971.pt: step 546971, minute 437; the mean is 30.69% of its length away
+  runs/d6-search-w1-8h/step556893.pt: step 556893, minute 448; the mean is 28.79% of its length away
+  runs/d6-search-w1-8h/step566730.pt: step 566730, minute 458; the mean is 26.98% of its length away
+  runs/d6-search-w1-8h/step576659.pt: step 576659, minute 469; the mean is 25.32% of its length away
+  runs/d6-search-w1-8h/step586529.pt: step 586529, minute 479; the mean is 23.79% of its length away
+  runs/d6-search-w1-8h/step596469.pt: step 596469, minute 489; the mean is 22.32% of its length away
+  runs/d6-search-w1-8h/step606396.pt: step 606396, minute 500; the mean is 21.02% of its length away
+  runs/d6-search-w1-8h/step616058.pt: step 616058, minute 510; the mean is 19.90% of its length away
+  runs/d6-search-w1-8h/step626131.pt: step 626131, minute 521; the mean is 18.86% of its length away
+  runs/d6-search-w1-8h/step636148.pt: step 636148, minute 531; the mean is 17.99% of its length away
+  runs/d6-search-w1-8h/step646070.pt: step 646070, minute 542; the mean is 17.33% of its length away
+  runs/d6-search-w1-8h/step655960.pt: step 655960, minute 552; the mean is 16.90% of its length away
+  runs/d6-search-w1-8h/step665520.pt: step 665520, minute 562; the mean is 16.60% of its length away
+  runs/d6-search-w1-8h/step675330.pt: step 675330, minute 573; the mean is 16.56% of its length away
+  runs/d6-search-w1-8h/step685234.pt: step 685234, minute 583; the mean is 16.72% of its length away
+  runs/d6-search-w1-8h/step695081.pt: step 695081, minute 594; the mean is 17.05% of its length away
+  runs/d6-search-w1-8h/step704996.pt: step 704996, minute 604; the mean is 17.56% of its length away
+  runs/d6-search-w1-8h/step714806.pt: step 714806, minute 614; the mean is 18.19% of its length away
+  runs/d6-search-w1-8h/step724718.pt: step 724718, minute 625; the mean is 18.96% of its length away
+  runs/d6-search-w1-8h/step734684.pt: step 734684, minute 635; the mean is 19.84% of its length away
+  runs/d6-search-w1-8h/step744582.pt: step 744582, minute 646; the mean is 20.80% of its length away
+  runs/d6-search-w1-8h/step754422.pt: step 754422, minute 656; the mean is 21.84% of its length away
+  runs/d6-search-w1-8h/step764220.pt: step 764220, minute 667; the mean is 22.93% of its length away
+  runs/d6-search-w1-8h/step774085.pt: step 774085, minute 677; the mean is 24.07% of its length away
+  runs/d6-search-w1-8h/step784202.pt: step 784202, minute 687; the mean is 25.23% of its length away
+  runs/d6-search-w1-8h/step794437.pt: step 794437, minute 698; the mean is 26.44% of its length away
+  runs/d6-search-w1-8h/step804508.pt: step 804508, minute 708; the mean is 27.69% of its length away
+  runs/d6-search-w1-8h/step814278.pt: step 814278, minute 719; the mean is 28.91% of its length away
+  runs/d6-search-w1-8h/last.pt: step 815251, minute 720; the mean is 29.04% of its length away
+runs/d6-search-w1-8h/avg32.net: 5,133,433 bytes, 1,283,173 values; runs/d6-search-w1-8h/avg32.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg32.cases: 3,019,892 bytes, 2000 decisions with 8644 moves, PyTorch's values and guesses
+runs/d6-search-w1-8h/avg32.net: runs/d6-search-w1-8h/avg32.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg32.cases: 2000 decisions, 8644 moves: values within 1.94e-6 of PyTorch's, the same best move in 2000, guesses within 8.39e-5 (361 µs a decision)
+runs/d6-search-w1-8h/avg47.pt: the mean of 47 checkpoints, the optimizer's state left out
+  runs/d6-search-w1-8h/step368111.pt: step 368111, minute 250; the mean is 55.24% of its length away
+  runs/d6-search-w1-8h/step378375.pt: step 378375, minute 260; the mean is 52.60% of its length away
+  runs/d6-search-w1-8h/step388455.pt: step 388455, minute 271; the mean is 50.10% of its length away
+  runs/d6-search-w1-8h/step398350.pt: step 398350, minute 281; the mean is 47.69% of its length away
+  runs/d6-search-w1-8h/step408425.pt: step 408425, minute 292; the mean is 45.31% of its length away
+  runs/d6-search-w1-8h/step418816.pt: step 418816, minute 302; the mean is 42.97% of its length away
+  runs/d6-search-w1-8h/step429058.pt: step 429058, minute 312; the mean is 40.74% of its length away
+  runs/d6-search-w1-8h/step438995.pt: step 438995, minute 323; the mean is 38.63% of its length away
+  runs/d6-search-w1-8h/step448711.pt: step 448711, minute 333; the mean is 36.69% of its length away
+  runs/d6-search-w1-8h/step458763.pt: step 458763, minute 344; the mean is 34.79% of its length away
+  runs/d6-search-w1-8h/step468883.pt: step 468883, minute 354; the mean is 33.00% of its length away
+  runs/d6-search-w1-8h/step478638.pt: step 478638, minute 364; the mean is 31.30% of its length away
+  runs/d6-search-w1-8h/step488320.pt: step 488320, minute 375; the mean is 29.78% of its length away
+  runs/d6-search-w1-8h/step498250.pt: step 498250, minute 385; the mean is 28.29% of its length away
+  runs/d6-search-w1-8h/step507740.pt: step 507740, minute 396; the mean is 26.99% of its length away
+  runs/d6-search-w1-8h/step517519.pt: step 517519, minute 406; the mean is 25.78% of its length away
+  runs/d6-search-w1-8h/step527375.pt: step 527375, minute 416; the mean is 24.62% of its length away
+  runs/d6-search-w1-8h/step537298.pt: step 537298, minute 427; the mean is 23.71% of its length away
+  runs/d6-search-w1-8h/step546971.pt: step 546971, minute 437; the mean is 22.87% of its length away
+  runs/d6-search-w1-8h/step556893.pt: step 556893, minute 448; the mean is 22.17% of its length away
+  runs/d6-search-w1-8h/step566730.pt: step 566730, minute 458; the mean is 21.61% of its length away
+  runs/d6-search-w1-8h/step576659.pt: step 576659, minute 469; the mean is 21.24% of its length away
+  runs/d6-search-w1-8h/step586529.pt: step 586529, minute 479; the mean is 21.01% of its length away
+  runs/d6-search-w1-8h/step596469.pt: step 596469, minute 489; the mean is 20.91% of its length away
+  runs/d6-search-w1-8h/step606396.pt: step 606396, minute 500; the mean is 20.93% of its length away
+  runs/d6-search-w1-8h/step616058.pt: step 616058, minute 510; the mean is 21.12% of its length away
+  runs/d6-search-w1-8h/step626131.pt: step 626131, minute 521; the mean is 21.40% of its length away
+  runs/d6-search-w1-8h/step636148.pt: step 636148, minute 531; the mean is 21.79% of its length away
+  runs/d6-search-w1-8h/step646070.pt: step 646070, minute 542; the mean is 22.26% of its length away
+  runs/d6-search-w1-8h/step655960.pt: step 655960, minute 552; the mean is 22.86% of its length away
+  runs/d6-search-w1-8h/step665520.pt: step 665520, minute 562; the mean is 23.42% of its length away
+  runs/d6-search-w1-8h/step675330.pt: step 675330, minute 573; the mean is 24.12% of its length away
+  runs/d6-search-w1-8h/step685234.pt: step 685234, minute 583; the mean is 24.89% of its length away
+  runs/d6-search-w1-8h/step695081.pt: step 695081, minute 594; the mean is 25.68% of its length away
+  runs/d6-search-w1-8h/step704996.pt: step 704996, minute 604; the mean is 26.52% of its length away
+  runs/d6-search-w1-8h/step714806.pt: step 714806, minute 614; the mean is 27.37% of its length away
+  runs/d6-search-w1-8h/step724718.pt: step 724718, minute 625; the mean is 28.26% of its length away
+  runs/d6-search-w1-8h/step734684.pt: step 734684, minute 635; the mean is 29.21% of its length away
+  runs/d6-search-w1-8h/step744582.pt: step 744582, minute 646; the mean is 30.16% of its length away
+  runs/d6-search-w1-8h/step754422.pt: step 754422, minute 656; the mean is 31.11% of its length away
+  runs/d6-search-w1-8h/step764220.pt: step 764220, minute 667; the mean is 32.08% of its length away
+  runs/d6-search-w1-8h/step774085.pt: step 774085, minute 677; the mean is 33.07% of its length away
+  runs/d6-search-w1-8h/step784202.pt: step 784202, minute 687; the mean is 34.05% of its length away
+  runs/d6-search-w1-8h/step794437.pt: step 794437, minute 698; the mean is 35.04% of its length away
+  runs/d6-search-w1-8h/step804508.pt: step 804508, minute 708; the mean is 36.07% of its length away
+  runs/d6-search-w1-8h/step814278.pt: step 814278, minute 719; the mean is 37.05% of its length away
+  runs/d6-search-w1-8h/last.pt: step 815251, minute 720; the mean is 37.16% of its length away
+runs/d6-search-w1-8h/avg47.net: 5,133,433 bytes, 1,283,173 values; runs/d6-search-w1-8h/avg47.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg47.cases: 3,018,614 bytes, 2000 decisions with 8431 moves, PyTorch's values and guesses
+runs/d6-search-w1-8h/avg47.net: runs/d6-search-w1-8h/avg47.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/avg47.cases: 2000 decisions, 8431 moves: values within 2.35e-6 of PyTorch's, the same best move in 2000, guesses within 5.72e-5 (253 µs a decision)

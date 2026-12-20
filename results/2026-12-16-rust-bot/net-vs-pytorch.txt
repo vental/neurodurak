@@ -1,0 +1,8 @@
+note: runs/d4-lr1e4-buf2m/last.guess.pt, step 243148, 248984424 samples
+{'decisions': 2000, 'moves': 8464, 'value_gap': 1.5e-06, 'same_best': 2000, 'guess_gap': 1.34e-05}
+values: mean |diff| 1.05e-07, 99.9% 1.10e-06, max 1.53e-06; |value| mean 0.440
+guess:  mean |diff| 7.25e-07, max 1.34e-05
+decisions 2000, moves 8464 (4.23 a decision), deck>2: 0.76, real tokens mean 21.4
+best minus second best: median 0.0533, below 1e-4 in 5 decisions
+batch of 2000: Rust 127 us a decision, PyTorch (1 thread, values and guess) 473 us
+one at a time: Rust 94 us a decision (4.23 moves)

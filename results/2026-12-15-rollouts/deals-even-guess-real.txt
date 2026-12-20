@@ -1,0 +1,8 @@
+runs/d2-lr1e4/step109870.guess.pt vs net: 10080 decisions; the network's move valued by the network (Q) and by rollouts of one bout:
+32 even deals, 32 deals by the guess, the real deal
+  all         n 10080  Q +0.070  even +0.104  guess +0.073  real +0.072   even - real +0.032 ± 0.004   guess - real +0.000 ± 0.004   |even - real| 0.131  |guess - real| 0.119
+  deck 19-24  n  2985  Q +0.075  even +0.083  guess +0.076  real +0.073   even - real +0.010 ± 0.005   guess - real +0.003 ± 0.005   |even - real| 0.096  |guess - real| 0.093
+  deck 13-18  n  3022  Q +0.070  even +0.091  guess +0.073  real +0.074   even - real +0.017 ± 0.006   guess - real -0.002 ± 0.006   |even - real| 0.109  |guess - real| 0.102
+  deck 7-12   n  2774  Q +0.066  even +0.117  guess +0.072  real +0.076   even - real +0.041 ± 0.008   guess - real -0.004 ± 0.008   |even - real| 0.144  |guess - real| 0.129
+  deck 3-6    n   980  Q +0.068  even +0.161  guess +0.062  real +0.056   even - real +0.105 ± 0.022   guess - real +0.006 ± 0.020   |even - real| 0.238  |guess - real| 0.205
+  deck 1-2    n   319  Q +0.074  even +0.139  guess +0.070  real +0.060   even - real +0.079 ± 0.050   guess - real +0.010 ± 0.048   |even - real| 0.212  |guess - real| 0.197

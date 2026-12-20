@@ -1,0 +1,15 @@
+[package]
+name = "durak-wasm"
+version = "0.1.0"
+edition = "2024"
+description = "durak-core for the browser: the game and the network's bot as a WebAssembly module"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+durak-core = { path = "../core", default-features = false }
+# The same version as the wasm-bindgen program that build.sh runs: they must match exactly.
+wasm-bindgen = "=0.2.130"

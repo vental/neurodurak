@@ -1,0 +1,9 @@
+/work/runs/d4-lr1e4-buf2m/last.pt (step 243148, 248,984,424 samples)
+  vs bot5 (endgame: solver): durak 38.9% ± 1.0, won 55.2%, draws 5.9% (4096 mirrored pairs, 76 s)
+/work/runs/d4-lr1e4-buf2m/last.pt (step 243148, 248,984,424 samples, last deck cards by search)
+  vs bot5 (endgame: solver, last deck cards: search): durak 35.3% ± 1.0, won 59.4%, draws 5.3% (4096 mirrored pairs, 340 s)
+    against the first network on the same deals: -3.6 ± 0.5 p.p.
+/work/runs/d4-lr1e4-buf2m/last.guess.pt (step 243148, 248,984,424 samples, last deck cards by search, rollouts: deals 64, top 4, bouts 1, z 1, min_deck 1, guess 1)
+  vs bot5 (endgame: solver, last deck cards: search, rollouts): durak 30.7% ± 0.9, won 64.7%, draws 4.6% (4096 mirrored pairs, 3332 s)
+    rollouts: 24.7 of 24.7 decisions a game, another move than the network's in 25.1% of them, 605 positions a decision
+    against the first network on the same deals: -8.2 ± 1.3 p.p.

@@ -1,0 +1,10 @@
+iPhone 13 mini, the same browser, the page served over plain http from the Mac's LAN address
+(python3 -m http.server). Only the first table: the run was stopped. WebKit runs such a page
+without a JIT (engines-m4.txt), so these times say nothing about what players get.
+
+network without search
+16 games against bot5 in 42 s: durak 50.0%, won 50.0%, draws 0.0%. Bot setup 185 ms. Budgets: solver 10000, last-cards search 1000000.
+Bot move, ms | Moves | Mean | Median | 95% | 99% | Longest
+network move | 323 | 15.8 | 16.0 | 25.0 | 29.0 | 35.0
+solver move in the endgame | 6 | 190 | 6.00 | 1110 | 1110 | 1110
+endgame solved once | 16 | 108 | 18.0 | 194 | 1170 | 1170

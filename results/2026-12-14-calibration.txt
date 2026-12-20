@@ -1,0 +1,42 @@
+durak_train.calibration, self-play, 300k moves each, endgame by solver, 14.12.2026
+
+runs/b-long/step9021.pt (step 9021) vs net: 300,218 moves
+  deck   moves     result  value    R²     sign right
+    1-2   23,504  +0.031  -0.044  0.427  80.4%
+    3-4   31,467  +0.034  -0.052  0.285  73.7%
+    5-6   30,919  +0.020  -0.071  0.258  72.7%
+   7-10   54,147  +0.025  -0.063  0.187  68.6%
+  11-16   72,786  +0.019  -0.036  0.130  65.3%
+  17-24   87,395  +0.021  +0.002  0.066  60.7%
+runs/b-long/last.pt (step 21559) vs net: 300,183 moves
+  deck   moves     result  value    R²     sign right
+    1-2   23,084  +0.055  +0.045  0.531  83.8%
+    3-4   24,789  +0.046  +0.071  0.453  81.0%
+    5-6   27,151  +0.033  +0.058  0.371  77.6%
+   7-10   54,029  +0.026  +0.050  0.295  73.8%
+  11-16   78,439  +0.009  +0.045  0.192  68.0%
+  17-24   92,691  +0.022  +0.043  0.092  61.6%
+runs/n-long/step30290.pt (step 30290) vs net: 300,195 moves
+  deck   moves     result  value    R²     sign right
+    1-2   24,814  +0.047  +0.092  0.368  77.2%
+    3-4   26,860  +0.027  +0.101  0.239  71.6%
+    5-6   28,017  +0.024  +0.097  0.165  67.8%
+   7-10   54,908  +0.017  +0.086  0.082  62.8%
+  11-16   76,997  +0.012  +0.068  0.027  58.6%
+  17-24   88,599  +0.013  +0.061  0.005  55.1%
+runs/n-long/last.pt (step 343557) vs net: 300,681 moves
+  deck   moves     result  value    R²     sign right
+    1-2   23,545  +0.077  +0.113  0.605  87.3%
+    3-4   28,133  +0.055  +0.079  0.520  84.1%
+    5-6   31,570  +0.042  +0.068  0.447  81.2%
+   7-10   63,180  +0.028  +0.073  0.355  77.8%
+  11-16   75,709  +0.038  +0.065  0.154  70.4%
+  17-24   78,544  +0.029  +0.029  0.053  64.9%
+
+Ceiling estimate: nn/core/examples/late_bench.rs, deck 2, average over all deals as a prediction
+3000 games bot5 vs bot5, seed 1, budget 300000, 78.6 s wall on 12 threads
+  playing the game: 99.03 ms per game (99.02 ms of it bot moves); deck 2 with a choice in 71% of games
+  deck 2, deal average as a prediction of the result: R² 0.666, sign right 86.1% of decided games (7568 positions)
+3000 games bot1 vs bot1, seed 1, budget 300000, 37.3 s wall on 12 threads
+  playing the game: 0.01 ms per game (0.00 ms of it bot moves); deck 2 with a choice in 78% of games
+  deck 2, deal average as a prediction of the result: R² -0.057, sign right 67.6% of decided games (6407 positions)

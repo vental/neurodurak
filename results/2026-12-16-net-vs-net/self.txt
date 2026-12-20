@@ -1,0 +1,22 @@
+== new against self, bare, seed 7000001
+runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+endgame: solver; 12 threads
+net is runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+    endgame: solver
+vs net: durak 47.7% ± 0.2, won 47.7%, draws 4.6% (16384 mirrored pairs, 100 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         812811     0.21     0.57     3.09     30.2
+    endgame move (solver)                35328     0.08    36.47    67.15    189.9
+    the endgame solved once              32692     0.34    32.05    61.17    241.5
+== new against self, late, seed 7000001
+runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search; 12 threads
+net is runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+    endgame: solver, last deck cards: search
+vs net: durak 47.6% ± 0.3, won 47.6%, draws 4.8% (4096 mirrored pairs, 553 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         187397     0.18     0.59     3.25     24.6
+    last deck cards: search              14712    18.29   327.92   697.00   2353.5
+      that gave nothing, then the rest    4780   304.40  1223.00  2018.20   3059.6
+    endgame move (solver)                 8216     0.11    47.63    91.21    367.6
+    the endgame solved once               8152     0.13    38.54    82.84    230.8

@@ -1,0 +1,78 @@
+# Rust port of bot1/bot3/bot4 (nn/core) vs TS, 13.12.2026
+
+## Rust: cargo run --release --example tournament -- --games 4000 [players] (seed 1, 12 threads)
+4000 games (0 abandoned), seed 1, 86.9 s
+   bot4  durak  14.2% ± 1.1  (568 games)  9.95 ms/move
+   bot1  durak  78.9% ± 1.3  (3156 games)  0.00 ms/move
+  draws 276 (6.9%)
+4000 games (0 abandoned), seed 1, 189.4 s
+   bot4  durak  43.9% ± 1.5  (1756 games)  10.83 ms/move
+   bot3  durak  50.8% ± 1.5  (2034 games)  10.39 ms/move
+  draws 210 (5.2%)
+4000 games (0 abandoned), seed 1, 1.7 s
+   bot4  durak  17.0% ± 1.2  (681 games)  0.16 ms/move
+   bot1  durak  40.1% ± 1.5  (1604 games)  0.00 ms/move
+   bot1  durak  39.2% ± 1.5  (1567 games)  0.00 ms/move
+  draws 148 (3.7%)
+
+## TS: node scripts/tournament.ts --games 200 --parallel 1 bot4 bot (10 processes), totals: bot4 274, bot1 1565, draws 161 of 2000
+
+### process 1
+200 games in 1.8 min, draws: 15. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot4      27 (14%)      1,1        —               —         0      0
+bot       158 (79%)     1,8        —               —         0      0
+
+### process 2
+200 games in 1.6 min, draws: 15. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot4      22 (11%)      1,1        —               —         0      0
+bot       163 (82%)     1,8        —               —         0      0
+
+### process 3
+200 games in 1.7 min, draws: 16. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot4      28 (14%)      1,1        —               —         0      0
+bot       156 (78%)     1,8        —               —         0      0
+
+### process 4
+200 games in 1.7 min, draws: 14. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot4      21 (11%)      1,1        —               —         0      0
+bot       165 (83%)     1,8        —               —         0      0
+
+### process 5
+200 games in 1.7 min, draws: 21. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot4      34 (17%)      1,2        —               —         0      0
+bot       145 (73%)     1,7        —               —         0      0
+
+### process 6
+200 games in 1.7 min, draws: 22. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot4      24 (12%)      1,1        —               —         0      0
+bot       154 (77%)     1,8        —               —         0      0
+
+### process 7
+200 games in 1.6 min, draws: 11. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot4      27 (14%)      1,1        —               —         0      0
+bot       162 (81%)     1,8        —               —         0      0
+
+### process 8
+200 games in 1.7 min, draws: 12. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot4      34 (17%)      1,2        —               —         0      0
+bot       154 (77%)     1,8        —               —         0      0
+
+### process 9
+200 games in 1.6 min, draws: 15. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot4      26 (13%)      1,1        —               —         0      0
+bot       159 (80%)     1,8        —               —         0      0
+
+### process 10
+200 games in 1.7 min, draws: 20. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot4      31 (16%)      1,2        —               —         0      0
+bot       149 (75%)     1,7        —               —         0      0

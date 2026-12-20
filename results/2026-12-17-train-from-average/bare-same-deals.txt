@@ -1,0 +1,7 @@
+durak against bot5, %, the network alone, 65 536 games (seeds 7000001 and 7000002), the same deals for every row
+                                           durak  minus the start
+the start: d6 avg24.net             33.01 ± 0.35
+d7 last.net                         33.20 ± 0.34    +0.19 ± 0.42
+d7 avg8.net                         32.22 ± 0.34    -0.78 ± 0.41
+d7 avg16.net                        32.13 ± 0.34    -0.88 ± 0.40
+d7 avg24.net                        32.29 ± 0.34    -0.71 ± 0.39

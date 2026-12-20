@@ -1,0 +1,23 @@
+== avg24, --late
+runs/d6-search-w1-8h/avg24.net: runs/d6-search-w1-8h/avg24.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search; 12 threads
+vs bot5: durak 30.2% ± 1.0, won 65.1%, draws 4.7% (4096 mirrored pairs, 218 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         158068     0.16     0.47     1.43     20.3
+    last deck cards: search              14006    18.58   279.49   555.95   1746.8
+      that gave nothing, then the rest    2329   269.58  1032.22  1500.90   2699.2
+    endgame move (solver)                 2610     0.07    41.86    84.26    200.7
+    the endgame solved once               8155     0.13    13.67    43.74    151.3
+== avg24, --late --search deals=16
+runs/d6-search-w1-8h/avg24.net: runs/d6-search-w1-8h/avg24.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search, rollouts: deals 16, top 4, bouts 1, z 1, min_deck 1, guess 0; 12 threads
+vs bot5: durak 29.4% ± 0.9, won 66.3%, draws 4.3% (4096 mirrored pairs, 693 s)
+    rollouts: 19.7 decisions a game, another move than the network's in 20.4% of them, 161 positions a decision
+    a move of the bot, ms:          moves   median      95%      99%      max
+    rollouts                            161095    18.19    56.22   384.66   4643.7
+      7 or more cards in the deck       130179    17.55    45.85    70.52    338.8
+      3 to 6                             30916    21.70   403.00  1080.96   4643.7
+    last deck cards: search              13000    17.64   281.04   561.96   1558.7
+      that gave nothing, then the rest    2696   506.70  2001.14  2900.78   3894.8
+    endgame move (solver)                 3847     0.08    39.94    73.93    121.4
+    the endgame solved once               8148     0.13    21.37    44.46    121.6

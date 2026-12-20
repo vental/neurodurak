@@ -1,0 +1,56 @@
+== step 418816, minute 302, seed 7000001
+runs/d6-search-w1-8h/step418816.net: runs/d6-search-w1-8h/step418816.pt, step 418816, 428869304 samples
+endgame: solver; 12 threads
+vs bot5: durak 37.6% ± 0.5, won 57.3%, draws 5.1% (16384 mirrored pairs, 188 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         682244     0.17     0.50     1.01     30.2
+    endgame move (solver)                10212     0.04    30.83    48.27     88.5
+    the endgame solved once              32690     0.12     9.98    30.13     97.9
+== step 478638, minute 365, seed 7000001
+runs/d6-search-w1-8h/step478638.net: runs/d6-search-w1-8h/step478638.pt, step 478638, 490126767 samples
+endgame: solver; 12 threads
+vs bot5: durak 37.1% ± 0.5, won 57.9%, draws 5.0% (16384 mirrored pairs, 194 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         686628     0.17     0.51     1.07     22.7
+    endgame move (solver)                10964     0.04    31.16    53.03     88.2
+    the endgame solved once              32693     0.12    10.97    31.55     80.8
+== step 537298, minute 427, seed 7000001
+runs/d6-search-w1-8h/step537298.net: runs/d6-search-w1-8h/step537298.pt, step 537298, 550194772 samples
+endgame: solver; 12 threads
+vs bot5: durak 36.8% ± 0.5, won 57.9%, draws 5.3% (16384 mirrored pairs, 189 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         691466     0.17     0.49     0.85     31.9
+    endgame move (solver)                10836     0.04    29.74    53.83     84.9
+    the endgame solved once              32654     0.12    10.06    29.75     81.8
+== step 596469, minute 490, seed 7000001
+runs/d6-search-w1-8h/step596469.net: runs/d6-search-w1-8h/step596469.pt, step 596469, 610786064 samples
+endgame: solver; 12 threads
+vs bot5: durak 37.0% ± 0.5, won 57.5%, draws 5.5% (16384 mirrored pairs, 197 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         691427     0.17     0.51     1.03     29.2
+    endgame move (solver)                10579     0.05    31.28    53.10     90.5
+    the endgame solved once              32687     0.14    10.32    30.93     81.9
+== step 655960, minute 552, seed 7000001
+runs/d6-search-w1-8h/step655960.net: runs/d6-search-w1-8h/step655960.pt, step 655960, 671704155 samples
+endgame: solver; 12 threads
+vs bot5: durak 35.8% ± 0.5, won 58.9%, draws 5.2% (16384 mirrored pairs, 182 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         689695     0.17     0.49     0.89     40.5
+    endgame move (solver)                10376     0.04    30.16    53.74     84.1
+    the endgame solved once              32680     0.11     9.42    29.67     71.7
+== step 714806, minute 615, seed 7000001
+runs/d6-search-w1-8h/step714806.net: runs/d6-search-w1-8h/step714806.pt, step 714806, 731962761 samples
+endgame: solver; 12 threads
+vs bot5: durak 36.1% ± 0.5, won 58.7%, draws 5.2% (16384 mirrored pairs, 188 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         700193     0.17     0.48     0.84    195.2
+    endgame move (solver)                12357     0.04    28.73    42.96     82.8
+    the endgame solved once              32680     0.12    11.92    30.02     73.7
+== step 774085, minute 677, seed 7000001
+runs/d6-search-w1-8h/step774085.net: runs/d6-search-w1-8h/step774085.pt, step 774085, 792664408 samples
+endgame: solver; 12 threads
+vs bot5: durak 36.0% ± 0.5, won 58.7%, draws 5.3% (16384 mirrored pairs, 194 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         708837     0.17     0.49     0.74     47.3
+    endgame move (solver)                14441     0.05    28.04    49.43     80.3
+    the endgame solved once              32661     0.13    14.55    29.20     87.6

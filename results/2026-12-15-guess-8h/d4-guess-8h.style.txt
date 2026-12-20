@@ -1,0 +1,12 @@
+runs/d4-guess-8h/step240686.pt (step 240686) vs bot1: durak 10.2%, 20.4 decisions per game
+  takes when it could beat 22.7% (deck > 12: 24.5%), passes when it could throw in 39.9%
+  leads a trump 0.9%, beats with a trump 25.9% (with a plain card possible 4.1% of beats)
+runs/d4-guess-8h/step489704.pt (step 489704) vs bot1: durak 10.2%, 21.3 decisions per game
+  takes when it could beat 28.1% (deck > 12: 31.5%), passes when it could throw in 32.5%
+  leads a trump 0.7%, beats with a trump 24.7% (with a plain card possible 4.5% of beats)
+runs/d4-guess-8h/step741128.pt (step 741128) vs bot1: durak 10.1%, 21.0 decisions per game
+  takes when it could beat 21.6% (deck > 12: 25.8%), passes when it could throw in 32.1%
+  leads a trump 0.7%, beats with a trump 28.2% (with a plain card possible 3.8% of beats)
+runs/d4-guess-8h/last.pt (step 895239) vs bot1: durak 9.9%, 20.8 decisions per game
+  takes when it could beat 22.9% (deck > 12: 25.1%), passes when it could throw in 31.7%
+  leads a trump 1.5%, beats with a trump 25.6% (with a plain card possible 4.9% of beats)

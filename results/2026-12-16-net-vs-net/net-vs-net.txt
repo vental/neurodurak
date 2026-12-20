@@ -1,0 +1,36 @@
+Network against network, by mirrored pairs. 'durak' is the share of games the first network lost,
+'won' the share the second one lost; ± is 1.96 standard errors over mirrored pairs.
+new = d6-search-w1-8h/last.net, start = d4-lr1e4-buf2m/last.guess.net (the previous best; the search training began from it),
+pilot = d6-search-w1/last.net, avg24 = the mean of the last 24 checkpoints of d6-search-w1-8h.
+Seeds 7000001..7000005, 1024 slots, 32 games a slot (8 with rollouts): the deals of the measurements against bot5.
+
+                                               games        durak, %          won, %   draws   durak - won, p.p.
+new - new, no search                           32768   47.69 ± 0.16   47.69 ± 0.16    4.62     +0.00 ± 0.00  (durak = won exactly)
+new - new, late search both (8 rounds)          8192   47.62 ± 0.33   47.62 ± 0.33    4.76     +0.00 ± 0.00  (durak = won exactly)
+new - start, no search, five sets             163840   43.95 ± 0.23   50.59 ± 0.23    5.46     -6.64 ± 0.44
+new - pilot, no search, five sets             163840   45.29 ± 0.23   49.61 ± 0.23    5.10     -4.32 ± 0.44
+new - start, late search both, two sets        65536   45.28 ± 0.36   49.09 ± 0.36    5.63     -3.81 ± 0.70
+new - start, late and search16 both             8192   46.85 ± 1.00   48.66 ± 1.00    4.49     -1.81 ± 1.95
+avg24 - new, no search, five sets             163840   42.00 ± 0.22   53.05 ± 0.22    4.95    -11.06 ± 0.43
+avg24 - new, late and search16 both             8192   44.06 ± 0.99   51.81 ± 0.99    4.14     -7.75 ± 1.93
+avg24 - start, no search, one set              32768   38.25 ± 0.50   56.48 ± 0.51    5.27    -18.23 ± 0.97
+new - start, no search, the same set           32768   44.28 ± 0.51   50.34 ± 0.51    5.39     -6.06 ± 0.99
+
+by set:
+h2h-bare-start, seed 7000001                   32768   44.28 ± 0.51   50.34 ± 0.51    5.39     -6.06 ± 0.99
+h2h-bare-start, seed 7000002                   32768   43.84 ± 0.51   50.53 ± 0.51    5.64     -6.69 ± 0.99
+h2h-bare-start, seed 7000003                   32768   43.54 ± 0.51   51.07 ± 0.51    5.39     -7.53 ± 0.99
+h2h-bare-start, seed 7000004                   32768   44.36 ± 0.51   50.31 ± 0.51    5.33     -5.95 ± 0.98
+h2h-bare-start, seed 7000005                   32768   43.75 ± 0.51   50.70 ± 0.51    5.55     -6.95 ± 0.99
+h2h-bare-pilot, seed 7000001                   32768   44.59 ± 0.51   50.20 ± 0.51    5.21     -5.60 ± 1.00
+h2h-bare-pilot, seed 7000002                   32768   45.48 ± 0.50   49.37 ± 0.50    5.15     -3.88 ± 0.98
+h2h-bare-pilot, seed 7000003                   32768   45.30 ± 0.51   49.65 ± 0.51    5.05     -4.35 ± 1.00
+h2h-bare-pilot, seed 7000004                   32768   45.91 ± 0.51   49.13 ± 0.51    4.96     -3.23 ± 0.99
+h2h-bare-pilot, seed 7000005                   32768   45.17 ± 0.51   49.73 ± 0.51    5.11     -4.56 ± 0.99
+h2h-bare-avg24-last, seed 7000001              32768   41.86 ± 0.49   53.08 ± 0.50    5.06    -11.22 ± 0.96
+h2h-bare-avg24-last, seed 7000002              32768   42.25 ± 0.49   52.85 ± 0.50    4.90    -10.60 ± 0.96
+h2h-bare-avg24-last, seed 7000003              32768   42.07 ± 0.49   53.08 ± 0.50    4.86    -11.01 ± 0.97
+h2h-bare-avg24-last, seed 7000004              32768   41.84 ± 0.49   53.27 ± 0.50    4.89    -11.44 ± 0.96
+h2h-bare-avg24-last, seed 7000005              32768   41.98 ± 0.49   52.98 ± 0.50    5.04    -11.00 ± 0.96
+h2h-late-start, seed 7000001                   32768   45.57 ± 0.51   48.88 ± 0.51    5.55     -3.32 ± 0.99
+h2h-late-start, seed 7000002                   32768   45.00 ± 0.51   49.30 ± 0.51    5.71     -4.30 ± 0.98

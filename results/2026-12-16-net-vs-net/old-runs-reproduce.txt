@@ -1,0 +1,22 @@
+The stand against bots before and after the change (the binary built from HEAD 37afc93 and the binary with --vs net), the same arguments:
+  bare.bot5: the grids are identical (64 slots x 8 rounds)
+  bare.bot1: the grids are identical (64 slots x 8 rounds)
+  search: the grids are identical (32 slots x 4 rounds)
+  g64.bot5: the grids are identical (16 slots x 4 rounds)
+  g64.bot3: the grids are identical (16 slots x 2 rounds)
+  nomirror: the grids are identical (32 slots x 3 rounds)
+the arguments:
+  bare:     d6-search-w1-8h/last.net --games 64 --vs bot5:8,bot1:8
+  search:   d6-search-w1-8h/last.net --games 32 --vs bot5:4 --late --search deals=16 --seed 123
+  g64:      d4-lr1e4-buf2m/last.guess.net --games 16 --vs bot5:4,bot3:2 --late --search guess=1,deals=64 --play-out
+  nomirror: d6-search-w1-8h/last.net --games 32 --vs bot4:3 --no-mirror
+the --out lines but for the times:
+  bare: identical
+  search: identical
+  the 32768 games of d6-search-w1-8h/last.net against bot5, seed 7000001 (the grid of the eight-hour section, made on 16.12 by the binary before the change): the new binary's grid is identical
+
+== 2026-12-17, the source as it is left in the working tree (after the last changes to the tests in duel.rs)
+last.net --games 32 --vs bot5:4 --late --search deals=16 --seed 123: the grid of the build from HEAD 37afc93 == the grid of the current build (32 x 4)
+avg24.net --opponent last.net --vs net:4 --games 32 --late --search deals=16 --opponent-late --opponent-search deals=16 --seed 5: the grid of the binary all the measurements were made with (/tmp/nvn/netbot.after) == the grid of the current build (32 x 4)
+cargo test -p durak-core --release on a free machine: 39 passed (lib), 2 passed (replay), 1 min 43 s
+cd nn/train && ../.venv/bin/pytest -q on a free machine: 30 passed in 66 s

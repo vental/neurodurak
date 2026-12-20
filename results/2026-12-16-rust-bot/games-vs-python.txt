@@ -1,0 +1,6 @@
+bare-bot5: 1024 games, the same result in 1024 (100.0%); durak Python 37.8%, Rust 37.8%, difference on the same deals +0.0 ± 0.0 p.p.
+bare-bot1: 1024 games, the same result in 1024 (100.0%); durak Python 11.2%, Rust 11.2%, difference on the same deals +0.0 ± 0.0 p.p.
+late-bot5: 1024 games, the same result in 1024 (100.0%); durak Python 33.6%, Rust 33.6%, difference on the same deals +0.0 ± 0.0 p.p.
+search-late-bot5: 512 games, the same result in 512 (100.0%); durak Python 32.2%, Rust 32.2%, difference on the same deals +0.0 ± 0.0 p.p.
+search-bot1: 256 games, the same result in 256 (100.0%); durak Python 9.0%, Rust 9.0%, difference on the same deals +0.0 ± 0.0 p.p.
+guess64-late-bot5: 256 games, the same result in 256 (100.0%); durak Python 28.9%, Rust 28.9%, difference on the same deals +0.0 ± 0.0 p.p.

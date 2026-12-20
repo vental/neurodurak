@@ -1,0 +1,63 @@
+/work/runs/d2-lr1e4/step109870.pt (step 109870, 112,507,194 samples)
+  vs bot1 (endgame: solver): durak 11.5% ± 0.9, won 82.4%, draws 6.1% (2560 mirrored pairs, 3 s)
+  vs bot5 (endgame: solver): durak 43.6% ± 1.3, won 50.7%, draws 5.7% (2560 mirrored pairs, 50 s)
+/work/runs/d4-lr1e4-buf2m/step21026.pt (step 21026, 21,531,469 samples)
+  vs bot1 (endgame: solver): durak 15.5% ± 1.0, won 78.1%, draws 6.3% (2560 mirrored pairs, 3 s)
+    against the first network on the same deals: +4.0 ± 1.3 p.p.
+  vs bot5 (endgame: solver): durak 50.2% ± 1.3, won 44.4%, draws 5.4% (2560 mirrored pairs, 51 s)
+    against the first network on the same deals: +6.6 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/step42631.pt (step 42631, 43,654,758 samples)
+  vs bot1 (endgame: solver): durak 13.4% ± 0.9, won 80.8%, draws 5.8% (2560 mirrored pairs, 2 s)
+    against the first network on the same deals: +1.9 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 46.8% ± 1.3, won 47.2%, draws 5.9% (2560 mirrored pairs, 44 s)
+    against the first network on the same deals: +3.2 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/step64267.pt (step 64267, 65,810,414 samples)
+  vs bot1 (endgame: solver): durak 12.9% ± 0.9, won 81.5%, draws 5.6% (2560 mirrored pairs, 3 s)
+    against the first network on the same deals: +1.4 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 44.5% ± 1.3, won 49.4%, draws 6.0% (2560 mirrored pairs, 50 s)
+    against the first network on the same deals: +0.9 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/step85876.pt (step 85876, 87,937,495 samples)
+  vs bot1 (endgame: solver): durak 12.4% ± 0.9, won 81.5%, draws 6.1% (2560 mirrored pairs, 2 s)
+    against the first network on the same deals: +0.9 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 43.7% ± 1.3, won 50.6%, draws 5.7% (2560 mirrored pairs, 49 s)
+    against the first network on the same deals: +0.1 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/step106888.pt (step 106888, 109,453,910 samples)
+  vs bot1 (endgame: solver): durak 11.8% ± 0.9, won 82.5%, draws 5.6% (2560 mirrored pairs, 2 s)
+    against the first network on the same deals: +0.3 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 42.8% ± 1.3, won 51.7%, draws 5.5% (2560 mirrored pairs, 51 s)
+    against the first network on the same deals: -0.8 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/step127754.pt (step 127754, 130,820,479 samples)
+  vs bot1 (endgame: solver): durak 12.4% ± 0.9, won 81.2%, draws 6.4% (2560 mirrored pairs, 2 s)
+    against the first network on the same deals: +0.9 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 43.6% ± 1.3, won 50.8%, draws 5.5% (2560 mirrored pairs, 49 s)
+    against the first network on the same deals: +0.0 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/step148690.pt (step 148690, 152,259,056 samples)
+  vs bot1 (endgame: solver): durak 11.7% ± 0.9, won 83.1%, draws 5.2% (2560 mirrored pairs, 3 s)
+    against the first network on the same deals: +0.2 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 43.1% ± 1.3, won 51.8%, draws 5.1% (2560 mirrored pairs, 54 s)
+    against the first network on the same deals: -0.5 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/step169315.pt (step 169315, 173,379,397 samples)
+  vs bot1 (endgame: solver): durak 11.6% ± 0.9, won 82.0%, draws 6.4% (2560 mirrored pairs, 3 s)
+    against the first network on the same deals: +0.0 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 42.9% ± 1.3, won 50.8%, draws 6.3% (2560 mirrored pairs, 51 s)
+    against the first network on the same deals: -0.8 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/step189934.pt (step 189934, 194,493,146 samples)
+  vs bot1 (endgame: solver): durak 11.4% ± 0.8, won 82.0%, draws 6.6% (2560 mirrored pairs, 3 s)
+    against the first network on the same deals: -0.1 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 42.2% ± 1.3, won 52.8%, draws 5.1% (2560 mirrored pairs, 54 s)
+    against the first network on the same deals: -1.4 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/step210470.pt (step 210470, 215,521,507 samples)
+  vs bot1 (endgame: solver): durak 10.4% ± 0.8, won 83.8%, draws 5.8% (2560 mirrored pairs, 3 s)
+    against the first network on the same deals: -1.1 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 41.0% ± 1.3, won 54.1%, draws 4.9% (2560 mirrored pairs, 54 s)
+    against the first network on the same deals: -2.6 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/step230995.pt (step 230995, 236,539,755 samples)
+  vs bot1 (endgame: solver): durak 10.6% ± 0.8, won 84.4%, draws 5.0% (2560 mirrored pairs, 3 s)
+    against the first network on the same deals: -0.9 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 40.8% ± 1.3, won 54.2%, draws 5.1% (2560 mirrored pairs, 54 s)
+    against the first network on the same deals: -2.9 ± 1.8 p.p.
+/work/runs/d4-lr1e4-buf2m/last.pt (step 243148, 248,984,424 samples)
+  vs bot1 (endgame: solver): durak 10.6% ± 0.8, won 84.1%, draws 5.3% (2560 mirrored pairs, 3 s)
+    against the first network on the same deals: -0.9 ± 1.2 p.p.
+  vs bot5 (endgame: solver): durak 39.9% ± 1.3, won 54.7%, draws 5.4% (2560 mirrored pairs, 52 s)
+    against the first network on the same deals: -3.7 ± 1.8 p.p.

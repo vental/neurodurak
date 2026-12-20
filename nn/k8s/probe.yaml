@@ -1,0 +1,49 @@
+# A 10-minute training run on the GPU to measure speed (README.md here).
+# Needs the GPU free; until then the Job waits in Pending.
+# Apply: kubectl apply -f nn/k8s/probe.yaml
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: durak-train-gpu-probe
+  namespace: durak
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 1800 # safety: never longer than 30 minutes
+  ttlSecondsAfterFinished: 604800
+  template:
+    metadata:
+      labels: { app: durak, run: gpu-probe }
+    spec:
+      restartPolicy: Never
+      runtimeClassName: nvidia
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: train
+          image: docker.io/library/python:3.12-bookworm@sha256:d1f53c761efb83cc3c238a8ee02e85384c7482f2b282fcbc817e5a38e3d55cd7
+          workingDir: /work/durak/nn/train
+          env:
+            - { name: HOME, value: /work/home }
+            - { name: PATH, value: /work/venv/bin:/usr/local/bin:/usr/bin:/bin }
+            - { name: NVIDIA_DRIVER_CAPABILITIES, value: "compute,utility" }
+          command:
+            - bash
+            - -c
+            - |
+              set -e
+              nvidia-smi
+              nvidia-smi --query-gpu=timestamp,utilization.gpu,memory.used --format=csv -l 30 > /work/runs/gpu-probe.gpu.csv &
+              python -m durak_train.dmc --run gpu-probe --runs /work/runs \
+                --canonical --shuffle --opponents net:48,bot1:1,bot4:1 \
+                --device cuda --threads 2 --minutes 10 \
+                --eval-every 100 --eval bot1:4,bot4:1 --no-mirror --report-every 30
+          resources:
+            requests: { cpu: "4", memory: 16Gi }
+            limits: { cpu: "14", memory: 48Gi, nvidia.com/gpu: "1" }
+          volumeMounts:
+            - { name: work, mountPath: /work }
+            - { name: shm, mountPath: /dev/shm }
+      volumes:
+        - name: work
+          persistentVolumeClaim: { claimName: durak-work }
+        - name: shm
+          emptyDir: { medium: Memory, sizeLimit: 4Gi }

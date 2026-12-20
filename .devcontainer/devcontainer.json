@@ -1,0 +1,30 @@
+// The environment for the durak neural network: Rust (engine, bot, WebAssembly build),
+// Python 3.12 via uv (training), Node 24 (checking the build), Claude Code. Details in README.md next to this file.
+{
+  "name": "durak-nn",
+  "build": { "dockerfile": "Dockerfile" },
+  // A fixed container name (shown in docker ps); without it Docker picks a random one.
+  "runArgs": ["--name", "durak-nn"],
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "24" },
+    "ghcr.io/devcontainers/features/rust:1": { "version": "latest", "profile": "default", "targets": "wasm32-unknown-unknown" },
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1": {}
+  },
+  "remoteUser": "vscode",
+  "mounts": [
+    // The uv cache and the Claude Code login survive container rebuilds.
+    "source=durak-uv-cache,target=/home/vscode/.cache/uv,type=volume",
+    "source=durak-claude,target=/home/vscode/.claude,type=volume"
+  ],
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "rust-lang.rust-analyzer",
+        "tamasfe.even-better-toml",
+        "ms-python.python",
+        "charliermarsh.ruff"
+      ]
+    }
+  }
+}

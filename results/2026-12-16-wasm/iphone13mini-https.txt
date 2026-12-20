@@ -1,0 +1,32 @@
+iPhone 13 mini, Brave (WebKit), the page served over https by nn/wasm/serve.py; copied from the page.
+
+Durak, bot benchmark in the browser, 2026-12-16 14:01 UTC
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2.1 Mobile/15E148 Safari/604.1 Brave; threads: 4; page over https
+Module 334 KB (load 75.0 ms, compile 13.0 ms), weights 4.9 MB (load 494 ms), SIMD on.
+
+network without search
+16 games against bot5 in 1 s: durak 50.0%, won 50.0%, draws 0.0%. Bot setup 35.0 ms. Budgets: solver 10000, last-cards search 1000000.
+move | moves | mean | median | 95% | 99% | longest, ms
+network move | 323 | 0.40 | 0.00 | 1.00 | 1.00 | 1.00
+solver move in the endgame | 6 | 6.50 | 0.00 | 36.0 | 36.0 | 36.0
+endgame solved once | 16 | 4.00 | 1.00 | 6.00 | 46.0 | 46.0
+
+search on 16 deals and last-cards search
+16 games against bot5 in 12 s: durak 25.0%, won 62.5%, draws 12.5%. Search: 159 positions per decision, changes the network's move in 24.5% of decisions. Bot setup 12.0 ms. Budgets: solver 10000, last-cards search 1000000.
+move | moves | mean | median | 95% | 99% | longest, ms
+search | 277 | 30.7 | 27.0 | 68.0 | 93.0 | 98.0
+— 7 or more cards in the deck | 229 | 29.5 | 27.0 | 64.0 | 95.0 | 98.0
+— 3–6 cards in the deck | 48 | 36.4 | 34.0 | 82.0 | 93.0 | 93.0
+last-cards search with 1–2 cards, gave a move | 21 | 54.0 | 22.0 | 191 | 210 | 210
+last-cards search gave no move, then network or search | 2 | 292 | 584 | 584 | 584 | 584
+endgame solved once | 16 | 0.50 | 0.00 | 2.00 | 3.00 | 3.00
+
+search by hand guess on 64 deals and last-cards search
+16 games against bot5 in 33 s: durak 18.8%, won 75.0%, draws 6.3%. Search: 608 positions per decision, changes the network's move in 25.1% of decisions. Bot setup 10.0 ms. Budgets: solver 10000, last-cards search 1000000.
+move | moves | mean | median | 95% | 99% | longest, ms
+search | 303 | 98.0 | 91.0 | 189 | 232 | 323
+— 7 or more cards in the deck | 252 | 96.1 | 90.0 | 177 | 230 | 323
+— 3–6 cards in the deck | 51 | 107 | 102 | 193 | 232 | 232
+last-cards search with 1–2 cards, gave a move | 40 | 39.3 | 17.0 | 126 | 260 | 260
+last-cards search gave no move, then network or search | 1 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00
+endgame solved once | 16 | 1.19 | 0.00 | 6.00 | 6.00 | 6.00

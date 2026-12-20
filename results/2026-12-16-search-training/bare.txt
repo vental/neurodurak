@@ -1,0 +1,48 @@
+== start
+train/runs/d4-lr1e4-buf2m/last.guess.net: runs/d4-lr1e4-buf2m/last.guess.pt, step 243148, 248984424 samples
+endgame: solver; 12 threads
+vs bot5: durak 39.3% ± 0.5, won 55.2%, draws 5.5% (16384 mirrored pairs, 172 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         679403     0.16     0.47     0.71     27.4
+    endgame move (solver)                10721     0.04    28.25    49.55     89.3
+    the endgame solved once              32661     0.13     9.96    28.71     78.0
+vs bot1: durak 10.5% ± 0.7, won 84.2%, draws 5.3% (4096 mirrored pairs, 4 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         158997     0.16     0.43     0.65     21.2
+    endgame move (solver)                48986     0.01     0.60     4.74     81.2
+== search-w8
+train/runs/d6-search-w8/last.net: runs/d6-search-w8/last.pt, step 352860, 361330523 samples
+endgame: solver; 12 threads
+vs bot5: durak 38.9% ± 0.5, won 55.7%, draws 5.4% (16384 mirrored pairs, 186 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         678119     0.17     0.49     0.73     34.9
+    endgame move (solver)                12767     0.04    28.16    49.14     96.3
+    the endgame solved once              32662     0.13    12.01    29.63    218.7
+vs bot1: durak 10.8% ± 0.7, won 84.3%, draws 4.9% (4096 mirrored pairs, 4 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         159008     0.17     0.44     0.67     23.2
+    endgame move (solver)                48975     0.01     0.73     7.45     68.5
+== control
+train/runs/d6-control/last.net: runs/d6-control/last.pt, step 462714, 473820396 samples
+endgame: solver; 12 threads
+vs bot5: durak 38.8% ± 0.5, won 56.2%, draws 5.0% (16384 mirrored pairs, 180 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         683212     0.17     0.48     0.72    106.9
+    endgame move (solver)                13403     0.04    28.40    50.46    144.1
+    the endgame solved once              32676     0.12    12.06    29.53    115.1
+vs bot1: durak 10.1% ± 0.6, won 85.1%, draws 4.9% (4096 mirrored pairs, 4 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         157446     0.18     0.45     0.67     23.4
+    endgame move (solver)                49650     0.01     0.55     4.43     65.0
+== search-w1
+train/runs/d6-search-w1/last.net: runs/d6-search-w1/last.pt, step 358098, 366693286 samples
+endgame: solver; 12 threads
+vs bot5: durak 38.5% ± 0.5, won 56.5%, draws 5.0% (16384 mirrored pairs, 178 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         675697     0.17     0.49     0.73     25.3
+    endgame move (solver)                10635     0.05    28.54    53.87     71.7
+    the endgame solved once              32678     0.12     9.03    29.27    100.8
+vs bot1: durak 9.8% ± 0.6, won 85.2%, draws 5.0% (4096 mirrored pairs, 4 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         157817     0.18     0.45     0.67     21.1
+    endgame move (solver)                49058     0.01     0.54     3.90     73.0

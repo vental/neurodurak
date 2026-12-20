@@ -1,0 +1,26 @@
+runs/b-long/last.pt (step 21559): 3,003 late decisions where the move matters (3,889 where it does not)
+  best move 76.1% (random 48.4%), loss per move 0.170 (random 0.485), rank correlation 0.43
+  spread of the network's values across moves: deck 1-2 0.158, deck 3+ 0.093
+runs/m8-long/step20126.pt (step 20126): 3,005 late decisions where the move matters (3,476 where it does not)
+  best move 73.7% (random 48.1%), loss per move 0.184 (random 0.478), rank correlation 0.39
+  spread of the network's values across moves: deck 1-2 0.163, deck 3+ 0.105
+runs/m8-long/step40952.pt (step 40952): 3,003 late decisions where the move matters (5,118 where it does not)
+  best move 75.8% (random 48.6%), loss per move 0.182 (random 0.508), rank correlation 0.42
+  spread of the network's values across moves: deck 1-2 0.137, deck 3+ 0.109
+runs/m8-long/step61311.pt (step 61311): 3,003 late decisions where the move matters (5,829 where it does not)
+  best move 76.3% (random 49.5%), loss per move 0.175 (random 0.503), rank correlation 0.41
+  spread of the network's values across moves: deck 1-2 0.124, deck 3+ 0.110
+runs/m8-long/last.pt (step 98752): 3,000 late decisions where the move matters (6,060 where it does not)
+  best move 74.4% (random 49.9%), loss per move 0.191 (random 0.487), rank correlation 0.37
+  spread of the network's values across moves: deck 1-2 0.112, deck 3+ 0.130
+runs/s5-long/step33451.pt (step 33451): 3,001 late decisions where the move matters (4,186 where it does not)
+  best move 72.4% (random 48.4%), loss per move 0.193 (random 0.469), rank correlation 0.39
+  spread of the network's values across moves: deck 1-2 0.147, deck 3+ 0.102
+runs/s5-long/step99617.pt (step 99617): 3,002 late decisions where the move matters (7,501 where it does not)
+  best move 76.7% (random 49.8%), loss per move 0.171 (random 0.472), rank correlation 0.42
+  spread of the network's values across moves: deck 1-2 0.124, deck 3+ 0.135
+runs/s5-long/last.pt (step 242673): 3,001 late decisions where the move matters (7,954 where it does not)
+  best move 77.8% (random 49.6%), loss per move 0.152 (random 0.473), rank correlation 0.41
+  spread of the network's values across moves: deck 1-2 0.089, deck 3+ 0.100
+
+[exited with code 0]

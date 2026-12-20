@@ -1,0 +1,9 @@
+== search-w8
+train/runs/d6-search-w8/last.net: runs/d6-search-w8/last.pt, step 352860, 361330523 samples
+train/runs/d6-search-w8/last.cases: 2000 decisions, 8283 moves: values within 1.97e-6 of PyTorch's, the same best move in 2000, guesses within 3.05e-5 (139 µs a decision)
+== control
+train/runs/d6-control/last.net: runs/d6-control/last.pt, step 462714, 473820396 samples
+train/runs/d6-control/last.cases: 2000 decisions, 8577 moves: values within 1.67e-6 of PyTorch's, the same best move in 2000, guesses within 5.34e-5 (141 µs a decision)
+== search-w1
+train/runs/d6-search-w1/last.net: runs/d6-search-w1/last.pt, step 358098, 366693286 samples
+train/runs/d6-search-w1/last.cases: 2000 decisions, 8309 moves: values within 1.82e-6 of PyTorch's, the same best move in 2000, guesses within 5.34e-5 (136 µs a decision)

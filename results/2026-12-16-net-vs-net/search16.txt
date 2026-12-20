@@ -1,0 +1,15 @@
+== new against start, search16, seed 7000001
+runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search, rollouts: deals 16, top 4, bouts 1, z 1, min_deck 1, guess 0; 12 threads
+net is runs/d4-lr1e4-buf2m/last.guess.net: runs/d4-lr1e4-buf2m/last.guess.pt, step 243148, 248984424 samples
+    endgame: solver, last deck cards: search, rollouts: deals 16, top 4, bouts 1, z 1, min_deck 1, guess 0
+vs net: durak 46.9% ± 1.0, won 48.7%, draws 4.5% (4096 mirrored pairs, 1630 s)
+    rollouts: 21.5 decisions a game, another move than the network's in 24.3% of them, 165 positions a decision
+    a move of the bot, ms:          moves   median      95%      99%      max
+    rollouts                            176478    20.71    66.27   391.25   4424.5
+      7 or more cards in the deck       143167    20.09    54.27    81.75    303.2
+      3 to 6                             33311    24.11   421.08  1121.75   4424.5
+    last deck cards: search              13591    15.32   319.06   590.26   1228.8
+      that gave nothing, then the rest    4633   303.95  2127.15  3135.78   4786.5
+    endgame move (solver)                 9918     0.12    43.24    77.52    135.9
+    the endgame solved once               8160     0.15    39.25    60.64    130.9

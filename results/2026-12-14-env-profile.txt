@@ -1,0 +1,49 @@
+runs/B-suits/last.pt, opponents net:8,bot1:1,bot4:1, solve_at_empty=False
+  6,087 decisions/s, 129.5 games/s, 5,846 samples/s
+  caller: waiting for games 1%, choosing (network) 98%, step 1%
+  pool: 293 thread-seconds busy (4.9 threads on average)
+    endgame moves (network seat): 27%, 0.67 ms each × 116,415
+    bot moves: 71%, 4.75 ms each × 44,024
+    one-off solves: 0%
+    rules, encoding, the rest: 2%
+runs/B-suits/last.pt, opponents net:8,bot1:1,bot4:1, solve_at_empty=True
+  6,260 decisions/s, 132.1 games/s, 6,008 samples/s
+  caller: waiting for games 2%, choosing (network) 98%, step 1%
+  pool: 288 thread-seconds busy (4.8 threads on average)
+    endgame moves (network seat): 17%, 2.97 ms each × 16,477
+    bot moves: 75%, 5.65 ms each × 38,023
+    one-off solves: 7%, 2.72 ms each × 7,113
+    rules, encoding, the rest: 2%
+    solves out of budget: 429 of 7113
+runs/B-suits/last.pt, opponents net, solve_at_empty=False
+  9,369 decisions/s, 172.8 games/s, 9,068 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 138 thread-seconds busy (2.3 threads on average)
+    endgame moves (network seat): 94%, 0.73 ms each × 177,551
+    bot moves: 0%
+    one-off solves: 0%
+    rules, encoding, the rest: 6%
+runs/B-suits/last.pt, opponents net, solve_at_empty=True
+  10,304 decisions/s, 191.1 games/s, 10,006 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 122 thread-seconds busy (2.0 threads on average)
+    endgame moves (network seat): 70%, 3.90 ms each × 21,996
+    bot moves: 0%
+    one-off solves: 24%, 2.52 ms each × 11,454
+    rules, encoding, the rest: 6%
+    solves out of budget: 796 of 11454
+runs/B-suits/last.pt, opponents net, solve_at_empty=True budget 3,000,000
+  7,373 decisions/s, 135.1 games/s, 7,046 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 231 thread-seconds busy (3.9 threads on average)
+    endgame moves (network seat): 29%, 8.91 ms each × 7,557
+    bot moves: 0%
+    one-off solves: 68%, 19.55 ms each × 8,094
+    rules, encoding, the rest: 2%
+    solves out of budget: 281 of 8094
+
+(run with --solve-budget 30000000 did not finish; not investigated, possibly out of memory for the memo tables)
+
+Re-evaluation of runs/B-suits/last.pt with solve_at_empty=True (same deals as before):
+  vs bot1: durak 16.5% ± 1.1, won 77.0%, draws 6.6% (4096 games, 14 s)   [before: 16.5 / 77.0 / 6.6, 25 s]
+  vs bot4: durak 53.1% ± 3.1, won 40.9%, draws 6.0% (1024 games, 41 s)   [before: 53.1 / 40.9 / 6.0, 45 s]

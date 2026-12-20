@@ -1,0 +1,26 @@
+== d7 avg16, --late --search deals=16, seed 7000021
+train/runs/d7-avg24-lr3e5/avg16.net: runs/d7-avg24-lr3e5/avg16.pt, step 1043778, 1068830458 samples
+endgame: solver, last deck cards: search, rollouts: deals 16, top 4, bouts 1, z 1, min_deck 1, guess 0; 12 threads
+vs bot5: durak 29.6% ± 0.9, won 66.1%, draws 4.3% (4096 mirrored pairs, 668 s)
+    rollouts: 19.8 decisions a game, another move than the network's in 20.4% of them, 160 positions a decision
+    a move of the bot, ms:          moves   median      95%      99%      max
+    rollouts                            161817    17.91    54.10   358.89   2432.9
+      7 or more cards in the deck       130302    17.29    44.07    66.66    221.8
+      3 to 6                             31515    21.09   367.90  1001.09   2432.9
+    last deck cards: search              13002    16.91   263.08   521.86   1075.0
+      that gave nothing, then the rest    2979   301.52  1779.85  2560.43   3481.7
+    endgame move (solver)                 4247     0.07    37.64    74.56    101.2
+    the endgame solved once               8152     0.13    29.21    43.19     94.6
+== d7 avg16, --late --search deals=16, seed 7000022
+train/runs/d7-avg24-lr3e5/avg16.net: runs/d7-avg24-lr3e5/avg16.pt, step 1043778, 1068830458 samples
+endgame: solver, last deck cards: search, rollouts: deals 16, top 4, bouts 1, z 1, min_deck 1, guess 0; 12 threads
+vs bot5: durak 29.6% ± 0.9, won 65.7%, draws 4.7% (4096 mirrored pairs, 672 s)
+    rollouts: 19.7 decisions a game, another move than the network's in 20.0% of them, 160 positions a decision
+    a move of the bot, ms:          moves   median      95%      99%      max
+    rollouts                            161174    17.71    54.14   361.72   2799.8
+      7 or more cards in the deck       129570    17.12    44.01    66.56    259.3
+      3 to 6                             31604    20.84   371.07  1035.08   2799.8
+    last deck cards: search              13107    17.11   257.66   532.20   1070.9
+      that gave nothing, then the rest    3018   321.83  1763.88  2559.69   3549.6
+    endgame move (solver)                 4097     0.06    38.84    67.51    153.4
+    the endgame solved once               8157     0.13    23.97    43.61    307.0

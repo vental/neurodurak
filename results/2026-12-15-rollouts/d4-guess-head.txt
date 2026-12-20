@@ -1,0 +1,22 @@
+/work/runs/d4-lr1e4-buf2m/last.pt: the guess head learns for 10 min on cuda
+    0.5 min  step 726  samples 743,514  loss 0.4960  (knowing only the number of cards: 0.5296)
+    1.0 min  step 1484  samples 1,519,652  loss 0.4872  (knowing only the number of cards: 0.5327)
+    1.5 min  step 2232  samples 2,285,975  loss 0.4854  (knowing only the number of cards: 0.5334)
+    2.0 min  step 2968  samples 3,039,375  loss 0.4834  (knowing only the number of cards: 0.5332)
+    2.5 min  step 3710  samples 3,799,194  loss 0.4823  (knowing only the number of cards: 0.5310)
+    3.0 min  step 4433  samples 4,539,467  loss 0.4825  (knowing only the number of cards: 0.5352)
+    3.5 min  step 5188  samples 5,313,223  loss 0.4820  (knowing only the number of cards: 0.5314)
+    4.0 min  step 5915  samples 6,057,494  loss 0.4812  (knowing only the number of cards: 0.5339)
+    4.5 min  step 6682  samples 6,842,656  loss 0.4821  (knowing only the number of cards: 0.5323)
+    5.0 min  step 7437  samples 7,615,595  loss 0.4807  (knowing only the number of cards: 0.5315)
+    5.5 min  step 8186  samples 8,382,936  loss 0.4812  (knowing only the number of cards: 0.5317)
+    6.0 min  step 8930  samples 9,144,965  loss 0.4809  (knowing only the number of cards: 0.5319)
+    6.5 min  step 9651  samples 9,882,711  loss 0.4801  (knowing only the number of cards: 0.5332)
+    7.0 min  step 10406  samples 10,656,349  loss 0.4809  (knowing only the number of cards: 0.5324)
+    7.5 min  step 11160  samples 11,428,342  loss 0.4797  (knowing only the number of cards: 0.5322)
+    8.0 min  step 11905  samples 12,190,936  loss 0.4800  (knowing only the number of cards: 0.5341)
+    8.5 min  step 12646  samples 12,949,909  loss 0.4799  (knowing only the number of cards: 0.5290)
+    9.0 min  step 13403  samples 13,725,576  loss 0.4797  (knowing only the number of cards: 0.5335)
+    9.5 min  step 14148  samples 14,488,060  loss 0.4797  (knowing only the number of cards: 0.5330)
+per unseen card: guess 0.4786 nats, knowing only the number of hidden cards 0.5321; the chances add up to 4.22 cards, the opponent hides 4.20
+saved /work/runs/d4-lr1e4-buf2m/last.guess.pt

@@ -1,0 +1,4 @@
+runs/d6-search-w1-8h/last.net: 5,133,432 bytes, 1,283,173 values; runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/last.cases: 3,018,500 bytes, 2000 decisions with 8412 moves, PyTorch's values and guesses
+runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+runs/d6-search-w1-8h/last.cases: 2000 decisions, 8412 moves: values within 2.41e-6 of PyTorch's, the same best move in 2000, guesses within 9.92e-5 (137 µs a decision)

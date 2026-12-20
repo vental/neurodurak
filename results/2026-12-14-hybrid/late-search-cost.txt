@@ -1,0 +1,4 @@
+vs bot1, late_search=False: 2567 games, 19.5 network decisions a game, 1.44 of them with 1-2 cards in the deck; 7 s
+vs bot1, late_search=True: 2570 games, 18.2 network decisions a game, 0.19 of them with 1-2 cards in the deck; 18 s; searches 1.48 a game, gave a move 86.5%, 24.8 ms a search
+vs bot5, late_search=False: 2561 games, 21.3 network decisions a game, 1.66 of them with 1-2 cards in the deck; 21 s
+vs bot5, late_search=True: 2561 games, 19.9 network decisions a game, 0.33 of them with 1-2 cards in the deck; 31 s; searches 1.74 a game, gave a move 77.8%, 26.7 ms a search

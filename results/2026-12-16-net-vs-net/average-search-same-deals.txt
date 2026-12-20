@@ -1,0 +1,8 @@
+durak against bot5, %, 8192 games (seed 7000001, 1024 slots, 8 rounds), the same deals for every row
+                                                           last.net       avg24.net      avg - last
+the network alone (the first 8 rounds of the 32)       35.22 ± 0.99    32.56 ± 0.97    -2.66 ± 1.25
+the network and the late search                        32.28 ± 0.97    30.21 ± 0.95    -2.06 ± 1.23
+the same and rollouts on 16 deals                      31.13 ± 0.95    29.37 ± 0.95    -1.76 ± 1.21
+what the search adds on the same deals, p.p.:
+  last.net   the late search to the network: -2.94 ± 0.42; rollouts to the late search: -1.15 ± 1.24
+  avg24.net  the late search to the network: -2.34 ± 0.39; rollouts to the late search: -0.84 ± 1.21

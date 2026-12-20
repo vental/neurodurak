@@ -1,0 +1,16 @@
+runs/d4-guess-8h/last.pt vs net: 10475 decisions; the network's move valued by the network (Q) and by rollouts of one bout:
+32 even deals, 32 deals by the guess, the real deal
+  all         n 10475  Q +0.043  even +0.086  guess +0.047  real +0.042   even - real +0.044 ± 0.005   guess - real +0.005 ± 0.004   |even - real| 0.154  |guess - real| 0.126
+  deck 19-24  n  3093  Q +0.065  even +0.080  guess +0.067  real +0.061   even - real +0.019 ± 0.007   guess - real +0.007 ± 0.006   |even - real| 0.132  |guess - real| 0.121
+  deck 13-18  n  3108  Q +0.026  even +0.069  guess +0.037  real +0.023   even - real +0.046 ± 0.007   guess - real +0.014 ± 0.006   |even - real| 0.145  |guess - real| 0.118
+  deck 7-12   n  2936  Q +0.034  even +0.088  guess +0.039  real +0.034   even - real +0.054 ± 0.007   guess - real +0.005 ± 0.006   |even - real| 0.137  |guess - real| 0.103
+  deck 3-6    n   992  Q +0.047  even +0.133  guess +0.047  real +0.052   even - real +0.082 ± 0.024   guess - real -0.004 ± 0.022   |even - real| 0.262  |guess - real| 0.206
+  deck 1-2    n   346  Q +0.072  even +0.142  guess +0.032  real +0.094   even - real +0.047 ± 0.053   guess - real -0.062 ± 0.046   |even - real| 0.271  |guess - real| 0.203
+runs/d4-lr1e4-buf2m/last.guess.pt vs net: 10152 decisions; the network's move valued by the network (Q) and by rollouts of one bout:
+32 even deals, 32 deals by the guess, the real deal
+  all         n 10152  Q +0.065  even +0.104  guess +0.062  real +0.061   even - real +0.043 ± 0.005   guess - real +0.001 ± 0.004   |even - real| 0.144  |guess - real| 0.126
+  deck 19-24  n  3214  Q +0.067  even +0.079  guess +0.070  real +0.064   even - real +0.015 ± 0.005   guess - real +0.006 ± 0.005   |even - real| 0.098  |guess - real| 0.094
+  deck 13-18  n  3086  Q +0.047  even +0.079  guess +0.048  real +0.049   even - real +0.030 ± 0.006   guess - real -0.001 ± 0.006   |even - real| 0.118  |guess - real| 0.106
+  deck 7-12   n  2574  Q +0.063  even +0.118  guess +0.059  real +0.066   even - real +0.052 ± 0.010   guess - real -0.007 ± 0.009   |even - real| 0.165  |guess - real| 0.138
+  deck 3-6    n   962  Q +0.092  even +0.203  guess +0.080  real +0.077   even - real +0.125 ± 0.028   guess - real +0.002 ± 0.026   |even - real| 0.305  |guess - real| 0.247
+  deck 1-2    n   316  Q +0.160  even +0.199  guess +0.093  real +0.067   even - real +0.132 ± 0.048   guess - real +0.027 ± 0.042   |even - real| 0.211  |guess - real| 0.168

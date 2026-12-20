@@ -1,0 +1,47 @@
+# Anything else on the GPU: an evaluation with rollouts, teaching a network to guess the
+# opponent's hand. Placeholders are filled by render-gpu.sh:
+#   RUN_NAME, RUN_DEADLINE (seconds), RUN_MODULE (a module of durak_train), RUN_ARGS.
+# Before applying: the GPU is free and the dev pod is deleted (one pod per volume).
+# The output goes to the pod's log and to /work/runs/jobs/RUN_NAME.txt.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: durak-gpu-RUN_NAME
+  namespace: durak
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: RUN_DEADLINE # safety; it counts from the Job's creation, time in the queue included
+  ttlSecondsAfterFinished: 604800
+  template:
+    metadata:
+      labels: { app: durak, run: RUN_NAME }
+    spec:
+      restartPolicy: Never
+      runtimeClassName: nvidia
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: run
+          image: docker.io/library/python:3.12-bookworm@sha256:d1f53c761efb83cc3c238a8ee02e85384c7482f2b282fcbc817e5a38e3d55cd7
+          workingDir: /work/durak/nn/train
+          env:
+            - { name: HOME, value: /work/home }
+            - { name: PATH, value: /work/venv/bin:/usr/local/bin:/usr/bin:/bin }
+            - { name: NVIDIA_DRIVER_CAPABILITIES, value: "compute,utility" }
+          command:
+            - bash
+            - -c
+            - |
+              set -o pipefail
+              mkdir -p /work/runs/jobs
+              python -m durak_train.RUN_MODULE RUN_ARGS 2>&1 | tee /work/runs/jobs/RUN_NAME.txt
+          resources:
+            requests: { cpu: "4", memory: 16Gi }
+            limits: { cpu: "14", memory: 48Gi, nvidia.com/gpu: "1" }
+          volumeMounts:
+            - { name: work, mountPath: /work }
+            - { name: shm, mountPath: /dev/shm }
+      volumes:
+        - name: work
+          persistentVolumeClaim: { claimName: durak-work }
+        - name: shm
+          emptyDir: { medium: Memory, sizeLimit: 4Gi }

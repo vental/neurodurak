@@ -1,0 +1,127 @@
+# Neurodurak: a neural network for two-player durak
+
+A neural network for two-player Podkidnoy Durak (36 cards): where it started, how it was trained, what worked and what did not. Training starts from scratch, with no recorded human games.
+
+The project has a Rust engine and rule bots, Deep Monte Carlo training in PyTorch, rollout search at play time, and a WebAssembly build that runs the whole bot in a browser.
+
+## Result
+
+The measure is the **durak rate**: the share of games in which the bot is left the durak (the loser) against bot5. bot5 is a rule bot that solves the endgame exactly and searches every layout of the hidden cards when one or two cards are left in the deck.
+
+| Bot | Durak against bot5 | Wins |
+|---|---|---|
+| network without search | 31.4% ± 0.3 | — |
+| network with search on 16 deals and the last-cards search | **29.2% ± 0.7** | 66% |
+
+Training took 24 hours on one RTX 3090, about 35M games (80% of them self-play). How we got there is below; the details with error bars are in [RESULTS.md](RESULTS.md); what is done and what is next is in [PLAN.md](PLAN.md).
+
+The whole bot runs in the browser: a 334 KB WebAssembly module and 4.9 MB of weights; a move with search takes about 11 ms on a laptop and 27 ms on an iPhone 13 mini (median).
+
+## The approach and how it worked out
+
+We found no strong published neural network for durak itself, so the approach follows Dou Dizhu, the closest card-shedding game that has been studied. Before starting, two options were compared: PPO in self-play with a critic that sees all hands during training (after PerfectDou), and an AlphaZero-style network with ISMCTS search in the training loop and a separate head guessing the opponent's hand. We took a third, cheapest path and made it more complex only when measurements asked for it: first a network without search, then search at play time, then search in training.
+
+- **Training is Deep Monte Carlo, as in DouZero:** the network scores each "position + move" pair by the outcomes of self-play games. It worked from scratch: in 2 hours the network reached 40% against bot5, but this way it barely grew further. PPO and a critic that sees all hands were not needed and not tried.
+- **Input:** card features and counters (302 numbers) plus the history of the last 32 moves through an LSTM. The trump is always encoded as "suit 0", and the other suits are permuted during training — the biggest gain among the network variants.
+- **Network:** a plain 4×512 MLP with one value per move. Strength comes from the encoding, the training scheme and the search, not from the architecture; a transformer over cards was not tried.
+- **The endgame is solved, not played by the network:** with an empty deck the game is solved exactly, and with 1–2 cards in the deck every layout is searched. A network that played the endgame itself was worse.
+- **Search at play time** is rollouts of the network's best moves over deals of the hidden cards, not ISMCTS: −6…−8 pp against bot5.
+- **Search in the training loop** (the AlphaZero idea): 10 hours of training on its own search results made the network itself 3.8 pp stronger, but the bot with search barely moved: the teacher became only a little stronger than the pupil.
+- **Weight averaging** of the last checkpoints, plus 12 more hours of training from the average with a smaller learning rate, gave the final 29.2%.
+- **Guessing the opponent's hand:** a separate head trained together with the network guesses better but barely helps the search; weighting deals by the opponent's moves on top of it adds nothing.
+- **Comparing versions:** an arena of a few hundred games is not enough — it takes thousands of games, shared deals and mirrored deals.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `nn/core/` | Rust engine: rules, bots 1/3/4/5, exact endgame solver, batched games for training, the network without PyTorch, the whole bot (`netbot.rs`), rollout search |
+| `nn/py/` | Python bindings (PyO3, module `durak_rs`) |
+| `nn/train/` | training and evaluation in PyTorch: the network, Deep Monte Carlo, search, the hand guess, weight averaging, weight export |
+| `nn/wasm/` | the bot built for WebAssembly, and a check against the native build in Node |
+| `nn/k8s/` | training on Kubernetes with a GPU |
+| `results/`, `RESULTS.md` | raw logs and the log of every measurement |
+| `PLAN.md` | goal, status, steps with outcomes, what is next |
+| `CLAUDE.md` | a short project summary and all commands |
+
+## Quick start
+
+The easiest way is the dev container (`.devcontainer/`): it has Rust, uv with Python 3.12, and Node.
+
+From the repository root:
+
+```sh
+cd nn
+cargo test --release                                  # engine, bots, solver
+cargo run --release --example tournament -- --games 4000 bot4 bot1
+
+uv venv .venv --python 3.12
+uv pip install --python .venv maturin pytest numpy torch
+(cd py && ../.venv/bin/maturin develop --release && ../.venv/bin/pytest -q tests)
+(cd train && ../.venv/bin/pytest -q)
+
+cd train && ../.venv/bin/python -m durak_train.dmc --run first --minutes 60 --threads 6 \
+  --canonical --shuffle --lr 1e-4 --buffer 2000000 --eval bot1:10,bot5:10
+```
+
+All other commands (evaluation, search, weight export, the WebAssembly build) are in [CLAUDE.md](CLAUDE.md).
+
+Trained weights and the recorded games for the engine cross-check (`nn/core/testdata/`, 120 MB) are not in git. Without the recorded games, `cargo test` skips the cross-check.
+
+## About the game
+
+### What is proven
+
+Édouard Bonnet (IJCAI 2016) studied generalized two-player durak with an empty deck and open cards:
+
+- Deciding whether a player has a winning strategy is PSPACE-complete.
+- Even the question "can this attack be defended to the end" is NP-hard.
+
+So a compact rule for optimal play should not be expected. The real 36-card game is finite, so an optimal strategy exists in principle, but nobody has computed it.
+
+### What experiments showed
+
+All data are for Podkidnoy Durak, 36 cards, two players. MCTS (Monte Carlo Tree Search) is a search over the move tree with random playouts.
+
+| Comparison | Result | Source |
+|---|---|---|
+| MCTS against the "play the lowest card" heuristic | MCTS wins 77–85% | Zarlykov, 2023 |
+| MCTS against a set of hand-written rules | MCTS wins 68–78% | Zarlykov, 2023 |
+| "Play the lowest card" against random play | the heuristic wins 89–94% | Zarlykov, 2023 |
+| The right to move first | about 50%, no significant advantage | Zarlykov, 2023 |
+| "Expert" against "novice" in simulation | 71% / 25%, 4% draws | Ilmer |
+
+The ranges are the confidence intervals from the work itself. Skill matters a lot, but the deal leaves the weaker player a noticeable share of wins.
+
+The poker-bot method, counterfactual regret minimization (CFR), was tried in the jester project. For 36 cards it proved too expensive to compute.
+
+### Practical principles
+
+1. **Two phases.** While there is a deck, the goal is to improve the hand: shed small cards, keep trumps and pairs; taking cards is cheap. When the deck is empty, the goal is to get rid of cards; taking is expensive.
+2. **Counting cards.** There are 9 trumps, and they are what to count first. One on one, once the deck is gone, the opponent's hand is everything that is neither in the discard pile nor in your hand.
+3. **The endgame is computed, not guessed.** With an empty deck, the two-player game becomes a game of perfect information. MCTS bots play strongest exactly there.
+4. **Saving trumps.** Beat with the lowest card that is enough; do not spend a trump on small cards while the deck is thick.
+5. **Tempo.** The player who takes skips their attack, so at the end of the game the right to move often matters more than the quality of the cards.
+6. **The last draw.** The bottom trump is known; the attacker draws first and the defender last. By counting the deck you can steer who gets it.
+7. **Ranks.** Lead with low cards and pairs, and track which ranks have already gone: it decides what can be thrown in.
+
+### Three or more players
+
+The theory is weaker: one player loses, tacit coalitions are possible, and optimal strategy is not strictly defined. Bonnet leaves this case as an open question.
+
+## Sources
+
+- [Bonnet, The Complexity of Playing Durak (IJCAI 2016)](https://ijcai.org/Proceedings/16/Papers/023.pdf)
+- [Zarlykov, Artificial Intelligence for the Card Game Durak (2023)](https://dspace.cuni.cz/handle/20.500.11956/179615)
+- [Ilmer, Two player Durak analysis](https://veniamin-ilmer.github.io/analysis/durak.html)
+- [jester: MCTS and CFR for durak](https://github.com/dmhacker/jester)
+- [jorisperrenet/durak: an MCTS bot](https://github.com/jorisperrenet/durak)
+- [DouZero (ICML 2021)](https://proceedings.mlr.press/v139/zha21a/zha21a.pdf)
+- [PerfectDou (NeurIPS 2022)](https://proceedings.neurips.cc/paper_files/paper/2022/file/e26f31de8b13ec569bf507e6ae2cd952-Paper-Conference.pdf)
+- [Field-Time Transformers (arXiv, November 2026)](https://arxiv.org/html/2611.35759)
+- [AlphaZe** (Frontiers in AI, 2023)](https://frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2023.1014561/full)
+- [Policy Based Inference in Trick-Taking Card Games (2019)](https://arxiv.org/pdf/1905.10911)
+
+## License
+
+[MIT](LICENSE).

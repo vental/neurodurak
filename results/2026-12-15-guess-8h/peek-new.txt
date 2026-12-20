@@ -1,0 +1,6 @@
+runs/d4-guess-8h/last.pt (step 895239, 916,725,654 samples)
+  vs bot5 (endgame: solver): durak 41.5% ± 1.8, won 53.6%, draws 5.0% (1280 mirrored pairs, 34 s)
+runs/d4-guess-8h/last.pt (step 895239, 916,725,654 samples, rollouts: deals 0, top 4, bouts 1, z 0, min_deck 1, guess 0)
+  vs bot5 (endgame: solver, rollouts): durak 27.3% ± 1.7, won 68.7%, draws 4.1% (1280 mirrored pairs, 233 s)
+    rollouts: 28.4 of 28.4 decisions a game, another move than the network's in 41.3% of them, 10 positions a decision
+    against the first network on the same deals: -14.2 ± 2.5 p.p.

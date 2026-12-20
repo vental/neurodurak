@@ -1,0 +1,52 @@
+== avg24, --late --search deals=16, seed 7000021
+train/runs/d6-search-w1-8h/avg24.net: runs/d6-search-w1-8h/avg24.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search, rollouts: deals 16, top 4, bouts 1, z 1, min_deck 1, guess 0; 12 threads
+vs bot5: durak 31.0% ± 1.0, won 64.9%, draws 4.2% (4096 mirrored pairs, 648 s)
+    rollouts: 19.6 decisions a game, another move than the network's in 20.7% of them, 161 positions a decision
+    a move of the bot, ms:          moves   median      95%      99%      max
+    rollouts                            160807    15.75    59.43   327.01   3098.6
+      7 or more cards in the deck       129741    15.18    48.04    78.44    283.9
+      3 to 6                             31066    18.63   340.62   974.47   3098.6
+    last deck cards: search              12665    15.58   271.23   546.91   1748.5
+      that gave nothing, then the rest    2838   371.84  1932.27  3280.61   6557.4
+    endgame move (solver)                 3902     0.06    33.27    67.57    153.3
+    the endgame solved once               8150     0.12    23.11    52.07    131.9
+== last, --late --search deals=16, seed 7000021
+train/runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search, rollouts: deals 16, top 4, bouts 1, z 1, min_deck 1, guess 0; 12 threads
+vs bot5: durak 32.3% ± 1.0, won 63.1%, draws 4.6% (4096 mirrored pairs, 622 s)
+    rollouts: 19.5 decisions a game, another move than the network's in 21.9% of them, 161 positions a decision
+    a move of the bot, ms:          moves   median      95%      99%      max
+    rollouts                            159970    16.15    61.26   297.38   2928.8
+      7 or more cards in the deck       128903    15.74    50.33    82.77    296.9
+      3 to 6                             31067    18.14   308.03   917.90   2928.8
+    last deck cards: search              13161    14.13   234.84   480.10   1844.7
+      that gave nothing, then the rest    2804   325.50  1787.87  2538.28   4658.7
+    endgame move (solver)                 4585     0.09    31.54    64.42    161.1
+    the endgame solved once               8157     0.11    25.93    47.13    125.3
+== avg24, --late --search deals=16, seed 7000022
+train/runs/d6-search-w1-8h/avg24.net: runs/d6-search-w1-8h/avg24.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search, rollouts: deals 16, top 4, bouts 1, z 1, min_deck 1, guess 0; 12 threads
+vs bot5: durak 30.6% ± 0.9, won 65.1%, draws 4.2% (4096 mirrored pairs, 615 s)
+    rollouts: 19.6 decisions a game, another move than the network's in 20.5% of them, 161 positions a decision
+    a move of the bot, ms:          moves   median      95%      99%      max
+    rollouts                            160913    15.65    58.14   320.86   2909.4
+      7 or more cards in the deck       129610    15.12    47.43    75.63    282.7
+      3 to 6                             31303    18.42   331.72   932.59   2909.4
+    last deck cards: search              12564    14.44   237.47   479.33   1350.1
+      that gave nothing, then the rest    2864   338.03  1694.23  2362.49   4441.1
+    endgame move (solver)                 3415     0.08    30.81    64.29    120.2
+    the endgame solved once               8147     0.12    16.30    38.10    117.0
+== last, --late --search deals=16, seed 7000022
+train/runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search, rollouts: deals 16, top 4, bouts 1, z 1, min_deck 1, guess 0; 12 threads
+vs bot5: durak 31.8% ± 1.0, won 64.0%, draws 4.2% (4096 mirrored pairs, 619 s)
+    rollouts: 19.4 decisions a game, another move than the network's in 21.7% of them, 160 positions a decision
+    a move of the bot, ms:          moves   median      95%      99%      max
+    rollouts                            159218    16.14    60.89   310.84   2372.1
+      7 or more cards in the deck       128076    15.73    49.29    80.95    520.1
+      3 to 6                             31142    18.24   315.98   930.22   2372.1
+    last deck cards: search              13180    14.77   255.09   502.15   1372.3
+      that gave nothing, then the rest    2668   344.87  1792.46  2700.58   3976.4
+    endgame move (solver)                 3643     0.07    31.11    61.30    195.0
+    the endgame solved once               8147     0.12    20.84    40.75    108.2

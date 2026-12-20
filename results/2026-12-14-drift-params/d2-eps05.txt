@@ -1,0 +1,28 @@
+runs/d2-eps05/step21807.pt (step 21807, 22,330,690 samples)
+  vs bot1 (endgame: solver): durak 17.1% ± 1.0, won 76.8%, draws 6.1% (2560 mirrored pairs, 166 s)
+  vs bot5 (endgame: solver): durak 53.5% ± 1.3, won 42.0%, draws 4.5% (2560 mirrored pairs, 206 s)
+runs/d2-eps05/step42512.pt (step 42512, 43,532,534 samples)
+  vs bot1 (endgame: solver): durak 19.0% ± 1.0, won 74.6%, draws 6.5% (2560 mirrored pairs, 96 s)
+    against the first network on the same deals: +1.9 ± 1.4 p.p.
+  vs bot5 (endgame: solver): durak 54.8% ± 1.3, won 40.4%, draws 4.8% (2560 mirrored pairs, 152 s)
+    against the first network on the same deals: +1.3 ± 1.8 p.p.
+runs/d2-eps05/step63571.pt (step 63571, 65,097,177 samples)
+  vs bot1 (endgame: solver): durak 25.3% ± 1.2, won 68.1%, draws 6.6% (2560 mirrored pairs, 73 s)
+    against the first network on the same deals: +8.2 ± 1.5 p.p.
+  vs bot5 (endgame: solver): durak 61.3% ± 1.3, won 34.3%, draws 4.3% (2560 mirrored pairs, 112 s)
+    against the first network on the same deals: +7.8 ± 1.8 p.p.
+runs/d2-eps05/step85292.pt (step 85292, 87,339,579 samples)
+  vs bot1 (endgame: solver): durak 24.8% ± 1.2, won 67.2%, draws 8.0% (2560 mirrored pairs, 83 s)
+    against the first network on the same deals: +7.7 ± 1.5 p.p.
+  vs bot5 (endgame: solver): durak 63.2% ± 1.3, won 31.4%, draws 5.4% (2560 mirrored pairs, 156 s)
+    against the first network on the same deals: +9.7 ± 1.8 p.p.
+runs/d2-eps05/step106602.pt (step 106602, 109,160,482 samples)
+  vs bot1 (endgame: solver): durak 25.5% ± 1.2, won 67.4%, draws 7.2% (2560 mirrored pairs, 105 s)
+    against the first network on the same deals: +8.4 ± 1.6 p.p.
+  vs bot5 (endgame: solver): durak 63.7% ± 1.3, won 31.7%, draws 4.6% (2560 mirrored pairs, 174 s)
+    against the first network on the same deals: +10.2 ± 1.8 p.p.
+runs/d2-eps05/last.pt (step 113542, 116,267,881 samples)
+  vs bot1 (endgame: solver): durak 27.5% ± 1.2, won 65.1%, draws 7.5% (2560 mirrored pairs, 155 s)
+    against the first network on the same deals: +10.4 ± 1.6 p.p.
+  vs bot5 (endgame: solver): durak 63.5% ± 1.3, won 32.5%, draws 4.0% (2560 mirrored pairs, 203 s)
+    against the first network on the same deals: +10.0 ± 1.8 p.p.

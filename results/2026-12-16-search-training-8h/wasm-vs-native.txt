@@ -1,0 +1,27 @@
+== the network: PyTorch's answers, then 2048 games against the native grid
+web/wasm/net.bin: 5133432 bytes; module 342102 bytes, SIMD on; node v24.24.0
+nn/train/runs/d6-search-w1-8h/last.cases: 2000 decisions, 8412 moves: values within 2.41e-6 of PyTorch's, the same best move in 2000, guesses within 9.92e-5 (168 µs a decision)
+Table: a game of 86 moves, over, durak 1
+runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples; the network
+vs bot5: durak 34.7%, won 60.4%, draws 5.0% (2048 games, 129 s)
+    a move of the bot, ms:            moves     mean   median      95%      99%      max
+    the network                       43880     0.16     0.16     0.25     0.31     1.12
+    endgame move (solver)               726     5.49     0.06    33.72    38.25    43.68
+    the endgame solved once            2035     1.93     0.14    12.19    29.33    39.98
+the same result as natively in each of 2048 games
+
+== --late --search deals=16: 768 games against the native grid
+web/wasm/net.bin: 5133432 bytes; module 342102 bytes, SIMD on; node v24.24.0
+Table: a game of 86 moves, over, durak 1
+runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples; rollouts: deals=16, last deck cards: search
+vs bot5: durak 31.5%, won 65.2%, draws 3.3% (768 games, 709 s)
+    rollouts: another move than the network's in 22.1% of them, 161 positions a decision
+    a move of the bot, ms:            moves     mean   median      95%      99%      max
+    rollouts                          15137    24.09    13.39    34.41   366.10  2124.45
+      7 or more cards in the deck     12170    13.92    13.03    27.77    41.05    82.19
+      3 to 6                           2967    65.81    15.08   371.06  1132.08  2124.45
+    last deck cards: search            1164    58.65    16.10   262.55   421.46   712.36
+      that gave nothing, then the rest  342   588.89   330.88  1813.34  2314.85  2588.45
+    endgame move (solver)               476     6.57     0.08    39.75    42.87    54.71
+    the endgame solved once             765     3.48     0.14    38.37    43.23    48.29
+the same result as natively in each of 768 games

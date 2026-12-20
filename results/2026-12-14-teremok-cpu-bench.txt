@@ -1,0 +1,31 @@
+teremok, dev pod durak-dev (no GPU), 14.12.2026. CPU: Intel Core i5-14400 (6P+4E cores, 16 threads), governor powersave.
+Network on CPU (torch 8 threads) competing with the 16-thread pool.
+
+[Net]: 102733 decisions in 186 batches, 10.24 s (10035/s; observe 10.20 s, step 0.03 s), 1270 games, 69088 samples
+/work/runs/B-suits/last.pt, opponents net, solve_at_empty=True budget 300,000
+  10,678 decisions/s, 198.0 games/s, 10,381 samples/s
+  caller: waiting for games 3%, choosing (network) 95%, step 2%
+  pool: 339 thread-seconds busy (5.7 threads on average)
+    endgame moves (network seat): 71%, 10.74 ms each × 22,350
+    bot moves: 0%
+    one-off solves: 25%, 7.25 ms each × 11,872
+    rules, encoding, the rest: 4%
+    solves out of budget: 826 of 11872
+/work/runs/B-suits/last.pt, opponents net:48,bot1:1,bot4:1, solve_at_empty=True budget 300,000
+  8,200 decisions/s, 154.7 games/s, 7,910 samples/s
+  caller: waiting for games 3%, choosing (network) 96%, step 1%
+  pool: 413 thread-seconds busy (6.9 threads on average)
+    endgame moves (network seat): 50%, 10.97 ms each × 18,913
+    bot moves: 28%, 12.87 ms each × 9,101
+    one-off solves: 19%, 8.64 ms each × 9,073
+    rules, encoding, the rest: 2%
+    solves out of budget: 646 of 9073
+/work/runs/B-suits/last.pt, opponents net:8,bot1:1,bot4:1, solve_at_empty=True budget 300,000
+  3,281 decisions/s, 67.6 games/s, 3,000 samples/s
+  caller: waiting for games 5%, choosing (network) 94%, step 1%
+  pool: 594 thread-seconds busy (9.9 threads on average)
+    endgame moves (network seat): 15%, 10.65 ms each × 8,401
+    bot moves: 77%, 22.89 ms each × 20,083
+    one-off solves: 7%, 11.55 ms each × 3,615
+    rules, encoding, the rest: 1%
+    solves out of budget: 219 of 3615

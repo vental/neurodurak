@@ -1,0 +1,18 @@
+== vs bot5
+budget   200,000: 0.327 late decisions a game left to the network, searches 1.74 a game, 30.5 ms a search, 2567 games in 39 s
+budget 1,000,000: 0.167 late decisions a game left to the network, searches 1.75 a game, 92.2 ms a search, 2564 games in 59 s
+budget 5,000,000: 0.079 late decisions a game left to the network, searches 1.74 a game, 347.6 ms a search, 2561 games in 157 s
+budget   200,000: vs bot5 (endgame: solver, last deck cards: search): durak 47.4% ± 0.7, won 46.4%, draws 6.2% (8192 mirrored pairs, 363 s)
+budget 1,000,000: vs bot5 (endgame: solver, last deck cards: search): durak 46.1% ± 0.7, won 47.8%, draws 6.1% (8192 mirrored pairs, 566 s)
+    against budget 200,000 on the same deals: -1.32 ± 0.20 p.p. (8192 pairs)
+budget 5,000,000: vs bot5 (endgame: solver, last deck cards: search): durak 45.8% ± 0.7, won 48.2%, draws 6.0% (8192 mirrored pairs, 1228 s)
+    against budget 200,000 on the same deals: -1.64 ± 0.22 p.p. (8192 pairs)
+== vs bot1
+budget   200,000: 0.191 late decisions a game left to the network, searches 1.48 a game, 55.3 ms a search, 2566 games in 35 s
+budget 1,000,000: 0.069 late decisions a game left to the network, searches 1.49 a game, 118.8 ms a search, 2565 games in 54 s
+budget 5,000,000: 0.025 late decisions a game left to the network, searches 1.50 a game, 271.3 ms a search, 2564 games in 97 s
+budget   200,000: vs bot1 (endgame: solver, last deck cards: search): durak 15.8% ± 0.5, won 78.2%, draws 6.0% (8192 mirrored pairs, 263 s)
+budget 1,000,000: vs bot1 (endgame: solver, last deck cards: search): durak 15.7% ± 0.5, won 78.5%, draws 5.8% (8192 mirrored pairs, 387 s)
+    against budget 200,000 on the same deals: -0.15 ± 0.13 p.p. (8192 pairs)
+budget 5,000,000: vs bot1 (endgame: solver, last deck cards: search): durak 15.7% ± 0.5, won 78.6%, draws 5.8% (8192 mirrored pairs, 642 s)
+    against budget 200,000 on the same deals: -0.15 ± 0.14 p.p. (8192 pairs)

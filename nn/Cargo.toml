@@ -1,0 +1,8 @@
+[workspace]
+resolver = "3"
+members = ["core", "py", "wasm"]
+# `wasm` is built for wasm32-unknown-unknown only: nn/wasm/build.sh.
+default-members = ["core", "py"]
+
+[profile.release]
+debug = 1

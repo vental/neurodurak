@@ -1,0 +1,1061 @@
+bot3 with the last deck cards searched against bot1: 10 processes of 100 games.
+--- process 1
+game   3: durak — bot1
+game   4: durak — bot1
+game   1: draw
+game   2: durak — bot1
+game   5: durak — bot1
+game   7: durak — bot1
+game   6: durak — bot1
+game   8: durak — bot1
+game   9: durak — bot3
+game  10: durak — bot1
+game  12: durak — bot1
+game  11: durak — bot1
+game  14: durak — bot1
+game  13: durak — bot3
+game  15: durak — bot1
+game  16: durak — bot1
+game  17: durak — bot1
+game  19: durak — bot3
+game  18: durak — bot3
+game  20: durak — bot3
+game  21: durak — bot3
+game  23: durak — bot3
+game  22: durak — bot1
+game  24: durak — bot1
+game  25: durak — bot1
+game  26: draw
+game  27: durak — bot1
+game  28: durak — bot3
+game  30: durak — bot3
+game  32: durak — bot3
+game  29: durak — bot1
+game  31: draw
+game  33: durak — bot1
+game  35: durak — bot1
+game  34: durak — bot3
+game  36: durak — bot3
+game  37: durak — bot1
+game  38: draw
+game  39: durak — bot3
+game  40: durak — bot3
+game  41: durak — bot1
+game  42: durak — bot1
+game  43: durak — bot1
+game  45: durak — bot1
+game  44: durak — bot1
+game  46: durak — bot1
+game  47: durak — bot3
+game  48: durak — bot3
+game  49: durak — bot1
+game  50: durak — bot3
+game  51: durak — bot1
+game  52: durak — bot1
+game  53: durak — bot3
+game  54: durak — bot3
+game  55: durak — bot1
+game  58: durak — bot1
+game  56: durak — bot1
+game  57: durak — bot3
+game  59: durak — bot1
+game  61: durak — bot1
+game  62: durak — bot3
+game  60: durak — bot1
+game  64: durak — bot1
+game  63: draw
+game  65: durak — bot3
+game  66: durak — bot1
+game  67: durak — bot3
+game  68: durak — bot1
+game  69: durak — bot3
+game  70: durak — bot3
+game  71: durak — bot3
+game  73: durak — bot3
+game  74: durak — bot1
+game  72: durak — bot1
+game  75: durak — bot1
+game  77: durak — bot1
+game  78: durak — bot1
+game  76: durak — bot3
+game  80: durak — bot3
+game  82: durak — bot3
+game  79: durak — bot1
+game  81: durak — bot1
+game  83: durak — bot3
+game  86: durak — bot1
+game  84: durak — bot1
+game  85: durak — bot1
+game  87: durak — bot3
+game  88: durak — bot1
+game  89: durak — bot1
+game  90: durak — bot1
+game  91: durak — bot1
+game  93: durak — bot1
+game  92: durak — bot1
+game  94: durak — bot1
+game  96: durak — bot3
+game  95: durak — bot1
+game  97: durak — bot3
+game  98: durak — bot1
+game  99: durak — bot3
+game 100: durak — bot1
+
+100 games in 0.9 min, draws: 5. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot1      60 (60%)      1,6        —               —         0      0
+bot3      35 (35%)      1,4        —               —         0      0
+--- process 2
+game   4: durak — bot3
+game   3: durak — bot3
+game   1: durak — bot1
+game   2: durak — bot1
+game   6: durak — bot1
+game   7: durak — bot1
+game   5: durak — bot1
+game   8: draw
+game   9: durak — bot1
+game  10: durak — bot1
+game  11: durak — bot1
+game  12: durak — bot1
+game  14: durak — bot3
+game  15: durak — bot1
+game  13: durak — bot1
+game  16: durak — bot3
+game  17: durak — bot1
+game  18: durak — bot1
+game  19: durak — bot1
+game  20: durak — bot1
+game  21: durak — bot1
+game  23: durak — bot1
+game  22: durak — bot3
+game  24: durak — bot3
+game  25: durak — bot3
+game  26: durak — bot1
+game  28: durak — bot1
+game  27: durak — bot1
+game  30: durak — bot3
+game  29: durak — bot1
+game  31: durak — bot1
+game  32: durak — bot1
+game  34: draw
+game  33: durak — bot1
+game  35: durak — bot1
+game  38: durak — bot3
+game  37: durak — bot3
+game  36: durak — bot3
+game  39: durak — bot1
+game  41: durak — bot1
+game  40: durak — bot3
+game  42: durak — bot1
+game  43: draw
+game  45: durak — bot3
+game  46: durak — bot1
+game  47: draw
+game  44: durak — bot1
+game  48: durak — bot3
+game  49: draw
+game  51: durak — bot1
+game  50: durak — bot3
+game  52: durak — bot3
+game  53: durak — bot1
+game  55: durak — bot3
+game  54: durak — bot1
+game  56: durak — bot1
+game  57: durak — bot3
+game  59: draw
+game  58: durak — bot3
+game  60: durak — bot1
+game  61: durak — bot3
+game  63: durak — bot3
+game  62: durak — bot1
+game  64: durak — bot3
+game  65: durak — bot1
+game  66: durak — bot3
+game  67: durak — bot1
+game  69: durak — bot1
+game  68: durak — bot1
+game  70: draw
+game  71: durak — bot1
+game  74: draw
+game  73: durak — bot1
+game  72: durak — bot1
+game  75: durak — bot1
+game  76: durak — bot1
+game  78: durak — bot3
+game  77: durak — bot1
+game  79: durak — bot3
+game  80: durak — bot1
+game  81: durak — bot3
+game  82: durak — bot1
+game  83: draw
+game  84: durak — bot1
+game  85: durak — bot1
+game  87: durak — bot3
+game  88: durak — bot1
+game  86: durak — bot1
+game  90: durak — bot3
+game  89: durak — bot1
+game  91: durak — bot1
+game  92: durak — bot1
+game  94: durak — bot1
+game  95: durak — bot1
+game  96: durak — bot1
+game  93: durak — bot1
+game  97: draw
+game  98: durak — bot1
+game  99: durak — bot3
+game 100: durak — bot3
+
+100 games in 0.9 min, draws: 10. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot1      60 (60%)      1,6        —               —         0      0
+bot3      30 (30%)      1,3        —               —         0      0
+--- process 3
+game   4: durak — bot1
+game   1: durak — bot3
+game   3: durak — bot1
+game   2: durak — bot1
+game   5: durak — bot3
+game   6: durak — bot3
+game   8: durak — bot1
+game   7: durak — bot3
+game   9: durak — bot1
+game  10: durak — bot1
+game  11: durak — bot1
+game  12: durak — bot3
+game  13: durak — bot1
+game  14: durak — bot3
+game  15: durak — bot1
+game  17: draw
+game  16: durak — bot1
+game  18: durak — bot1
+game  19: durak — bot3
+game  20: durak — bot3
+game  21: durak — bot3
+game  22: durak — bot1
+game  23: durak — bot1
+game  24: durak — bot1
+game  25: durak — bot3
+game  26: durak — bot1
+game  27: durak — bot1
+game  28: durak — bot1
+game  29: durak — bot3
+game  30: durak — bot1
+game  31: durak — bot1
+game  32: draw
+game  33: durak — bot1
+game  34: durak — bot1
+game  35: durak — bot1
+game  36: durak — bot1
+game  37: durak — bot1
+game  38: durak — bot1
+game  40: durak — bot1
+game  39: durak — bot1
+game  41: durak — bot3
+game  42: durak — bot3
+game  43: durak — bot3
+game  45: durak — bot1
+game  44: draw
+game  46: durak — bot1
+game  47: durak — bot1
+game  48: durak — bot3
+game  49: durak — bot1
+game  51: durak — bot3
+game  52: durak — bot1
+game  50: durak — bot3
+game  53: durak — bot3
+game  54: draw
+game  55: durak — bot3
+game  57: durak — bot1
+game  56: durak — bot1
+game  58: durak — bot1
+game  59: draw
+game  61: durak — bot1
+game  60: durak — bot1
+game  62: durak — bot1
+game  63: durak — bot3
+game  64: durak — bot1
+game  65: durak — bot3
+game  67: durak — bot3
+game  66: durak — bot1
+game  69: durak — bot1
+game  68: durak — bot1
+game  71: durak — bot1
+game  70: durak — bot3
+game  72: draw
+game  73: durak — bot1
+game  75: durak — bot1
+game  74: durak — bot1
+game  77: durak — bot1
+game  78: durak — bot1
+game  76: durak — bot1
+game  79: durak — bot1
+game  80: durak — bot1
+game  81: durak — bot3
+game  82: durak — bot1
+game  83: durak — bot1
+game  84: durak — bot1
+game  85: draw
+game  86: durak — bot3
+game  87: durak — bot3
+game  88: durak — bot1
+game  89: durak — bot1
+game  90: durak — bot1
+game  91: durak — bot3
+game  93: durak — bot3
+game  92: durak — bot1
+game  94: durak — bot1
+game  95: durak — bot1
+game  97: durak — bot1
+game  96: durak — bot1
+game  98: durak — bot3
+game  99: durak — bot3
+game 100: durak — bot1
+
+100 games in 0.9 min, draws: 7. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot1      63 (63%)      1,6        —               —         0      0
+bot3      30 (30%)      1,3        —               —         0      0
+--- process 4
+game   3: durak — bot1
+game   1: durak — bot1
+game   2: draw
+game   4: durak — bot3
+game   6: durak — bot1
+game   8: draw
+game   7: durak — bot1
+game   5: durak — bot1
+game  12: durak — bot1
+game   9: durak — bot1
+game  11: durak — bot1
+game  10: durak — bot1
+game  15: durak — bot3
+game  13: durak — bot1
+game  16: durak — bot1
+game  14: durak — bot3
+game  18: draw
+game  19: durak — bot1
+game  20: durak — bot3
+game  17: durak — bot3
+game  21: durak — bot1
+game  22: durak — bot1
+game  23: draw
+game  24: draw
+game  26: durak — bot3
+game  25: durak — bot3
+game  27: durak — bot1
+game  28: durak — bot1
+game  30: draw
+game  29: durak — bot1
+game  31: durak — bot1
+game  32: durak — bot1
+game  33: durak — bot3
+game  34: durak — bot3
+game  35: durak — bot3
+game  36: durak — bot1
+game  38: durak — bot1
+game  37: durak — bot1
+game  39: durak — bot1
+game  41: durak — bot1
+game  40: durak — bot1
+game  42: durak — bot1
+game  43: durak — bot1
+game  44: durak — bot1
+game  45: durak — bot1
+game  46: durak — bot1
+game  47: durak — bot1
+game  48: durak — bot1
+game  49: durak — bot1
+game  50: durak — bot1
+game  51: durak — bot1
+game  52: durak — bot3
+game  54: draw
+game  53: durak — bot1
+game  55: durak — bot1
+game  56: durak — bot1
+game  58: durak — bot1
+game  57: durak — bot1
+game  60: durak — bot1
+game  59: durak — bot3
+game  62: durak — bot1
+game  61: durak — bot1
+game  63: durak — bot3
+game  64: durak — bot1
+game  65: durak — bot1
+game  67: durak — bot1
+game  68: durak — bot3
+game  66: draw
+game  69: durak — bot3
+game  70: durak — bot1
+game  72: durak — bot1
+game  71: durak — bot1
+game  73: durak — bot1
+game  76: durak — bot3
+game  74: durak — bot1
+game  75: durak — bot1
+game  77: durak — bot1
+game  79: durak — bot1
+game  78: durak — bot3
+game  80: durak — bot1
+game  82: draw
+game  81: durak — bot1
+game  84: durak — bot3
+game  83: durak — bot1
+game  86: durak — bot3
+game  85: durak — bot1
+game  87: draw
+game  88: durak — bot1
+game  90: durak — bot1
+game  89: durak — bot3
+game  91: durak — bot1
+game  92: durak — bot1
+game  93: durak — bot1
+game  94: durak — bot1
+game  95: durak — bot3
+game  96: durak — bot3
+game  97: durak — bot1
+game  99: durak — bot1
+game  98: durak — bot1
+game 100: durak — bot1
+
+100 games in 0.8 min, draws: 10. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot1      68 (68%)      1,7        —               —         0      0
+bot3      22 (22%)      1,2        —               —         0      0
+--- process 5
+game   2: durak — bot1
+game   4: draw
+game   3: durak — bot1
+game   1: durak — bot1
+game   6: durak — bot1
+game   8: durak — bot3
+game   5: durak — bot1
+game   7: durak — bot1
+game  10: durak — bot1
+game  11: durak — bot1
+game   9: durak — bot3
+game  12: durak — bot1
+game  13: durak — bot1
+game  14: durak — bot3
+game  15: durak — bot1
+game  17: draw
+game  16: durak — bot1
+game  18: durak — bot1
+game  19: durak — bot1
+game  20: draw
+game  21: durak — bot1
+game  22: durak — bot1
+game  23: durak — bot1
+game  24: durak — bot1
+game  25: durak — bot1
+game  26: durak — bot3
+game  27: durak — bot3
+game  28: durak — bot1
+game  29: durak — bot1
+game  30: durak — bot3
+game  31: durak — bot1
+game  32: durak — bot3
+game  33: durak — bot1
+game  34: durak — bot1
+game  35: durak — bot3
+game  36: durak — bot1
+game  37: durak — bot3
+game  39: durak — bot3
+game  38: durak — bot1
+game  41: durak — bot1
+game  42: durak — bot3
+game  43: durak — bot1
+game  40: durak — bot1
+game  44: durak — bot1
+game  45: durak — bot3
+game  47: durak — bot1
+game  46: draw
+game  49: durak — bot1
+game  48: durak — bot1
+game  50: durak — bot1
+game  51: durak — bot1
+game  53: durak — bot1
+game  52: durak — bot1
+game  54: durak — bot1
+game  55: durak — bot1
+game  58: durak — bot1
+game  57: durak — bot1
+game  59: durak — bot3
+game  56: draw
+game  61: durak — bot1
+game  60: durak — bot3
+game  62: durak — bot1
+game  63: durak — bot1
+game  65: durak — bot3
+game  64: durak — bot3
+game  66: durak — bot1
+game  68: durak — bot1
+game  69: durak — bot1
+game  70: durak — bot1
+game  67: durak — bot1
+game  71: durak — bot3
+game  73: durak — bot3
+game  72: durak — bot3
+game  74: durak — bot1
+game  75: durak — bot1
+game  76: durak — bot1
+game  77: durak — bot1
+game  78: durak — bot3
+game  80: durak — bot1
+game  79: draw
+game  81: durak — bot3
+game  82: durak — bot3
+game  83: draw
+game  84: durak — bot3
+game  86: durak — bot1
+game  85: durak — bot3
+game  87: durak — bot1
+game  88: durak — bot1
+game  89: durak — bot1
+game  90: durak — bot1
+game  91: durak — bot1
+game  92: durak — bot1
+game  93: durak — bot3
+game  94: durak — bot3
+game  95: durak — bot3
+game  97: durak — bot3
+game  96: durak — bot1
+game  98: durak — bot1
+game  99: durak — bot1
+game 100: durak — bot1
+
+100 games in 0.8 min, draws: 7. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot1      65 (65%)      1,7        —               —         0      0
+bot3      28 (28%)      1,3        —               —         0      0
+--- process 6
+game   4: durak — bot1
+game   3: durak — bot3
+game   2: durak — bot3
+game   1: durak — bot1
+game   5: durak — bot3
+game   6: durak — bot1
+game   7: durak — bot1
+game   8: durak — bot3
+game   9: durak — bot3
+game  10: durak — bot1
+game  11: draw
+game  12: durak — bot1
+game  13: durak — bot1
+game  15: durak — bot1
+game  14: durak — bot1
+game  17: durak — bot3
+game  16: durak — bot1
+game  18: durak — bot1
+game  20: durak — bot1
+game  19: durak — bot1
+game  21: durak — bot1
+game  22: durak — bot1
+game  23: durak — bot1
+game  24: durak — bot1
+game  25: durak — bot1
+game  26: durak — bot1
+game  29: durak — bot1
+game  27: draw
+game  28: durak — bot3
+game  31: durak — bot1
+game  30: durak — bot3
+game  33: durak — bot3
+game  32: durak — bot1
+game  36: durak — bot1
+game  34: durak — bot3
+game  37: durak — bot3
+game  35: durak — bot1
+game  39: durak — bot1
+game  38: durak — bot1
+game  40: durak — bot1
+game  41: durak — bot3
+game  44: durak — bot1
+game  42: durak — bot1
+game  45: durak — bot3
+game  43: durak — bot1
+game  46: durak — bot1
+game  47: durak — bot1
+game  48: durak — bot1
+game  49: durak — bot3
+game  51: durak — bot1
+game  50: durak — bot1
+game  53: durak — bot1
+game  54: durak — bot1
+game  52: durak — bot1
+game  55: durak — bot3
+game  56: durak — bot1
+game  57: durak — bot1
+game  59: durak — bot1
+game  58: durak — bot1
+game  60: durak — bot3
+game  61: durak — bot3
+game  62: durak — bot1
+game  63: durak — bot1
+game  64: durak — bot3
+game  66: durak — bot3
+game  65: durak — bot1
+game  67: durak — bot1
+game  69: durak — bot1
+game  68: durak — bot1
+game  70: durak — bot1
+game  71: durak — bot1
+game  72: draw
+game  73: durak — bot1
+game  74: durak — bot3
+game  75: durak — bot1
+game  76: durak — bot1
+game  77: durak — bot3
+game  78: durak — bot1
+game  81: durak — bot1
+game  79: durak — bot1
+game  80: durak — bot1
+game  82: durak — bot1
+game  83: durak — bot3
+game  84: durak — bot1
+game  85: durak — bot1
+game  86: durak — bot3
+game  87: durak — bot3
+game  88: durak — bot3
+game  89: durak — bot1
+game  90: durak — bot1
+game  91: durak — bot3
+game  92: draw
+game  93: durak — bot1
+game  94: durak — bot1
+game  95: durak — bot1
+game  97: durak — bot1
+game  96: durak — bot1
+game  98: durak — bot1
+game  99: durak — bot1
+game 100: durak — bot1
+
+100 games in 0.9 min, draws: 4. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot1      70 (70%)      1,7        —               —         0      0
+bot3      26 (26%)      1,3        —               —         0      0
+--- process 7
+game   1: durak — bot1
+game   4: durak — bot3
+game   3: durak — bot1
+game   2: durak — bot1
+game   5: durak — bot1
+game   6: draw
+game   7: durak — bot1
+game   8: durak — bot1
+game   9: durak — bot1
+game  10: durak — bot1
+game  11: durak — bot1
+game  12: durak — bot1
+game  13: draw
+game  15: durak — bot3
+game  14: durak — bot3
+game  17: durak — bot1
+game  16: durak — bot1
+game  18: durak — bot1
+game  19: durak — bot3
+game  20: durak — bot1
+game  21: durak — bot1
+game  22: durak — bot3
+game  23: durak — bot3
+game  25: durak — bot1
+game  24: draw
+game  26: durak — bot1
+game  27: durak — bot1
+game  29: durak — bot3
+game  28: durak — bot3
+game  30: durak — bot3
+game  31: durak — bot1
+game  32: durak — bot1
+game  34: durak — bot3
+game  35: durak — bot1
+game  33: durak — bot1
+game  36: durak — bot1
+game  39: durak — bot1
+game  37: durak — bot3
+game  38: durak — bot1
+game  40: draw
+game  42: durak — bot3
+game  41: durak — bot1
+game  43: draw
+game  44: durak — bot1
+game  45: durak — bot3
+game  46: durak — bot1
+game  47: durak — bot3
+game  49: durak — bot1
+game  50: draw
+game  48: durak — bot1
+game  51: durak — bot1
+game  53: durak — bot1
+game  52: durak — bot1
+game  54: durak — bot1
+game  55: durak — bot1
+game  56: durak — bot1
+game  57: durak — bot1
+game  58: durak — bot1
+game  60: durak — bot1
+game  59: durak — bot1
+game  62: durak — bot1
+game  61: durak — bot1
+game  64: durak — bot1
+game  63: durak — bot1
+game  65: durak — bot1
+game  66: durak — bot3
+game  67: durak — bot3
+game  68: durak — bot1
+game  69: durak — bot1
+game  70: draw
+game  71: durak — bot3
+game  72: durak — bot1
+game  73: durak — bot3
+game  74: durak — bot3
+game  75: durak — bot1
+game  76: durak — bot1
+game  78: durak — bot3
+game  77: durak — bot1
+game  79: durak — bot3
+game  80: durak — bot1
+game  81: draw
+game  82: durak — bot1
+game  84: durak — bot3
+game  83: durak — bot3
+game  86: durak — bot1
+game  85: durak — bot1
+game  87: durak — bot3
+game  88: durak — bot3
+game  89: durak — bot3
+game  92: durak — bot3
+game  91: durak — bot1
+game  90: durak — bot1
+game  93: durak — bot3
+game  96: durak — bot1
+game  95: durak — bot1
+game  94: durak — bot1
+game  99: draw
+game  98: durak — bot1
+game  97: durak — bot3
+game 100: durak — bot1
+
+100 games in 0.8 min, draws: 9. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot1      62 (62%)      1,6        —               —         0      0
+bot3      29 (29%)      1,3        —               —         0      0
+--- process 8
+game   1: durak — bot1
+game   2: durak — bot3
+game   3: draw
+game   4: durak — bot1
+game   6: durak — bot3
+game   7: durak — bot3
+game   5: draw
+game   8: durak — bot1
+game  10: draw
+game   9: durak — bot1
+game  12: durak — bot1
+game  11: durak — bot1
+game  13: durak — bot1
+game  14: durak — bot1
+game  15: durak — bot3
+game  16: durak — bot1
+game  17: durak — bot1
+game  18: durak — bot1
+game  19: durak — bot1
+game  20: durak — bot1
+game  21: durak — bot3
+game  22: durak — bot1
+game  23: durak — bot1
+game  24: draw
+game  26: durak — bot1
+game  25: draw
+game  27: durak — bot3
+game  29: durak — bot1
+game  30: durak — bot1
+game  28: durak — bot1
+game  31: durak — bot3
+game  32: draw
+game  33: durak — bot1
+game  34: durak — bot1
+game  35: durak — bot1
+game  36: durak — bot1
+game  37: durak — bot3
+game  38: draw
+game  39: durak — bot1
+game  40: durak — bot3
+game  41: durak — bot1
+game  43: durak — bot1
+game  42: durak — bot1
+game  44: durak — bot3
+game  45: durak — bot3
+game  47: durak — bot3
+game  46: durak — bot3
+game  48: durak — bot3
+game  49: durak — bot1
+game  51: durak — bot1
+game  50: durak — bot3
+game  52: durak — bot1
+game  53: durak — bot3
+game  55: durak — bot1
+game  54: durak — bot3
+game  56: durak — bot1
+game  58: durak — bot3
+game  59: durak — bot1
+game  57: durak — bot1
+game  60: draw
+game  62: durak — bot3
+game  63: durak — bot1
+game  61: draw
+game  64: durak — bot1
+game  65: durak — bot3
+game  66: durak — bot3
+game  67: durak — bot1
+game  69: durak — bot1
+game  68: durak — bot1
+game  71: durak — bot1
+game  70: durak — bot1
+game  73: durak — bot1
+game  72: durak — bot3
+game  75: draw
+game  74: durak — bot3
+game  77: durak — bot3
+game  76: durak — bot1
+game  78: durak — bot3
+game  79: durak — bot3
+game  80: durak — bot1
+game  81: draw
+game  82: durak — bot1
+game  83: durak — bot1
+game  84: durak — bot1
+game  85: durak — bot1
+game  86: durak — bot1
+game  89: durak — bot1
+game  87: durak — bot3
+game  88: durak — bot1
+game  90: durak — bot3
+game  92: durak — bot3
+game  94: durak — bot1
+game  91: durak — bot1
+game  93: durak — bot1
+game  95: durak — bot3
+game  96: durak — bot1
+game  97: durak — bot3
+game  98: durak — bot1
+game  99: durak — bot1
+game 100: durak — bot3
+
+100 games in 0.8 min, draws: 11. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot1      57 (57%)      1,6        —               —         0      0
+bot3      32 (32%)      1,3        —               —         0      0
+--- process 9
+game   2: durak — bot1
+game   4: durak — bot1
+game   1: durak — bot1
+game   3: durak — bot3
+game   5: durak — bot3
+game   6: durak — bot1
+game   7: durak — bot1
+game   8: durak — bot1
+game   9: durak — bot1
+game  10: durak — bot1
+game  11: durak — bot1
+game  12: durak — bot1
+game  13: durak — bot1
+game  14: durak — bot1
+game  15: durak — bot3
+game  16: durak — bot1
+game  18: durak — bot1
+game  17: durak — bot1
+game  19: draw
+game  20: durak — bot3
+game  21: durak — bot1
+game  22: durak — bot1
+game  23: draw
+game  24: durak — bot3
+game  25: durak — bot1
+game  27: durak — bot1
+game  26: durak — bot1
+game  28: durak — bot1
+game  29: durak — bot1
+game  30: durak — bot3
+game  31: durak — bot1
+game  32: durak — bot1
+game  33: draw
+game  34: durak — bot1
+game  35: durak — bot1
+game  36: durak — bot1
+game  37: durak — bot3
+game  38: durak — bot1
+game  40: durak — bot1
+game  39: durak — bot1
+game  41: durak — bot1
+game  42: durak — bot1
+game  44: durak — bot1
+game  43: durak — bot1
+game  47: durak — bot1
+game  45: durak — bot1
+game  48: durak — bot3
+game  46: durak — bot3
+game  49: durak — bot1
+game  51: durak — bot1
+game  52: durak — bot3
+game  50: durak — bot1
+game  53: durak — bot1
+game  55: durak — bot1
+game  54: durak — bot1
+game  56: durak — bot1
+game  57: durak — bot1
+game  58: durak — bot1
+game  59: durak — bot3
+game  60: durak — bot3
+game  62: durak — bot1
+game  61: durak — bot1
+game  63: durak — bot1
+game  64: durak — bot1
+game  66: durak — bot3
+game  65: durak — bot3
+game  67: durak — bot3
+game  68: durak — bot1
+game  70: durak — bot1
+game  69: durak — bot3
+game  71: durak — bot1
+game  72: durak — bot3
+game  74: durak — bot1
+game  73: durak — bot1
+game  75: durak — bot1
+game  76: durak — bot3
+game  78: durak — bot1
+game  77: durak — bot1
+game  79: durak — bot1
+game  80: durak — bot1
+game  81: durak — bot3
+game  82: durak — bot1
+game  83: durak — bot1
+game  84: durak — bot1
+game  85: durak — bot1
+game  86: durak — bot3
+game  87: durak — bot1
+game  88: draw
+game  89: durak — bot3
+game  90: durak — bot3
+game  91: durak — bot3
+game  92: durak — bot1
+game  93: durak — bot1
+game  95: durak — bot1
+game  94: durak — bot1
+game  96: durak — bot1
+game  97: durak — bot1
+game  99: durak — bot1
+game  98: durak — bot1
+game 100: draw
+
+100 games in 0.9 min, draws: 5. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot1      72 (72%)      1,7        —               —         0      0
+bot3      23 (23%)      1,2        —               —         0      0
+--- process 10
+game   1: durak — bot1
+game   2: durak — bot3
+game   3: durak — bot3
+game   4: durak — bot1
+game   5: draw
+game   6: durak — bot1
+game   8: durak — bot3
+game   7: draw
+game  10: durak — bot1
+game   9: durak — bot3
+game  11: durak — bot1
+game  12: durak — bot1
+game  13: durak — bot1
+game  14: durak — bot1
+game  15: durak — bot3
+game  16: durak — bot1
+game  17: durak — bot3
+game  18: durak — bot3
+game  19: durak — bot3
+game  20: draw
+game  21: durak — bot1
+game  22: durak — bot1
+game  23: durak — bot3
+game  25: durak — bot3
+game  24: durak — bot1
+game  26: durak — bot1
+game  27: durak — bot1
+game  28: durak — bot1
+game  29: durak — bot1
+game  30: durak — bot3
+game  31: durak — bot3
+game  32: draw
+game  34: draw
+game  33: durak — bot3
+game  36: durak — bot1
+game  35: durak — bot1
+game  37: durak — bot1
+game  38: durak — bot1
+game  39: durak — bot1
+game  41: durak — bot1
+game  40: durak — bot3
+game  42: durak — bot1
+game  43: durak — bot1
+game  46: durak — bot3
+game  45: durak — bot1
+game  44: durak — bot1
+game  47: draw
+game  48: durak — bot1
+game  49: durak — bot1
+game  51: durak — bot1
+game  50: durak — bot3
+game  53: durak — bot3
+game  52: durak — bot1
+game  54: durak — bot1
+game  55: durak — bot3
+game  57: durak — bot1
+game  56: durak — bot1
+game  59: durak — bot1
+game  58: durak — bot1
+game  61: durak — bot1
+game  60: draw
+game  62: durak — bot1
+game  63: durak — bot3
+game  64: draw
+game  65: durak — bot3
+game  67: durak — bot1
+game  66: durak — bot1
+game  68: durak — bot1
+game  69: durak — bot1
+game  71: durak — bot1
+game  70: durak — bot1
+game  72: durak — bot1
+game  73: durak — bot1
+game  74: durak — bot1
+game  75: durak — bot1
+game  76: durak — bot1
+game  78: durak — bot3
+game  79: durak — bot1
+game  77: durak — bot1
+game  80: durak — bot1
+game  82: durak — bot1
+game  81: durak — bot1
+game  83: durak — bot1
+game  84: durak — bot1
+game  85: durak — bot1
+game  86: durak — bot3
+game  87: durak — bot1
+game  88: durak — bot1
+game  89: durak — bot1
+game  90: durak — bot1
+game  91: durak — bot3
+game  92: durak — bot1
+game  93: durak — bot1
+game  94: durak — bot3
+game  97: draw
+game  96: durak — bot1
+game  95: durak — bot3
+game  98: durak — bot1
+game  99: durak — bot1
+game 100: durak — bot1
+
+100 games in 0.9 min, draws: 9. Model: default, thinking: off.
+player    durak         avg place  tokens/game     RUB/game  s/move  failures
+bot1      66 (66%)      1,7        —               —         0      0
+bot3      25 (25%)      1,3        —               —         0      0

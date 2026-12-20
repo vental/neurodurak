@@ -1,0 +1,9 @@
+durak against bot5, %, no search, 65 536 games (seeds 7000001 and 7000002), the same deals for every row
+start, d7 avg16.net           32.13 ± 0.34  minus the start  +0.00 ± 0.00
+d8 last.net                   32.40 ± 0.35  minus the start  +0.27 ± 0.42
+d8 avg8.net                   31.47 ± 0.34  minus the start  -0.66 ± 0.41
+d8 avg16.net                  31.50 ± 0.34  minus the start  -0.63 ± 0.41
+d8 avg24.net                  31.36 ± 0.34  minus the start  -0.77 ± 0.40
+durak against bot5, %, the late search and rollouts on 16 deals, 16 384 games (seeds 7000021 and 7000022), the same deals for every row
+start, d7 avg16.net           29.57 ± 0.67  minus the start  +0.00 ± 0.00
+d8 avg24.net                  29.16 ± 0.66  minus the start  -0.40 ± 0.81

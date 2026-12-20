@@ -1,0 +1,24 @@
+== new against start, late, seed 7000001
+runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search; 12 threads
+net is runs/d4-lr1e4-buf2m/last.guess.net: runs/d4-lr1e4-buf2m/last.guess.pt, step 243148, 248984424 samples
+    endgame: solver, last deck cards: search
+vs net: durak 45.6% ± 0.5, won 48.9%, draws 5.6% (16384 mirrored pairs, 1796 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         751420     0.18     0.54     0.98    116.8
+    last deck cards: search              57868    16.17   279.78   534.42   1305.2
+      that gave nothing, then the rest   18372   258.46   886.55  1073.13   2042.0
+    endgame move (solver)                31967     0.11    40.11    74.11    120.1
+    the endgame solved once              32570     0.14    36.03    49.56    112.3
+== new against start, late, seed 7000002
+runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search; 12 threads
+net is runs/d4-lr1e4-buf2m/last.guess.net: runs/d4-lr1e4-buf2m/last.guess.pt, step 243148, 248984424 samples
+    endgame: solver, last deck cards: search
+vs net: durak 45.0% ± 0.5, won 49.3%, draws 5.7% (16384 mirrored pairs, 1793 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         750960     0.18     0.54     0.98     92.3
+    last deck cards: search              57792    16.33   278.12   551.80   1259.3
+      that gave nothing, then the rest   18161   269.17   895.82  1069.02   1576.7
+    endgame move (solver)                32366     0.11    40.67    73.40    254.6
+    the endgame solved once              32561     0.15    36.89    52.32    306.6

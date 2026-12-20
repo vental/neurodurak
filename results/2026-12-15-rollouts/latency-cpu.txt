@@ -1,0 +1,4 @@
+deals 16, top 4, bouts 1, z 1, min_deck 1, guess 1           150 moves: median     54 ms, 90%     94 ms, longest    172 ms; 147 positions a move
+deals 64, top 4, bouts 1, z 1, min_deck 1, guess 1           150 moves: median    104 ms, 90%    164 ms, longest    421 ms; 602 positions a move
+deals 64, top 8, bouts 1, z 1, min_deck 1, guess 1           150 moves: median    105 ms, 90%    176 ms, longest    443 ms; 698 positions a move
+deals 256, top 8, bouts 1, z 1, min_deck 1, guess 1          150 moves: median    234 ms, 90%    451 ms, longest    755 ms; 2892 positions a move

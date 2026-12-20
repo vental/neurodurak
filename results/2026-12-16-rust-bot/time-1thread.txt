@@ -1,0 +1,34 @@
+train/runs/d4-lr1e4-buf2m/last.guess.net: runs/d4-lr1e4-buf2m/last.guess.pt, step 243148, 248984424 samples
+endgame: played out; 1 threads
+vs bot5: durak 35.9% ± 5.6, won 59.4%, draws 4.7% (128 mirrored pairs, 8 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                           5291     0.13     0.21     0.25      0.3
+    endgame move (solver)                 2146     0.01     0.83    12.94     17.3
+vs bot1: durak 10.2% ± 3.7, won 84.0%, draws 5.9% (128 mirrored pairs, 1 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                           4964     0.12     0.19     0.23      0.3
+    endgame move (solver)                 1527     0.01     0.42     5.50     20.3
+train/runs/d4-lr1e4-buf2m/last.guess.net: runs/d4-lr1e4-buf2m/last.guess.pt, step 243148, 248984424 samples
+endgame: solver, last deck cards: search, rollouts: deals 16, top 4, bouts 1, z 1, min_deck 1, guess 0; 1 threads
+vs bot5: durak 30.9% ± 5.9, won 64.8%, draws 4.3% (128 mirrored pairs, 127 s)
+    rollouts: 19.0 decisions a game, another move than the network's in 22.7% of them, 157 positions a decision
+    a move of the bot, ms:          moves   median      95%      99%      max
+    rollouts                              4853    10.38    25.59   225.44    829.2
+      7 or more cards in the deck         3886     9.94    22.06    31.59     52.7
+      3 to 6                               967    12.66   227.82   502.86    829.2
+    last deck cards: search                423     7.96   166.81   344.99    472.7
+      that gave nothing, then the rest      58   195.97   949.02  1154.85   1157.4
+    endgame move (solver)                   76     0.08    24.39    24.86     27.0
+    the endgame solved once                256     0.07     3.82    23.87     26.2
+train/runs/d4-lr1e4-buf2m/last.guess.net: runs/d4-lr1e4-buf2m/last.guess.pt, step 243148, 248984424 samples
+endgame: solver, last deck cards: search, rollouts: deals 64, top 4, bouts 1, z 1, min_deck 1, guess 1; 1 threads
+vs bot5: durak 28.9% ± 4.9, won 65.6%, draws 5.5% (128 mirrored pairs, 368 s)
+    rollouts: 19.5 decisions a game, another move than the network's in 25.0% of them, 614 positions a decision
+    a move of the bot, ms:          moves   median      95%      99%      max
+    rollouts                              4996    33.56    80.39   661.65   4730.0
+      7 or more cards in the deck         4036    32.67    67.63    96.44    199.2
+      3 to 6                               960    39.59   692.01  2153.71   4730.0
+    last deck cards: search                448     7.53   131.71   211.16    264.1
+      that gave nothing, then the rest      79   231.58  3380.48  3709.69   3789.0
+    endgame move (solver)                  137     0.05    23.98    24.99     25.2
+    the endgame solved once                253     0.08    11.08    25.94     26.2

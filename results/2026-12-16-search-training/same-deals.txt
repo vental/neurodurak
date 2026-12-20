@@ -1,0 +1,33 @@
+== bare-NAME.bot5
+  start      32768 games, durak 12893 = 39.35% ± 0.51, won 55.2%, draws 5.5%
+  search-w8  32768 games, durak 12731 = 38.85% ± 0.50, won 55.7%, draws 5.4%
+  control    32768 games, durak 12725 = 38.83% ± 0.50, won 56.2%, draws 5.0%
+  search-w1  32768 games, durak 12602 = 38.46% ± 0.50, won 56.5%, draws 5.0%
+  search-w8  - start      -0.49 ± 0.69 p.p. on the same deals (the same result in 54% of games)
+  control    - start      -0.51 ± 0.69 p.p. on the same deals (the same result in 54% of games)
+  search-w1  - start      -0.89 ± 0.68 p.p. on the same deals (the same result in 54% of games)
+  search-w8  - control    +0.02 ± 0.69 p.p. on the same deals (the same result in 55% of games)
+  search-w1  - control    -0.38 ± 0.68 p.p. on the same deals (the same result in 54% of games)
+  search-w8  - search-w1  +0.39 ± 0.68 p.p. on the same deals (the same result in 56% of games)
+== bare-NAME.bot1
+  start      8192 games, durak 863 = 10.53% ± 0.65, won 84.2%, draws 5.3%
+  search-w8  8192 games, durak 882 = 10.77% ± 0.66, won 84.3%, draws 4.9%
+  control    8192 games, durak 824 = 10.06% ± 0.64, won 85.1%, draws 4.9%
+  search-w1  8192 games, durak 805 = 9.83% ± 0.64, won 85.2%, draws 5.0%
+  search-w8  - start      +0.23 ± 0.89 p.p. on the same deals (the same result in 76% of games)
+  control    - start      -0.48 ± 0.88 p.p. on the same deals (the same result in 75% of games)
+  search-w1  - start      -0.71 ± 0.87 p.p. on the same deals (the same result in 76% of games)
+  search-w8  - control    +0.71 ± 0.88 p.p. on the same deals (the same result in 76% of games)
+  search-w1  - control    -0.23 ± 0.86 p.p. on the same deals (the same result in 77% of games)
+  search-w8  - search-w1  +0.94 ± 0.87 p.p. on the same deals (the same result in 77% of games)
+== search16-NAME
+  start      8192 games, durak 2604 = 31.79% ± 0.96, won 63.6%, draws 4.6%
+  search-w8  8192 games, durak 2582 = 31.52% ± 0.97, won 63.7%, draws 4.8%
+  control    8192 games, durak 2563 = 31.29% ± 0.97, won 64.2%, draws 4.6%
+  search-w1  8192 games, durak 2549 = 31.12% ± 0.99, won 64.2%, draws 4.7%
+  search-w8  - start      -0.27 ± 1.28 p.p. on the same deals (the same result in 61% of games)
+  control    - start      -0.50 ± 1.31 p.p. on the same deals (the same result in 58% of games)
+  search-w1  - start      -0.67 ± 1.29 p.p. on the same deals (the same result in 59% of games)
+  search-w8  - control    +0.23 ± 1.29 p.p. on the same deals (the same result in 59% of games)
+  search-w1  - control    -0.17 ± 1.31 p.p. on the same deals (the same result in 59% of games)
+  search-w8  - search-w1  +0.40 ± 1.29 p.p. on the same deals (the same result in 59% of games)

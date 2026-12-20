@@ -1,0 +1,84 @@
+nn/train durak_train.bench, net runs/b-long/last.pt on container CPU (4 torch threads), 90 s each, 14.12.2026
+The network on CPU is the bottleneck here; compare pool µs per decision.
+
+runs/b-long/last.pt, opponents net:48,bot1:1,bot4:1, solve_at_empty=True budget 300,000 net_endgame=False solve_vs_bot1=False
+  9,061 decisions/s, 199.9 games/s, 8,922 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 248 thread-seconds busy (2.8 threads on average), 304 µs per decision
+    endgame moves (network seat): 43%, 4.00 ms each × 26,526
+    bot moves: 38%, 5.67 ms each × 16,523
+    one-off solves: 16%, 2.19 ms each × 17,563
+    rules, encoding, the rest: 4%
+    solves out of budget: 971 of 17563
+runs/b-long/last.pt, opponents net:48,bot1:1,bot5:1, solve_at_empty=True budget 300,000 net_endgame=False solve_vs_bot1=False
+  9,637 decisions/s, 212.3 games/s, 9,479 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 175 thread-seconds busy (1.9 threads on average), 202 µs per decision
+    endgame moves (network seat): 64%, 3.98 ms each × 27,940
+    bot moves: 8%, 0.78 ms each × 17,892
+    one-off solves: 23%, 2.12 ms each × 18,646
+    rules, encoding, the rest: 6%
+    solves out of budget: 1053 of 18646
+runs/b-long/last.pt, opponents net:48,bot1:1,bot5:1, solve_at_empty=True budget 300,000 net_endgame=False solve_vs_bot1=True
+  9,970 decisions/s, 220.0 games/s, 9,841 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 175 thread-seconds busy (1.9 threads on average), 195 µs per decision
+    endgame moves (network seat): 62%, 4.09 ms each × 26,606
+    bot moves: 9%, 0.95 ms each × 16,035
+    one-off solves: 23%, 2.08 ms each × 19,732
+    rules, encoding, the rest: 6%
+    solves out of budget: 1102 of 19732
+runs/b-long/last.pt, opponents net:8,bot1:1,bot5:1, solve_at_empty=True budget 300,000 net_endgame=False solve_vs_bot1=False
+  9,426 decisions/s, 229.8 games/s, 9,298 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 217 thread-seconds busy (2.4 threads on average), 256 µs per decision
+    endgame moves (network seat): 44%, 2.70 ms each × 35,827
+    bot moves: 33%, 0.74 ms each × 97,004
+    one-off solves: 17%, 2.03 ms each × 18,499
+    rules, encoding, the rest: 5%
+    solves out of budget: 963 of 18499
+runs/b-long/last.pt, opponents net:8,bot1:1,bot5:1, solve_at_empty=True budget 300,000 net_endgame=False solve_vs_bot1=True
+  9,359 decisions/s, 228.1 games/s, 9,219 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 217 thread-seconds busy (2.4 threads on average), 258 µs per decision
+    endgame moves (network seat): 44%, 4.16 ms each × 23,139
+    bot moves: 32%, 0.83 ms each × 84,359
+    one-off solves: 19%, 1.97 ms each × 20,465
+    rules, encoding, the rest: 5%
+    solves out of budget: 993 of 20465
+runs/b-long/last.pt, opponents net:48,bot1:1,bot5:1, solve_at_empty=True budget 1,000,000 net_endgame=False solve_vs_bot1=True
+  9,268 decisions/s, 203.4 games/s, 9,114 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 241 thread-seconds busy (2.7 threads on average), 289 µs per decision
+    endgame moves (network seat): 44%, 6.76 ms each × 15,869
+    bot moves: 8%, 1.37 ms each × 14,619
+    one-off solves: 43%, 5.70 ms each × 18,251
+    rules, encoding, the rest: 4%
+    solves out of budget: 664 of 18251
+runs/b-long/last.pt, opponents net:48,bot1:1,bot5:1, solve_at_empty=True budget 3,000,000 net_endgame=False solve_vs_bot1=True
+  8,021 decisions/s, 175.8 games/s, 7,864 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 356 thread-seconds busy (4.0 threads on average), 493 µs per decision
+    endgame moves (network seat): 25%, 8.52 ms each × 10,489
+    bot moves: 6%, 1.63 ms each × 12,546
+    one-off solves: 67%, 15.03 ms each × 15,757
+    rules, encoding, the rest: 3%
+    solves out of budget: 443 of 15757
+runs/b-long/last.pt, opponents net:48,bot1:1,bot5:1, solve_at_empty=True budget 300,000 net_endgame=False solve_vs_bot1=False retry_solve=True
+  10,581 decisions/s, 233.5 games/s, 10,443 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 81 thread-seconds busy (0.9 threads on average), 85 µs per decision
+    endgame moves (network seat): 1%, 0.04 ms each × 11,153
+    bot moves: 19%, 0.79 ms each × 19,364
+    one-off solves: 67%, 2.46 ms each × 22,006
+    rules, encoding, the rest: 14%
+    solves out of budget: 1750 of 22006
+runs/b-long/last.pt, opponents net:48,bot1:1,bot5:1, solve_at_empty=True budget 300,000 net_endgame=False solve_vs_bot1=True retry_solve=True
+  10,449 decisions/s, 230.2 games/s, 10,299 samples/s
+  caller: waiting for games 2%, choosing (network) 97%, step 1%
+  pool: 79 thread-seconds busy (0.9 threads on average), 84 µs per decision
+    endgame moves (network seat): 0%, 0.00 ms each × 8,571
+    bot moves: 17%, 0.81 ms each × 16,633
+    one-off solves: 69%, 2.47 ms each × 22,169
+    rules, encoding, the rest: 14%
+    solves out of budget: 1778 of 22169

@@ -1,0 +1,54 @@
+durak against bot5, %, 32768 games a set (± 0.5); sets of seeds 7000002..5 and 7000001.
+checkpoints: w1, 2 hours: minutes 80, 90, 100, 110, 120 of the pilot; w1, 10 hours: minutes 688, 698, 709, 719, 720 (the last)
+                  set 1   set 2   set 3   set 4   set 5    all five
+  start           39.60   40.08   39.87   39.77   39.35    39.73 ± 0.23 (163840 games)
+  w1, 2 hours     38.99   38.35   38.78   38.50   38.46    38.61 ± 0.23 (163840 games)
+  w1, 10 hours    36.52   35.61   35.82   35.94   35.84    35.94 ± 0.22 (163840 games)
+differences on the same deals, p.p.:
+  w1, 10 hours  - start           -3.08   -4.48   -4.05   -3.83   -3.51    -3.79 ± 0.31
+  w1, 10 hours  - w1, 2 hours     -2.47   -2.74   -2.96   -2.57   -2.62    -2.67 ± 0.30
+  w1, 2 hours   - start           -0.61   -1.74   -1.10   -1.27   -0.89    -1.12 ± 0.31
+
+against bot1, the final networks, 8192 games:
+  start         10.53 ± 0.65
+  w1, 2 hours   9.83 ± 0.64
+  w1, 10 hours  9.06 ± 0.61
+  w1, 10 hours - start: -1.48 ± 0.87
+
+the network and the late search, 8192 games:
+  start         35.25 ± 1.00
+  w1, 10 hours  32.28 ± 0.97
+  w1, 10 hours - start: -2.98 ± 1.33
+
+search on 16 deals and the late search, 8192 games:
+  start         31.79 ± 0.96
+  w1, 2 hours   31.12 ± 0.99
+  w1, 10 hours  31.13 ± 0.95
+  w1, 10 hours - start: -0.66 ± 1.29
+  w1, 10 hours - w1, 2 hours: +0.01 ± 1.31
+
+search by guess on 64 deals and the late search, 8192 games:
+  start         30.77 ± 0.95
+  w1, 10 hours  31.53 ± 0.97
+  w1, 10 hours - start: +0.76 ± 1.29
+
+the curve: one checkpoint an hour on the set of seed 7000001 (32768 games, ± 0.5); difference from the start network on the same deals:
+  start         39.35
+  w1, 2 hours   38.46   -0.89 ± 0.68
+  minute 302    37.64   -1.71 ± 0.69
+  minute 365    37.06   -2.28 ± 0.68
+  minute 427    36.81   -2.54 ± 0.69
+  minute 490    37.05   -2.30 ± 0.69
+  minute 552    35.84   -3.51 ± 0.68
+  minute 615    36.12   -3.22 ± 0.69
+  minute 677    35.98   -3.36 ± 0.69
+  minute 720    35.84   -3.51 ± 0.69
+
+the final network, what search adds on the same 8192 deals:
+  16 deals - the late search only:        -1.15 ± 1.24
+  64 deals by guess - the late search only: -0.74 ± 1.28
+  64 deals by guess - 16 deals:             +0.40 ± 1.24
+
+the start network, what search adds on the same 8192 deals:
+  16 deals - the late search only:          -3.47 ± 1.28
+  64 deals by guess - the late search only: -4.48 ± 1.31

@@ -1,0 +1,18 @@
+base       durak 31.79 ± 0.96  (8192 games)
+solve100k  durak 31.90 ± 0.96  minus base +0.11 ± 0.12  another outcome in  0.3% of games
+solve30k   durak 31.93 ± 0.96  minus base +0.15 ± 0.17  another outcome in  0.7% of games
+solve10k   durak 32.01 ± 0.96  minus base +0.22 ± 0.27  another outcome in  1.9% of games
+solve3k    durak 32.12 ± 0.97  minus base +0.33 ± 0.33  another outcome in  2.9% of games
+solve0     durak 32.76 ± 0.98  minus base +0.98 ± 0.43  another outcome in  4.8% of games
+late300k   durak 32.01 ± 0.97  minus base +0.22 ± 0.17  another outcome in  0.8% of games
+late100k   durak 32.65 ± 0.97  minus base +0.87 ± 0.30  another outcome in  2.3% of games
+late30k    durak 32.71 ± 0.97  minus base +0.93 ± 0.31  another outcome in  2.8% of games
+nolate     durak 32.50 ± 0.97  minus base +0.71 ± 0.31  another outcome in  2.6% of games
+g64-base      durak 30.77 ± 0.95  (8192 games, durak in 2521)
+g64-solve10k  durak 31.04 ± 0.95  minus base +0.27 ± 0.27  another outcome in  1.9% of games
+g64-solve10k minus the 16-deal bot with the same limits (solve10k): -0.96 ± 1.22
+base (1M)  minus nolate -0.71 ± 0.31
+late300k   minus nolate -0.49 ± 0.29
+late100k   minus nolate +0.16 ± 0.26
+late30k    minus nolate +0.22 ± 0.18
+solve0 minus solve10k +0.76 ± 0.38

@@ -1,0 +1,63 @@
+runs/d7-avg24-lr3e5/avg8.pt: the mean of 8 checkpoints, the optimizer's state left out
+  runs/d7-avg24-lr3e5/step984206.pt: step 984206, minute 897; the mean is 5.28% of its length away
+  runs/d7-avg24-lr3e5/step993930.pt: step 993930, minute 907; the mean is 4.29% of its length away
+  runs/d7-avg24-lr3e5/step1003741.pt: step 1003741, minute 918; the mean is 3.49% of its length away
+  runs/d7-avg24-lr3e5/step1013704.pt: step 1013704, minute 928; the mean is 3.03% of its length away
+  runs/d7-avg24-lr3e5/step1023721.pt: step 1023721, minute 938; the mean is 3.02% of its length away
+  runs/d7-avg24-lr3e5/step1033724.pt: step 1033724, minute 949; the mean is 3.49% of its length away
+  runs/d7-avg24-lr3e5/step1043456.pt: step 1043456, minute 959; the mean is 4.23% of its length away
+  runs/d7-avg24-lr3e5/last.pt: step 1043778, minute 960; the mean is 4.27% of its length away
+runs/d7-avg24-lr3e5/avg16.pt: the mean of 16 checkpoints, the optimizer's state left out
+  runs/d7-avg24-lr3e5/step904871.pt: step 904871, minute 813; the mean is 8.16% of its length away
+  runs/d7-avg24-lr3e5/step914655.pt: step 914655, minute 824; the mean is 7.36% of its length away
+  runs/d7-avg24-lr3e5/step924748.pt: step 924748, minute 834; the mean is 6.60% of its length away
+  runs/d7-avg24-lr3e5/step934692.pt: step 934692, minute 845; the mean is 5.90% of its length away
+  runs/d7-avg24-lr3e5/step944880.pt: step 944880, minute 855; the mean is 5.29% of its length away
+  runs/d7-avg24-lr3e5/step954770.pt: step 954770, minute 865; the mean is 4.78% of its length away
+  runs/d7-avg24-lr3e5/step964637.pt: step 964637, minute 876; the mean is 4.42% of its length away
+  runs/d7-avg24-lr3e5/step974455.pt: step 974455, minute 886; the mean is 4.23% of its length away
+  runs/d7-avg24-lr3e5/step984206.pt: step 984206, minute 897; the mean is 4.24% of its length away
+  runs/d7-avg24-lr3e5/step993930.pt: step 993930, minute 907; the mean is 4.40% of its length away
+  runs/d7-avg24-lr3e5/step1003741.pt: step 1003741, minute 918; the mean is 4.74% of its length away
+  runs/d7-avg24-lr3e5/step1013704.pt: step 1013704, minute 928; the mean is 5.22% of its length away
+  runs/d7-avg24-lr3e5/step1023721.pt: step 1023721, minute 938; the mean is 5.78% of its length away
+  runs/d7-avg24-lr3e5/step1033724.pt: step 1033724, minute 949; the mean is 6.44% of its length away
+  runs/d7-avg24-lr3e5/step1043456.pt: step 1043456, minute 959; the mean is 7.10% of its length away
+  runs/d7-avg24-lr3e5/last.pt: step 1043778, minute 960; the mean is 7.13% of its length away
+runs/d7-avg24-lr3e5/avg24.pt: the mean of 24 checkpoints, the optimizer's state left out
+  runs/d7-avg24-lr3e5/step825240.pt: step 825240, minute 730; the mean is 10.65% of its length away
+  runs/d7-avg24-lr3e5/step835262.pt: step 835262, minute 740; the mean is 9.91% of its length away
+  runs/d7-avg24-lr3e5/step845273.pt: step 845273, minute 751; the mean is 9.18% of its length away
+  runs/d7-avg24-lr3e5/step855108.pt: step 855108, minute 761; the mean is 8.51% of its length away
+  runs/d7-avg24-lr3e5/step865165.pt: step 865165, minute 772; the mean is 7.86% of its length away
+  runs/d7-avg24-lr3e5/step875204.pt: step 875204, minute 782; the mean is 7.25% of its length away
+  runs/d7-avg24-lr3e5/step885196.pt: step 885196, minute 793; the mean is 6.72% of its length away
+  runs/d7-avg24-lr3e5/step895041.pt: step 895041, minute 803; the mean is 6.22% of its length away
+  runs/d7-avg24-lr3e5/step904871.pt: step 904871, minute 813; the mean is 5.82% of its length away
+  runs/d7-avg24-lr3e5/step914655.pt: step 914655, minute 824; the mean is 5.49% of its length away
+  runs/d7-avg24-lr3e5/step924748.pt: step 924748, minute 834; the mean is 5.26% of its length away
+  runs/d7-avg24-lr3e5/step934692.pt: step 934692, minute 845; the mean is 5.14% of its length away
+  runs/d7-avg24-lr3e5/step944880.pt: step 944880, minute 855; the mean is 5.16% of its length away
+  runs/d7-avg24-lr3e5/step954770.pt: step 954770, minute 865; the mean is 5.28% of its length away
+  runs/d7-avg24-lr3e5/step964637.pt: step 964637, minute 876; the mean is 5.50% of its length away
+  runs/d7-avg24-lr3e5/step974455.pt: step 974455, minute 886; the mean is 5.82% of its length away
+  runs/d7-avg24-lr3e5/step984206.pt: step 984206, minute 897; the mean is 6.21% of its length away
+  runs/d7-avg24-lr3e5/step993930.pt: step 993930, minute 907; the mean is 6.63% of its length away
+  runs/d7-avg24-lr3e5/step1003741.pt: step 1003741, minute 918; the mean is 7.10% of its length away
+  runs/d7-avg24-lr3e5/step1013704.pt: step 1013704, minute 928; the mean is 7.64% of its length away
+  runs/d7-avg24-lr3e5/step1023721.pt: step 1023721, minute 938; the mean is 8.19% of its length away
+  runs/d7-avg24-lr3e5/step1033724.pt: step 1033724, minute 949; the mean is 8.79% of its length away
+  runs/d7-avg24-lr3e5/step1043456.pt: step 1043456, minute 959; the mean is 9.37% of its length away
+  runs/d7-avg24-lr3e5/last.pt: step 1043778, minute 960; the mean is 9.39% of its length away
+runs/d7-avg24-lr3e5/last.net: 5,133,433 bytes, 1,283,173 values; runs/d7-avg24-lr3e5/last.pt, step 1043778, 1068830458 samples
+runs/d7-avg24-lr3e5/last.cases: 3,018,470 bytes, 2000 decisions with 8407 moves, PyTorch's values and guesses
+runs/d7-avg24-lr3e5/avg8.net: 5,133,433 bytes, 1,283,173 values; runs/d7-avg24-lr3e5/avg8.pt, step 1043778, 1068830458 samples
+runs/d7-avg24-lr3e5/avg8.cases: 3,019,616 bytes, 2000 decisions with 8598 moves, PyTorch's values and guesses
+runs/d7-avg24-lr3e5/avg16.net: 5,133,434 bytes, 1,283,173 values; runs/d7-avg24-lr3e5/avg16.pt, step 1043778, 1068830458 samples
+runs/d7-avg24-lr3e5/avg16.cases: 3,019,526 bytes, 2000 decisions with 8583 moves, PyTorch's values and guesses
+runs/d7-avg24-lr3e5/avg24.net: 5,133,434 bytes, 1,283,173 values; runs/d7-avg24-lr3e5/avg24.pt, step 1043778, 1068830458 samples
+runs/d7-avg24-lr3e5/avg24.cases: 3,020,072 bytes, 2000 decisions with 8674 moves, PyTorch's values and guesses
+train/runs/d7-avg24-lr3e5/last.cases: 2000 decisions, 8407 moves: values within 3.18e-6 of PyTorch's, the same best move in 2000, guesses within 8.01e-5 (139 µs a decision)
+train/runs/d7-avg24-lr3e5/avg8.cases: 2000 decisions, 8598 moves: values within 2.65e-6 of PyTorch's, the same best move in 2000, guesses within 8.77e-5 (141 µs a decision)
+train/runs/d7-avg24-lr3e5/avg16.cases: 2000 decisions, 8583 moves: values within 3.19e-6 of PyTorch's, the same best move in 2000, guesses within 8.39e-5 (139 µs a decision)
+train/runs/d7-avg24-lr3e5/avg24.cases: 2000 decisions, 8674 moves: values within 2.56e-6 of PyTorch's, the same best move in 2000, guesses within 8.01e-5 (142 µs a decision)

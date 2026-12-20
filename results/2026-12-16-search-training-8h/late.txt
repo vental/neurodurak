@@ -1,0 +1,20 @@
+== start, --late
+runs/d4-lr1e4-buf2m/last.guess.net: runs/d4-lr1e4-buf2m/last.guess.pt, step 243148, 248984424 samples
+endgame: solver, last deck cards: search; 12 threads
+vs bot5: durak 35.3% ± 1.0, won 59.4%, draws 5.3% (4096 mirrored pairs, 184 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         155453     0.15     0.46     0.79     15.1
+    last deck cards: search              13254    19.20   253.05   514.96   1083.7
+      that gave nothing, then the rest    2100   230.78   878.73  1071.16   1393.5
+    endgame move (solver)                 2682     0.07    39.35    75.94    100.7
+    the endgame solved once               8156     0.12    11.26    39.66     98.6
+== final, --late
+runs/d6-search-w1-8h/last.net: runs/d6-search-w1-8h/last.pt, step 815251, 834818204 samples
+endgame: solver, last deck cards: search; 12 threads
+vs bot5: durak 32.3% ± 1.0, won 62.7%, draws 5.0% (4096 mirrored pairs, 200 s)
+    a move of the bot, ms:          moves   median      95%      99%      max
+    the network                         158618     0.15     0.45     0.72     28.8
+    last deck cards: search              13969    16.72   247.16   531.72   1163.4
+      that gave nothing, then the rest    2588   230.32   870.49  1052.27   1496.0
+    endgame move (solver)                 3309     0.06    36.62    66.52    101.7
+    the endgame solved once               8146     0.12    16.93    40.73     95.7

@@ -1,0 +1,9 @@
+runs/d2-eps05/step21807.pt (step 21807) vs bot1: durak 18.3%, 19.4 decisions per game
+  takes when it could beat 10.6% (deck > 12: 8.1%), passes when it could throw in 26.5%
+  leads a trump 1.2%, beats with a trump 30.1% (with a plain card possible 3.1% of beats)
+runs/d2-eps05/step63571.pt (step 63571) vs bot1: durak 24.9%, 20.3 decisions per game
+  takes when it could beat 22.6% (deck > 12: 24.7%), passes when it could throw in 30.3%
+  leads a trump 4.4%, beats with a trump 29.9% (with a plain card possible 9.0% of beats)
+runs/d2-eps05/last.pt (step 113542) vs bot1: durak 27.3%, 21.2 decisions per game
+  takes when it could beat 30.9% (deck > 12: 32.8%), passes when it could throw in 34.1%
+  leads a trump 3.0%, beats with a trump 30.0% (with a plain card possible 8.6% of beats)

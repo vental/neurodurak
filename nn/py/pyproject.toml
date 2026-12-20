@@ -1,0 +1,15 @@
+[build-system]
+requires = ["maturin>=1.9,<2"]
+build-backend = "maturin"
+
+[project]
+name = "durak-rs"
+version = "0.1.0"
+description = "Durak engine and batched self-play for training (Rust, PyO3)"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = ["numpy"]
+
+[tool.maturin]
+module-name = "durak_rs"
+features = ["pyo3/extension-module"]
