@@ -1,5 +1,7 @@
 # Neurodurak: a neural network for two-player durak
 
+**Play against it:** [aidurak.ru](https://aidurak.ru) — the bot runs entirely in your browser.
+
 A neural network for two-player Podkidnoy Durak (36 cards): where it started, how it was trained, what worked and what did not. Training starts from scratch, with no recorded human games.
 
 The project has a Rust engine and rule bots, Deep Monte Carlo training in PyTorch, rollout search at play time, and a WebAssembly build that runs the whole bot in a browser.
@@ -15,7 +17,7 @@ The measure is the **durak rate**: the share of games in which the bot is left t
 
 Training took 24 hours on one RTX 3090, about 35M games (80% of them self-play). How we got there is below; the details with error bars are in [RESULTS.md](RESULTS.md); what is done and what is next is in [PLAN.md](PLAN.md).
 
-The whole bot runs in the browser: a 334 KB WebAssembly module and 4.9 MB of weights; a move with search takes about 11 ms on a laptop and 27 ms on an iPhone 13 mini (median).
+The whole bot runs in the browser: a 334 KB WebAssembly module and 4.9 MB of weights; a move with search takes about 11 ms on a laptop and 27 ms on an iPhone 13 mini (median). This is the bot on [aidurak.ru](https://aidurak.ru).
 
 ## The approach and how it worked out
 
