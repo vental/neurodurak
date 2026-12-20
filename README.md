@@ -56,7 +56,7 @@ cargo test --release                                  # engine, bots, solver
 cargo run --release --example tournament -- --games 4000 bot4 bot1
 
 uv venv .venv --python 3.12
-uv pip install --python .venv maturin pytest numpy torch
+uv pip install --python .venv maturin pytest numpy "torch<2.16"   # torch 2.16 fails the LSTM on CPU ("could not create a primitive")
 (cd py && ../.venv/bin/maturin develop --release && ../.venv/bin/pytest -q tests)
 (cd train && ../.venv/bin/pytest -q)
 
@@ -66,7 +66,14 @@ cd train && ../.venv/bin/python -m durak_train.dmc --run first --minutes 60 --th
 
 All other commands (evaluation, search, weight export, the WebAssembly build) are in [CLAUDE.md](CLAUDE.md).
 
-Trained weights and the recorded games for the engine cross-check (`nn/core/testdata/`, 120 MB) are not in git. Without the recorded games, `cargo test` skips the cross-check.
+The weights of the best network are attached to the [v1.0 release](https://github.com/vental/neurodurak/releases/tag/v1.0): `avg24.net` for the Rust bot and the WebAssembly build, `avg24.pt` for PyTorch, `avg24.cases` to check the Rust network against PyTorch. Put them in `nn/train/runs/d8-avg16-lr3e5/`:
+
+```sh
+gh release download v1.0 --repo vental/neurodurak --dir nn/train/runs/d8-avg16-lr3e5
+cd nn && cargo run --release --example netbot -- train/runs/d8-avg16-lr3e5/avg24.net --late --search deals=16 --vs bot5:8 --games 1024
+```
+
+The recorded games for the engine cross-check (`nn/core/testdata/`, 120 MB) are not published; without them `cargo test` skips the cross-check.
 
 ## About the game
 

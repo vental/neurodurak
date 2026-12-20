@@ -74,7 +74,7 @@ Level 2 existed only in the earlier TypeScript version and was not ported. bot4 
 
 ## Engine cross-check
 
-`nn/core/tests/replay.rs` checks the engine, bots and solver against games recorded by the earlier TypeScript version: `nn/core/testdata/games.jsonl` and `bots.jsonl` (120 MB, not in git; the archive comes with the repository's releases). Without them these two tests are skipped. 13,000 games were checked (2–6 players, rule variants, short decks, ~10% deliberately illegal moves): state, legal moves, events and error codes match. One rare branch is not covered: the sort when `tiebreak` was cut off by its budget.
+`nn/core/tests/replay.rs` checks the engine, bots and solver against games recorded by the earlier TypeScript version: `nn/core/testdata/games.jsonl` and `bots.jsonl` (120 MB, not published). Without them these two tests are skipped. 13,000 games were checked (2–6 players, rule variants, short decks, ~10% deliberately illegal moves): state, legal moves, events and error codes match. One rare branch is not covered: the sort when `tiebreak` was cut off by its budget.
 
 The `target_required` error code cannot occur under the current rules: exactly one unbeaten card is ever left on the table.
 

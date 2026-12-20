@@ -1,10 +1,10 @@
 // The environment for the durak neural network: Rust (engine, bot, WebAssembly build),
 // Python 3.12 via uv (training), Node 24 (checking the build), Claude Code. Details in README.md next to this file.
 {
-  "name": "durak-nn",
+  "name": "neurodurak",
   "build": { "dockerfile": "Dockerfile" },
   // A fixed container name (shown in docker ps); without it Docker picks a random one.
-  "runArgs": ["--name", "durak-nn"],
+  "runArgs": ["--name", "neurodurak"],
   "features": {
     "ghcr.io/devcontainers/features/node:1": { "version": "24" },
     "ghcr.io/devcontainers/features/rust:1": { "version": "latest", "profile": "default", "targets": "wasm32-unknown-unknown" },

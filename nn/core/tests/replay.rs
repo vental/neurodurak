@@ -3,8 +3,7 @@
 //! also the bot moves and endgame solver results.
 //!
 //! The recorded games are nn/core/testdata/games.jsonl (rules) and bots.jsonl (bots and the
-//! solver): 120 MB, not in git; they come as an archive with the repository's releases.
-//! Without them these two tests print a note and pass. Other files: DURAK_GAMES=... or
+//! solver): 120 MB, not published. Without them these two tests print a note and pass. Other files: DURAK_GAMES=... or
 //! DURAK_BOTS=... cargo test --release --test replay (then a missing file is an error).
 //!
 //! The TypeScript engine, bots, solver and the recorder that wrote these games are not in
@@ -215,7 +214,7 @@ fn path(var: &str, file: &str) -> Option<String> {
     if std::path::Path::new(&p).exists() {
         return Some(p);
     }
-    eprintln!("{p} is missing: replay skipped (the recorded games come with the repository's releases)");
+    eprintln!("{p} is missing: replay skipped (the recorded games are not published)");
     None
 }
 

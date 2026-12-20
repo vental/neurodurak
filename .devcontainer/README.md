@@ -11,13 +11,13 @@
 | Claude Code | |
 | ssh, rsync | working with the server where training runs |
 
-The container is named `durak-nn` (`runArgs` in `devcontainer.json`).
+The container is named `neurodurak` (`runArgs` in `devcontainer.json`).
 
 To open it in VS Code: "Dev Containers: Reopen in Container". From a terminal:
 
 ```sh
 devcontainer up --workspace-folder .
-docker exec -it -u vscode -w "/workspaces/$(basename "$PWD")" durak-nn bash
+docker exec -it -u vscode -w /workspaces/neurodurak neurodurak bash
 ```
 
 ## Things to know
