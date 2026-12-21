@@ -68,7 +68,7 @@ cd train && ../.venv/bin/python -m durak_train.dmc --run first --minutes 60 --th
 
 All other commands (evaluation, search, weight export, the WebAssembly build) are in [CLAUDE.md](CLAUDE.md).
 
-The weights of the best network are attached to the [v1.0 release](https://github.com/vental/neurodurak/releases/tag/v1.0): `avg24.net` for the Rust bot and the WebAssembly build, `avg24.pt` for PyTorch, `avg24.cases` to check the Rust network against PyTorch. Put them in `nn/train/runs/d8-avg16-lr3e5/`:
+The weights of the best network are on [Hugging Face](https://huggingface.co/shakurvi/neurodurak) (also as safetensors) and attached to the [v1.0 release](https://github.com/vental/neurodurak/releases/tag/v1.0): `avg24.net` for the Rust bot and the WebAssembly build, `avg24.pt` for PyTorch, `avg24.cases` to check the Rust network against PyTorch. Put them in `nn/train/runs/d8-avg16-lr3e5/`:
 
 ```sh
 gh release download v1.0 --repo vental/neurodurak --dir nn/train/runs/d8-avg16-lr3e5
