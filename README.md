@@ -1,14 +1,14 @@
 # Neurodurak: a neural network for two-player durak
 
-QNet, 1.28M parameters. The position (302 features) and each legal move go through a shared 4×512 MLP; the last 32 moves go through a 128-unit LSTM. It outputs the expected game outcome for every legal move, and a second head guesses the opponent's hand. Trained from scratch with Deep Monte Carlo (as in DouZero), then on the results of its own rollout search: 24 hours on one RTX 3090, ~35M games (80% self-play), 1.54B positions; the final weights are the mean of the last 24 checkpoints. Against a strong rule bot that solves the endgame exactly, it ends up the durak (the loser) in 31.4% ± 0.3 of games without search and 29.2% ± 0.7 with search. Runs in the browser via WebAssembly (333 KB module, 4.9 MB weights). Play against it: [aidurak.ru](https://aidurak.ru)
+QNet, 1.28M parameters. The position (302 features) and each legal move go through a shared 4×512 MLP; the last 32 moves go through a 128-unit LSTM. It outputs the expected game outcome for every legal move, and a second head guesses the opponent's hand. Trained from scratch with Deep Monte Carlo (as in DouZero), then on the results of its own rollout search: 24 hours on one RTX 3090, ~35M games (80% self-play), 1.54B positions; the final weights are the mean of the last 24 checkpoints. Against a strong rule-based bot that solves the endgame exactly, it ends up the durak (the loser) in 31.4% ± 0.3 of games without search and 29.2% ± 0.7 with search. Runs in the browser via WebAssembly (333 KB module, 4.9 MB weights). Play against it: [aidurak.ru](https://aidurak.ru)
 
 The game is two-player Podkidnoy Durak with 36 cards; no recorded human games were used. This repository is the whole project: a Rust engine and rule bots, training in PyTorch, rollout search at play time, the WebAssembly build, and a record of what worked and what did not. The weights are on [Hugging Face](https://huggingface.co/shakurvi/neurodurak) and in the [v1.0 release](https://github.com/vental/neurodurak/releases/tag/v1.0).
 
 ## Result
 
-The measure is the **durak rate**: the share of games in which the bot is left the durak (the loser) against bot5. bot5 is a rule bot that solves the endgame exactly and searches every layout of the hidden cards when one or two cards are left in the deck.
+The measure is the **durak rate**: the share of games in which the bot is left the durak (the loser) against a strong rule-based bot (`bot5` in the code) that solves the endgame exactly and searches every layout of the hidden cards when one or two cards are left in the deck.
 
-| Bot | Durak against bot5 | Wins |
+| Bot | Durak rate | Wins |
 |---|---|---|
 | network without search | 31.4% ± 0.3 | — |
 | network with search on 16 deals and the last-cards search | **29.2% ± 0.7** | 66% |
@@ -21,11 +21,11 @@ The whole bot runs in the browser: a 334 KB WebAssembly module and 4.9 MB of wei
 
 We found no strong published neural network for durak itself, so the approach follows Dou Dizhu, the closest card-shedding game that has been studied. Before starting, two options were compared: PPO in self-play with a critic that sees all hands during training (after PerfectDou), and an AlphaZero-style network with ISMCTS search in the training loop and a separate head guessing the opponent's hand. We took a third, cheapest path and made it more complex only when measurements asked for it: first a network without search, then search at play time, then search in training.
 
-- **Training is Deep Monte Carlo, as in DouZero:** the network scores each "position + move" pair by the outcomes of self-play games. It worked from scratch: in 2 hours the network reached 40% against bot5, but this way it barely grew further. PPO and a critic that sees all hands were not needed and not tried.
+- **Training is Deep Monte Carlo, as in DouZero:** the network scores each "position + move" pair by the outcomes of self-play games. It worked from scratch: in 2 hours the network reached 40% against the strong rule-based bot, but this way it barely grew further. PPO and a critic that sees all hands were not needed and not tried.
 - **Input:** card features and counters (302 numbers) plus the history of the last 32 moves through an LSTM. The trump is always encoded as "suit 0", and the other suits are permuted during training — the biggest gain among the network variants.
 - **Network:** a plain 4×512 MLP with one value per move. Strength comes from the encoding, the training scheme and the search, not from the architecture; a transformer over cards was not tried.
 - **The endgame is solved, not played by the network:** with an empty deck the game is solved exactly, and with 1–2 cards in the deck every layout is searched. A network that played the endgame itself was worse.
-- **Search at play time** is rollouts of the network's best moves over deals of the hidden cards, not ISMCTS: −6…−8 pp against bot5.
+- **Search at play time** is rollouts of the network's best moves over deals of the hidden cards, not ISMCTS: −6…−8 pp against the strong rule-based bot.
 - **Search in the training loop** (the AlphaZero idea): 10 hours of training on its own search results made the network itself 3.8 pp stronger, but the bot with search barely moved: the teacher became only a little stronger than the pupil.
 - **Weight averaging** of the last checkpoints, plus 12 more hours of training from the average with a smaller learning rate, gave the final 29.2%.
 - **Guessing the opponent's hand:** a separate head trained together with the network guesses better but barely helps the search; weighting deals by the opponent's moves on top of it adds nothing.
