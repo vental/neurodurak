@@ -2,6 +2,8 @@
 
 QNet, 1.28M parameters. The position (302 features) and each legal move go through a shared 4×512 MLP; the last 32 moves go through a 128-unit LSTM. It outputs the expected game outcome for every legal move, and a second head guesses the opponent's hand. Trained from scratch with Deep Monte Carlo (as in DouZero), then on the results of its own rollout search: 24 hours on one RTX 3090, ~35M games (80% self-play), 1.54B positions; the final weights are the mean of the last 24 checkpoints. Against a strong rule-based bot that solves the endgame exactly, it ends up the durak (the loser) in 31.4% ± 0.3 of games without search and 29.2% ± 0.7 with search. Runs in the browser via WebAssembly (333 KB module, 4.9 MB weights). Play against it: [aidurak.ru](https://aidurak.ru)
 
+https://github.com/user-attachments/assets/87df08e7-73b6-4810-b882-ab774d427be5
+
 The game is two-player Podkidnoy Durak with 36 cards; no recorded human games were used. This repository is the whole project: a Rust engine and rule bots, training in PyTorch, rollout search at play time, the WebAssembly build, and a record of what worked and what did not. The weights are on [Hugging Face](https://huggingface.co/shakurvi/neurodurak) and in the [v1.0 release](https://github.com/vental/neurodurak/releases/tag/v1.0).
 
 ## Result
