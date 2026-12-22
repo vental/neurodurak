@@ -17,6 +17,36 @@ Training took 24 hours on one RTX 3090, about 35M games (80% of them self-play).
 
 The whole bot runs in the browser: a 334 KB WebAssembly module and 4.9 MB of weights; a move with search takes about 11 ms on a laptop and 27 ms on an iPhone 13 mini (median). This is the bot on [aidurak.ru](https://aidurak.ru).
 
+## Architecture
+
+The position is encoded once per decision (the context); each legal move's features are added to it, and the shared layers give that move's value. Cards and move kinds share their embeddings between the history and the move. A second head guesses the opponent's hand from the same context.
+
+```mermaid
+flowchart TB
+    H["History: last 32 moves<br/>who · move kind · card · bout"]
+    S["Position<br/>302 features"]
+    M["Each legal move<br/>move kind · card"]
+
+    H -->|"embeddings, 32 × 80"| L["LSTM 128<br/>(last output)"]
+    L -->|128| C["Linear 430 → 512"]
+    S -->|302| C
+    M -->|"embeddings, 48"| MV["Linear 48 → 512"]
+
+    C -->|"context 512"| SUM(("+"))
+    MV --> SUM
+    SUM --> B["3 × (ReLU · Linear 512 → 512)"]
+    B --> Q["ReLU · Linear 512 → 1"]
+    Q --> V[/"Expected game outcome<br/>of this move"/]
+
+    C --> G["ReLU · Linear 512 → 256<br/>ReLU · Linear 256 → 36"]
+    G --> O[/"Guess of the<br/>opponent's hand"/]
+
+    classDef input fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
+    classDef output fill:#dcfce7,stroke:#22c55e,color:#14532d
+    class H,S,M input
+    class V,O output
+```
+
 ## The approach and how it worked out
 
 We found no strong published neural network for durak itself, so the approach follows Dou Dizhu, the closest card-shedding game that has been studied. Before starting, two options were compared: PPO in self-play with a critic that sees all hands during training (after PerfectDou), and an AlphaZero-style network with ISMCTS search in the training loop and a separate head guessing the opponent's hand. We took a third, cheapest path and made it more complex only when measurements asked for it: first a network without search, then search at play time, then search in training.
